@@ -9,8 +9,8 @@
 > Two of them broke it. Both are fixed, both are pinned by tests, and the
 > corrections are the most valuable thing here — read them first.
 
-Every model is written out in full in [`models.py`](models.py) and
-[`whisper_tiny.py`](whisper_tiny.py), so the gallery reproduces from this repo
+Every model is written out in full in [`models.py`](models.py),
+[`whisper_tiny.py`](whisper_tiny.py) and [`voicefilter.py`](voicefilter.py), so the gallery reproduces from this repo
 alone: no torchvision, no downloads, no pinned third-party version. Weights are
 random. These draw architectures, not trained models.
 
@@ -27,9 +27,10 @@ random. These draw architectures, not trained models.
 | [`transformer`](transformer/) | fused attention, ×4 blocks | gap: repetition |
 | [`lstm`](lstm/) | fused recurrent op | gap: nothing to abstract |
 | [`whisper`](whisper/) | encoder–decoder, cross-attention | **broke two things** |
+| [`voicefilter`](voicefilter/) | speaker-conditioned mask, conv + LSTM | held; drawn from the paper alone, for a 700 px column |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 2,078 traced nodes, 506 substantive, one spec and one green coverage
+Totals: 2,224 traced nodes, 536 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.

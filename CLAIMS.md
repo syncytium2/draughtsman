@@ -253,6 +253,7 @@ resnet: clean
 transformer: clean
 unet: clean
 vae: clean
+voicefilter: clean
 whisper: clean
 tube: clean
 ```

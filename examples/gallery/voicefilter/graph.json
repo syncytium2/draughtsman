@@ -1,0 +1,1779 @@
+{
+  "draughtsman": "0",
+  "model": {
+    "target": "voicefilter:build_voicefilter",
+    "input_shapes": [
+      [
+        1,
+        300,
+        600
+      ],
+      [
+        1,
+        256
+      ]
+    ],
+    "input_dtypes": [
+      "float32",
+      "float32"
+    ],
+    "params": 9876088,
+    "parameters": {
+      "convs.0.bias": 64,
+      "convs.0.weight": 448,
+      "convs.10.bias": 64,
+      "convs.10.weight": 102400,
+      "convs.12.bias": 64,
+      "convs.12.weight": 102400,
+      "convs.14.bias": 8,
+      "convs.14.weight": 512,
+      "convs.2.bias": 64,
+      "convs.2.weight": 28672,
+      "convs.4.bias": 64,
+      "convs.4.weight": 102400,
+      "convs.6.bias": 64,
+      "convs.6.weight": 102400,
+      "convs.8.bias": 64,
+      "convs.8.weight": 102400,
+      "fc1.bias": 600,
+      "fc1.weight": 240000,
+      "fc2.bias": 600,
+      "fc2.weight": 360000,
+      "lstm.bias_hh_l0": 1600,
+      "lstm.bias_ih_l0": 1600,
+      "lstm.weight_hh_l0": 640000,
+      "lstm.weight_ih_l0": 8089600
+    },
+    "parameter_shapes": {
+      "convs.0.bias": [
+        64
+      ],
+      "convs.0.weight": [
+        64,
+        1,
+        1,
+        7
+      ],
+      "convs.10.bias": [
+        64
+      ],
+      "convs.10.weight": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "convs.12.bias": [
+        64
+      ],
+      "convs.12.weight": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "convs.14.bias": [
+        8
+      ],
+      "convs.14.weight": [
+        8,
+        64,
+        1,
+        1
+      ],
+      "convs.2.bias": [
+        64
+      ],
+      "convs.2.weight": [
+        64,
+        64,
+        7,
+        1
+      ],
+      "convs.4.bias": [
+        64
+      ],
+      "convs.4.weight": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "convs.6.bias": [
+        64
+      ],
+      "convs.6.weight": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "convs.8.bias": [
+        64
+      ],
+      "convs.8.weight": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "fc1.bias": [
+        600
+      ],
+      "fc1.weight": [
+        600,
+        400
+      ],
+      "fc2.bias": [
+        600
+      ],
+      "fc2.weight": [
+        600,
+        600
+      ],
+      "lstm.bias_hh_l0": [
+        1600
+      ],
+      "lstm.bias_ih_l0": [
+        1600
+      ],
+      "lstm.weight_hh_l0": [
+        1600,
+        400
+      ],
+      "lstm.weight_ih_l0": [
+        1600,
+        5056
+      ]
+    }
+  },
+  "tracer": {
+    "backend": "torch.jit.trace",
+    "torch": "2.13.0"
+  },
+  "hazards": [
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 328,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    },
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 361,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    }
+  ],
+  "classification": {
+    "rule": "A node is structural if its kind is in structural_kinds: literals, list and tuple plumbing, attribute lookup, int/tensor crossings, shape queries, and no-op tensor moves. Everything that changes a tensor's values is substantive and must be covered by the spec (SPEC.md §5).",
+    "structural_kinds": [
+      "prim::Constant",
+      "prim::ListConstruct",
+      "prim::TupleConstruct",
+      "prim::ListUnpack",
+      "prim::TupleUnpack",
+      "prim::GetAttr",
+      "prim::NumToTensor",
+      "aten::Int",
+      "aten::ScalarImplicit",
+      "aten::size",
+      "aten::detach",
+      "aten::contiguous"
+    ],
+    "nodes_total": 146,
+    "nodes_substantive": 30,
+    "nodes_structural": 116
+  },
+  "params_attributed": 9876088,
+  "params_fully_attributed": true,
+  "inputs": [
+    {
+      "id": "in1",
+      "value": "noisy",
+      "shape": [
+        1,
+        300,
+        600
+      ]
+    },
+    {
+      "id": "in2",
+      "value": "voiceprint",
+      "shape": [
+        1,
+        256
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "producer": "n0145",
+      "value": "35",
+      "shape": [
+        1,
+        300,
+        600
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0005",
+      "kind": "aten::unsqueeze",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 81,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "in1",
+        "n0004"
+      ],
+      "tensor_inputs": [
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "input.1",
+          "shape": [
+            1,
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1
+      }
+    },
+    {
+      "id": "n0038",
+      "kind": "aten::_convolution",
+      "module": "convs.0",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0005",
+        "n0033",
+        "n0032",
+        "n0034",
+        "n0035",
+        "n0036",
+        "n0014",
+        "n0037",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        {
+          "value": "input.3",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 512,
+      "param_names": [
+        "convs.0.bias",
+        "convs.0.weight"
+      ],
+      "weight_shape": [
+        64,
+        1,
+        1,
+        7
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          0,
+          3
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0039",
+      "kind": "aten::relu",
+      "module": "convs.1",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0038"
+      ],
+      "tensor_inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "input.5",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0046",
+      "kind": "aten::_convolution",
+      "module": "convs.2",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0039",
+        "n0041",
+        "n0040",
+        "n0042",
+        "n0043",
+        "n0044",
+        "n0014",
+        "n0045",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0039"
+      ],
+      "outputs": [
+        {
+          "value": "input.7",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 28736,
+      "param_names": [
+        "convs.2.bias",
+        "convs.2.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        7,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          3,
+          0
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0047",
+      "kind": "aten::relu",
+      "module": "convs.3",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0046"
+      ],
+      "tensor_inputs": [
+        "n0046"
+      ],
+      "outputs": [
+        {
+          "value": "input.9",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0054",
+      "kind": "aten::_convolution",
+      "module": "convs.4",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0047",
+        "n0049",
+        "n0048",
+        "n0050",
+        "n0051",
+        "n0052",
+        "n0014",
+        "n0053",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0047"
+      ],
+      "outputs": [
+        {
+          "value": "input.11",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 102464,
+      "param_names": [
+        "convs.4.bias",
+        "convs.4.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          2,
+          2
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0055",
+      "kind": "aten::relu",
+      "module": "convs.5",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0054"
+      ],
+      "tensor_inputs": [
+        "n0054"
+      ],
+      "outputs": [
+        {
+          "value": "input.13",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0062",
+      "kind": "aten::_convolution",
+      "module": "convs.6",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0055",
+        "n0057",
+        "n0056",
+        "n0058",
+        "n0059",
+        "n0060",
+        "n0014",
+        "n0061",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0055"
+      ],
+      "outputs": [
+        {
+          "value": "input.15",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 102464,
+      "param_names": [
+        "convs.6.bias",
+        "convs.6.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          4,
+          2
+        ],
+        "dilation": [
+          2,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0063",
+      "kind": "aten::relu",
+      "module": "convs.7",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0062"
+      ],
+      "tensor_inputs": [
+        "n0062"
+      ],
+      "outputs": [
+        {
+          "value": "input.17",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0070",
+      "kind": "aten::_convolution",
+      "module": "convs.8",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0063",
+        "n0065",
+        "n0064",
+        "n0066",
+        "n0067",
+        "n0068",
+        "n0014",
+        "n0069",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0063"
+      ],
+      "outputs": [
+        {
+          "value": "input.19",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 102464,
+      "param_names": [
+        "convs.8.bias",
+        "convs.8.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          8,
+          2
+        ],
+        "dilation": [
+          4,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0071",
+      "kind": "aten::relu",
+      "module": "convs.9",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0070"
+      ],
+      "tensor_inputs": [
+        "n0070"
+      ],
+      "outputs": [
+        {
+          "value": "input.21",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0078",
+      "kind": "aten::_convolution",
+      "module": "convs.10",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0071",
+        "n0073",
+        "n0072",
+        "n0074",
+        "n0075",
+        "n0076",
+        "n0014",
+        "n0077",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0071"
+      ],
+      "outputs": [
+        {
+          "value": "input.23",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 102464,
+      "param_names": [
+        "convs.10.bias",
+        "convs.10.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          16,
+          2
+        ],
+        "dilation": [
+          8,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0079",
+      "kind": "aten::relu",
+      "module": "convs.11",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0078"
+      ],
+      "tensor_inputs": [
+        "n0078"
+      ],
+      "outputs": [
+        {
+          "value": "input.25",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0086",
+      "kind": "aten::_convolution",
+      "module": "convs.12",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0079",
+        "n0081",
+        "n0080",
+        "n0082",
+        "n0083",
+        "n0084",
+        "n0014",
+        "n0085",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0079"
+      ],
+      "outputs": [
+        {
+          "value": "input.27",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 102464,
+      "param_names": [
+        "convs.12.bias",
+        "convs.12.weight"
+      ],
+      "weight_shape": [
+        64,
+        64,
+        5,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          32,
+          2
+        ],
+        "dilation": [
+          16,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0087",
+      "kind": "aten::relu",
+      "module": "convs.13",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0086"
+      ],
+      "tensor_inputs": [
+        "n0086"
+      ],
+      "outputs": [
+        {
+          "value": "input.29",
+          "shape": [
+            1,
+            64,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        64,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0094",
+      "kind": "aten::_convolution",
+      "module": "convs.14",
+      "source": {
+        "file": "conv.py",
+        "line": 560,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0087",
+        "n0089",
+        "n0088",
+        "n0090",
+        "n0091",
+        "n0092",
+        "n0014",
+        "n0093",
+        "n0011",
+        "n0014",
+        "n0014",
+        "n0015",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "n0087"
+      ],
+      "outputs": [
+        {
+          "value": "input.31",
+          "shape": [
+            1,
+            8,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        8,
+        300,
+        600
+      ],
+      "params": 520,
+      "param_names": [
+        "convs.14.bias",
+        "convs.14.weight"
+      ],
+      "weight_shape": [
+        8,
+        64,
+        1,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          0,
+          0
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0,
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0095",
+      "kind": "aten::relu",
+      "module": "convs.15",
+      "source": {
+        "file": "functional.py",
+        "line": 1771,
+        "function": "relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0094"
+      ],
+      "tensor_inputs": [
+        "n0094"
+      ],
+      "outputs": [
+        {
+          "value": "x.1",
+          "shape": [
+            1,
+            8,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        8,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0098",
+      "kind": "aten::transpose",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 82,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0095",
+        "n0096",
+        "n0097"
+      ],
+      "tensor_inputs": [
+        "n0095"
+      ],
+      "outputs": [
+        {
+          "value": "12",
+          "shape": [
+            1,
+            300,
+            8,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        8,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1,
+        "arg2": 2
+      }
+    },
+    {
+      "id": "n0101",
+      "kind": "aten::flatten",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 82,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0098",
+        "n0099",
+        "n0100"
+      ],
+      "tensor_inputs": [
+        "n0098"
+      ],
+      "outputs": [
+        {
+          "value": "x",
+          "shape": [
+            1,
+            300,
+            4800
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        4800
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2,
+        "arg2": -1
+      }
+    },
+    {
+      "id": "n0103",
+      "kind": "aten::unsqueeze",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 83,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "in2",
+        "n0102"
+      ],
+      "tensor_inputs": [
+        "in2"
+      ],
+      "outputs": [
+        {
+          "value": "17",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1
+      }
+    },
+    {
+      "id": "n0112",
+      "kind": "aten::expand",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 83,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0103",
+        "n0110",
+        "n0111"
+      ],
+      "tensor_inputs": [
+        "n0103",
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "v",
+          "shape": [
+            1,
+            300,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": false
+      }
+    },
+    {
+      "id": "n0115",
+      "kind": "aten::cat",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 84,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0113",
+        "n0114"
+      ],
+      "tensor_inputs": [
+        "n0101",
+        "n0112"
+      ],
+      "outputs": [
+        {
+          "value": "input.33",
+          "shape": [
+            1,
+            300,
+            5056
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        5056
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 2
+      }
+    },
+    {
+      "id": "n0131",
+      "kind": "aten::zeros",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1125,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0130",
+        "n0121",
+        "n0120",
+        "n0119",
+        "n0118"
+      ],
+      "tensor_inputs": [
+        "n0115"
+      ],
+      "outputs": [
+        {
+          "value": "hx.1",
+          "shape": [
+            1,
+            1,
+            400
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        400
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0133",
+      "kind": "aten::zeros",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1132,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0132",
+        "n0121",
+        "n0120",
+        "n0119",
+        "n0118"
+      ],
+      "tensor_inputs": [
+        "n0115"
+      ],
+      "outputs": [
+        {
+          "value": "hx",
+          "shape": [
+            1,
+            1,
+            400
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        400
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0136",
+      "kind": "aten::lstm",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1164,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0115",
+        "n0134",
+        "n0135",
+        "n0117",
+        "n0123",
+        "n0116",
+        "n0118",
+        "n0118",
+        "n0117"
+      ],
+      "tensor_inputs": [
+        "n0115",
+        "n0131",
+        "n0133"
+      ],
+      "outputs": [
+        {
+          "value": "input.35",
+          "shape": [
+            1,
+            300,
+            400
+          ]
+        },
+        {
+          "value": "147",
+          "shape": [
+            1,
+            1,
+            400
+          ]
+        },
+        {
+          "value": "148",
+          "shape": [
+            1,
+            1,
+            400
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        400
+      ],
+      "params": 8732800,
+      "param_names": [
+        "lstm.bias_hh_l0",
+        "lstm.bias_ih_l0",
+        "lstm.weight_hh_l0",
+        "lstm.weight_ih_l0"
+      ],
+      "weight_shape": null,
+      "constants": {
+        "has_biases": true,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "train": false,
+        "bidirectional": false,
+        "batch_first": true
+      }
+    },
+    {
+      "id": "n0139",
+      "kind": "aten::linear",
+      "module": "fc1",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0136",
+        "n0138",
+        "n0137"
+      ],
+      "tensor_inputs": [
+        "n0136"
+      ],
+      "outputs": [
+        {
+          "value": "151",
+          "shape": [
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        600
+      ],
+      "params": 240600,
+      "param_names": [
+        "fc1.bias",
+        "fc1.weight"
+      ],
+      "weight_shape": [
+        600,
+        400
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0140",
+      "kind": "aten::relu",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 85,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0139"
+      ],
+      "tensor_inputs": [
+        "n0139"
+      ],
+      "outputs": [
+        {
+          "value": "input",
+          "shape": [
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0143",
+      "kind": "aten::linear",
+      "module": "fc2",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0140",
+        "n0142",
+        "n0141"
+      ],
+      "tensor_inputs": [
+        "n0140"
+      ],
+      "outputs": [
+        {
+          "value": "154",
+          "shape": [
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        600
+      ],
+      "params": 360600,
+      "param_names": [
+        "fc2.bias",
+        "fc2.weight"
+      ],
+      "weight_shape": [
+        600,
+        600
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0144",
+      "kind": "aten::sigmoid",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 85,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0143"
+      ],
+      "tensor_inputs": [
+        "n0143"
+      ],
+      "outputs": [
+        {
+          "value": "mask",
+          "shape": [
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0145",
+      "kind": "aten::mul",
+      "module": null,
+      "source": {
+        "file": "voicefilter.py",
+        "line": 86,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0144",
+        "in1"
+      ],
+      "tensor_inputs": [
+        "n0144",
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "35",
+          "shape": [
+            1,
+            300,
+            600
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        300,
+        600
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    }
+  ]
+}

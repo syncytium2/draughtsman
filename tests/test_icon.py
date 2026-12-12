@@ -188,6 +188,7 @@ MEASURED = {
     "dual": MARGINAL, "tube": MARGINAL,
     "resnet": NOISE, "transformer": NOISE, "vae": NOISE,
     "unet": NOISE, "whisper": NOISE,
+    "voicefilter": NOISE,                  # looked at 2026-12-12: a thin column
 }
 
 

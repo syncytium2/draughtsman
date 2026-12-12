@@ -1,0 +1,198 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "VoiceFilter — keep one voice, turn down the rest",
+  "subtitle": "{model.params} parameters, without the network that makes the voiceprint",
+  "stages": [
+    {
+      "id": "voice",
+      "name": "voiceprint of the wanted talker",
+      "kind": "input",
+      "nodes": [
+        "in2"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} numbers, from a separate network",
+        "made once, from a clip of that person"
+      ]
+    },
+    {
+      "id": "noisy",
+      "name": "noisy spectrogram",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "everyone talking at once",
+        "{stage.out_shape[2]} frequencies × {stage.out_shape[1]} time frames"
+      ]
+    },
+    {
+      "id": "short",
+      "name": "short filters",
+      "kind": "conv",
+      "nodes": [
+        "n0005",
+        "n0038",
+        "n0039",
+        "n0046",
+        "n0047"
+      ],
+      "detail": [
+        "one across frequency, then one across time",
+        "{stage.out_shape[1]} feature maps, {stage.params} parameters"
+      ],
+      "note": "CNN 1 and CNN 2 of the paper's Table 1. The unsqueeze adds the channel axis a convolution needs."
+    },
+    {
+      "id": "wide",
+      "name": "filters that reach further in time",
+      "kind": "conv",
+      "nodes": [
+        "n0054",
+        "n0055",
+        "n0062",
+        "n0063",
+        "n0070",
+        "n0071",
+        "n0078",
+        "n0079",
+        "n0086",
+        "n0087"
+      ],
+      "detail": [
+        "{node:n0054.weight_shape[2]} × {node:n0054.weight_shape[3]} convolutions, one after another",
+        "spacing in time grows {node:n0054.constants.dilation[0]} → {node:n0086.constants.dilation[0]} frames",
+        "{stage.params} parameters"
+      ],
+      "note": "CNN 3 to CNN 7. Dilation is in time only."
+    },
+    {
+      "id": "squeeze",
+      "name": "squeeze to fewer maps",
+      "kind": "conv",
+      "nodes": [
+        "n0094",
+        "n0095",
+        "n0098",
+        "n0101"
+      ],
+      "detail": [
+        "{node:n0094.out_shape[1]} maps, {stage.params} parameters",
+        "laid end to end: {stage.out_shape[2]} numbers per frame"
+      ],
+      "note": "CNN 8, then the reshape that puts each frame's features in one row."
+    },
+    {
+      "id": "join",
+      "name": "attach the voiceprint to every frame",
+      "kind": "concat",
+      "nodes": [
+        "n0103",
+        "n0112",
+        "n0115"
+      ],
+      "detail": [
+        "{node:n0101.out_shape[2]} + {node:n0112.out_shape[2]} = {stage.out_shape[2]} numbers per frame"
+      ],
+      "note": "The only place the model learns whom to listen for."
+    },
+    {
+      "id": "lstm",
+      "name": "memory across time (LSTM)",
+      "kind": "stack",
+      "nodes": [
+        "n0131",
+        "n0133",
+        "n0136"
+      ],
+      "detail": [
+        "reads the frames in order",
+        "{stage.out_shape[2]} numbers per frame",
+        "{stage.params} parameters, most of the model"
+      ],
+      "note": "One-directional, one of the variants the paper tests. The two zeros nodes are its empty starting state."
+    },
+    {
+      "id": "mask",
+      "name": "predict the mask",
+      "kind": "op",
+      "nodes": [
+        "n0139",
+        "n0140",
+        "n0143",
+        "n0144"
+      ],
+      "detail": [
+        "two fully connected layers",
+        "for each cell: 0 = remove, 1 = keep",
+        "{stage.params} parameters"
+      ],
+      "note": "The sigmoid bounds the mask, so 0 and 1 are its limits rather than facts from the trace."
+    },
+    {
+      "id": "out",
+      "name": "mask × noisy spectrogram",
+      "kind": "output",
+      "nodes": [
+        "n0145"
+      ],
+      "detail": [
+        "mostly the wanted talker",
+        "{stage.out_shape[2]} frequencies × {stage.out_shape[1]} time frames"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "noisy",
+      "to": "short"
+    },
+    {
+      "from": "short",
+      "to": "wide"
+    },
+    {
+      "from": "wide",
+      "to": "squeeze"
+    },
+    {
+      "from": "squeeze",
+      "to": "join"
+    },
+    {
+      "from": "voice",
+      "to": "join"
+    },
+    {
+      "from": "join",
+      "to": "lstm"
+    },
+    {
+      "from": "lstm",
+      "to": "mask"
+    },
+    {
+      "from": "mask",
+      "to": "out"
+    },
+    {
+      "from": "noisy",
+      "to": "out"
+    }
+  ],
+  "constants": {
+    "n0054.constants.dilation": "Architectural: Table 1 of the paper, CNN 3.",
+    "n0086.constants.dilation": "Architectural: Table 1 of the paper, CNN 7."
+  },
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Drawn from the paper (Wang et al., 2019, arXiv:1810.04826); we know of no code from its authors. The paper does not state the spectrogram's height: {node:n0145.out_shape[2]} is inferred from the size of its last layer, and most of the parameter count depends on it. Frames per second are not stated either; {node:n0145.out_shape[1]} frames assumes 10 ms steps over the paper's 3 s segments. This is the one-directional LSTM version."
+}
