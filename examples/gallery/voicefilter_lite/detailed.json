@@ -1,0 +1,368 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "VoiceFilter-Lite, layer by layer",
+  "subtitle": "{model.params:,} parameters, without the network that makes the voiceprint",
+  "stages": [
+    {
+      "id": "voice",
+      "name": "voiceprint",
+      "kind": "input",
+      "nodes": [
+        "in2"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} numbers",
+        "who to listen for"
+      ]
+    },
+    {
+      "id": "noisy",
+      "name": "noisy speech features",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "{stage.out_shape[2]} numbers × {stage.out_shape[1]} time frames"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "copy",
+      "name": "copy to every frame",
+      "kind": "op",
+      "nodes": [
+        "n0008",
+        "n0017"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} identical copies"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0017.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "join",
+      "name": "join",
+      "kind": "concat",
+      "nodes": [
+        "n0020"
+      ],
+      "detail": [
+        "{node:in1.out_shape[2]} + {node:n0017.out_shape[2]} = {stage.out_shape[2]} numbers per frame"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "lstm1",
+      "name": "first LSTM layer",
+      "kind": "stack",
+      "nodes": [
+        "n0036",
+        "n0038",
+        "n0041"
+      ],
+      "detail": [
+        "{stage.out_shape[2]} units, forward only",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0041.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      },
+      "note": "One traced operation. Its gates are inside aten::lstm and cannot be drawn from the trace."
+    },
+    {
+      "id": "lstm2",
+      "name": "second LSTM layer",
+      "kind": "stack",
+      "nodes": [
+        "n0057",
+        "n0059",
+        "n0062"
+      ],
+      "detail": [
+        "{stage.out_shape[2]} units, forward only",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0062.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      },
+      "note": "One traced operation. Its gates are inside aten::lstm and cannot be drawn from the trace."
+    },
+    {
+      "id": "lstm3",
+      "name": "third LSTM layer",
+      "kind": "stack",
+      "nodes": [
+        "n0078",
+        "n0080",
+        "n0083"
+      ],
+      "detail": [
+        "{stage.out_shape[2]} units, forward only",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0083.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      },
+      "note": "One traced operation. Its gates are inside aten::lstm and cannot be drawn from the trace."
+    },
+    {
+      "id": "fc",
+      "name": "fully connected",
+      "kind": "stack",
+      "nodes": [
+        "n0086"
+      ],
+      "detail": [
+        "{node:n0086.weight_shape[1]} → {node:n0086.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "n1",
+      "name": "overlap check: first layer",
+      "kind": "stack",
+      "nodes": [
+        "n0091",
+        "n0092"
+      ],
+      "detail": [
+        "fully connected + ReLU",
+        "{node:n0091.weight_shape[1]} → {node:n0091.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "sig",
+      "name": "sigmoid: the mask",
+      "kind": "op",
+      "nodes": [
+        "n0087"
+      ],
+      "detail": [
+        "0 = remove, 1 = keep"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "name": "overlap check: second layer",
+      "kind": "stack",
+      "nodes": [
+        "n0095",
+        "n0096"
+      ],
+      "detail": [
+        "fully connected + ReLU",
+        "{node:n0095.weight_shape[1]} → {node:n0095.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "out",
+      "name": "mask × noisy features",
+      "kind": "output",
+      "nodes": [
+        "n0088"
+      ],
+      "detail": [
+        "mostly the wanted talker"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "numbers per frame",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "name": "is someone talking over them?",
+      "kind": "output",
+      "nodes": [
+        "n0099"
+      ],
+      "detail": [
+        "{node:n0099.weight_shape[1]} → {node:n0099.weight_shape[0]} score per frame",
+        "{stage.params:,} parameters"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "voice",
+      "to": "copy"
+    },
+    {
+      "from": "copy",
+      "to": "join"
+    },
+    {
+      "from": "noisy",
+      "to": "join"
+    },
+    {
+      "from": "noisy",
+      "to": "out"
+    },
+    {
+      "from": "lstm3",
+      "to": "n1"
+    },
+    {
+      "from": "join",
+      "to": "lstm1"
+    },
+    {
+      "from": "lstm1",
+      "to": "lstm2"
+    },
+    {
+      "from": "lstm2",
+      "to": "lstm3"
+    },
+    {
+      "from": "lstm3",
+      "to": "fc"
+    },
+    {
+      "from": "fc",
+      "to": "sig"
+    },
+    {
+      "from": "sig",
+      "to": "out"
+    },
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    }
+  ],
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Drawn from the paper (Wang et al., 2020, arXiv:2009.04323); we know of no code from its authors. This is the version it gives as 2.2 MB. The paper does not state the voiceprint's length: {node:in2.out_shape[1]}, as in VoiceFilter, reproduces the file sizes it reports. Also not stated: the overlap check's activations and last layer, drawn here in their plainest form, and the time step. Drawn for {node:in1.out_shape[1]} frames; the count does not depend on it."
+}

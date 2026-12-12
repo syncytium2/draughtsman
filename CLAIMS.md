@@ -250,11 +250,14 @@ ecapa: clean
 lenet: clean
 lstm: clean
 mlp: clean
+pyannote_segmentation: clean
 resnet: clean
+td_speakerbeam: clean
 transformer: clean
 unet: clean
 vae: clean
 voicefilter: clean
+voicefilter_lite: clean
 whisper: clean
 tube: clean
 ```

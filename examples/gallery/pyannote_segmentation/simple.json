@@ -1,0 +1,131 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "pyannote segmentation in brief",
+  "subtitle": "{model.params:,} parameters",
+  "stages": [
+    {
+      "id": "audio",
+      "name": "a stretch of conversation",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "raw audio, {stage.out_shape[2]:,} samples"
+      ]
+    },
+    {
+      "id": "listen",
+      "name": "describe the sound",
+      "kind": "conv",
+      "nodes": [
+        "n0017",
+        "n0032",
+        "n0033",
+        "n0034",
+        "n0035",
+        "n0036",
+        "n0037",
+        "n0038",
+        "n0039",
+        "n0040",
+        "n0041",
+        "n0042",
+        "n0043",
+        "n0044",
+        "n0045",
+        "n0046",
+        "n0047",
+        "n0049",
+        "n0051",
+        "n0052",
+        "n0053",
+        "n0054",
+        "n0055",
+        "n0056",
+        "n0057",
+        "n0059",
+        "n0060",
+        "n0062",
+        "n0063",
+        "n0064",
+        "n0065",
+        "n0066",
+        "n0068",
+        "n0069",
+        "n0074",
+        "n0075",
+        "n0084",
+        "n0091",
+        "n0093",
+        "n0104",
+        "n0113",
+        "n0120",
+        "n0122",
+        "n0133",
+        "n0142",
+        "n0149",
+        "n0151"
+      ],
+      "detail": [
+        "learned filters, then convolutions"
+      ]
+    },
+    {
+      "id": "follow",
+      "name": "follow the conversation",
+      "kind": "stack",
+      "nodes": [
+        "n0154",
+        "n0199",
+        "n0201",
+        "n0204"
+      ],
+      "detail": [
+        "LSTM layers that read it",
+        "forward and backward"
+      ]
+    },
+    {
+      "id": "who",
+      "name": "who is talking, moment by moment",
+      "kind": "output",
+      "nodes": [
+        "n0207",
+        "n0209",
+        "n0212",
+        "n0214",
+        "n0217",
+        "n0220"
+      ],
+      "detail": [
+        "nobody, one person, or two at once"
+      ],
+      "note": "Three fully connected layers and a softmax."
+    }
+  ],
+  "edges": [
+    {
+      "from": "audio",
+      "to": "listen"
+    },
+    {
+      "from": "listen",
+      "to": "follow"
+    },
+    {
+      "from": "follow",
+      "to": "who"
+    }
+  ],
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Sizes from Bredin and Laurent, 2021 (arXiv:2104.04045), and Plaquet and Bredin, 2023 (arXiv:2310.13025); the layers follow pyannote.audio's code. Every operation in the model is inside one of these boxes. It tells voices apart but does not know whose they are."
+}

@@ -1,0 +1,414 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "pyannote segmentation, layer by layer",
+  "subtitle": "{model.params:,} parameters",
+  "stages": [
+    {
+      "id": "audio",
+      "name": "a stretch of conversation",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "raw audio",
+        "{stage.out_shape[2]:,} samples"
+      ]
+    },
+    {
+      "id": "recipe",
+      "name": "build the filters",
+      "kind": "kernel",
+      "nodes": [
+        "n0032",
+        "n0033",
+        "n0034",
+        "n0035",
+        "n0036",
+        "n0037",
+        "n0038",
+        "n0039",
+        "n0040",
+        "n0041",
+        "n0042",
+        "n0043",
+        "n0044",
+        "n0045",
+        "n0046",
+        "n0047",
+        "n0049",
+        "n0051",
+        "n0052",
+        "n0053",
+        "n0054",
+        "n0055",
+        "n0056",
+        "n0057",
+        "n0059",
+        "n0060",
+        "n0062",
+        "n0063",
+        "n0064",
+        "n0065",
+        "n0066",
+        "n0068",
+        "n0069"
+      ],
+      "detail": [
+        "each band: a lower edge and a width",
+        "{stage.params} learned numbers make",
+        "{node:n0074.out_shape[1]} filters of {node:n0069.out_shape[2]} samples"
+      ],
+      "note": "SincNet. The filter values are computed from the band edges each time, a cosine and a sine version per band. This does not depend on the audio."
+    },
+    {
+      "id": "norm",
+      "name": "even out the loudness",
+      "kind": "op",
+      "nodes": [
+        "n0017"
+      ],
+      "detail": [
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "sinc",
+      "name": "apply the filters",
+      "kind": "conv",
+      "nodes": [
+        "n0074",
+        "n0075"
+      ],
+      "detail": [
+        "one step every {node:n0074.constants.stride[0]} samples",
+        "then the absolute value",
+        "{stage.out_shape[1]} channels × {stage.out_shape[2]:,} time steps"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "pool1",
+      "name": "keep the strongest of every three",
+      "kind": "reduce",
+      "nodes": [
+        "n0084",
+        "n0091",
+        "n0093"
+      ],
+      "detail": [
+        "then normalize, with a leaky ReLU",
+        "{stage.out_shape[2]:,} time steps"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      },
+      "note": "Max pooling, instance normalization, leaky ReLU."
+    },
+    {
+      "id": "conv2",
+      "name": "second convolution",
+      "kind": "conv",
+      "nodes": [
+        "n0104"
+      ],
+      "detail": [
+        "filters of {node:n0104.weight_shape[2]}, {stage.out_shape[1]} channels",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "pool2",
+      "name": "keep the strongest of every three",
+      "kind": "reduce",
+      "nodes": [
+        "n0113",
+        "n0120",
+        "n0122"
+      ],
+      "detail": [
+        "then normalize, with a leaky ReLU",
+        "{stage.out_shape[2]:,} time steps"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      },
+      "note": "Max pooling, instance normalization, leaky ReLU."
+    },
+    {
+      "id": "conv3",
+      "name": "third convolution",
+      "kind": "conv",
+      "nodes": [
+        "n0133"
+      ],
+      "detail": [
+        "filters of {node:n0133.weight_shape[2]}, {stage.out_shape[1]} channels",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "pool3",
+      "name": "keep the strongest of every three",
+      "kind": "reduce",
+      "nodes": [
+        "n0142",
+        "n0149",
+        "n0151"
+      ],
+      "detail": [
+        "then normalize, with a leaky ReLU",
+        "{stage.out_shape[2]:,} time steps"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      },
+      "note": "Max pooling, instance normalization, leaky ReLU."
+    },
+    {
+      "id": "lstm",
+      "name": "LSTM, reading both ways",
+      "kind": "stack",
+      "nodes": [
+        "n0154",
+        "n0199",
+        "n0201",
+        "n0204"
+      ],
+      "detail": [
+        "four layers, {node:n0199.out_shape[2]} units each way",
+        "{node:n0204.out_shape[2]} numbers per time step",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0204.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      },
+      "note": "One traced operation holding all four layers. Its gates are inside aten::lstm and cannot be drawn from the trace."
+    },
+    {
+      "id": "fc1",
+      "name": "fully connected + leaky ReLU",
+      "kind": "stack",
+      "nodes": [
+        "n0207",
+        "n0209"
+      ],
+      "detail": [
+        "{node:n0207.weight_shape[1]} → {node:n0207.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "fc2",
+      "name": "fully connected + leaky ReLU",
+      "kind": "stack",
+      "nodes": [
+        "n0212",
+        "n0214"
+      ],
+      "detail": [
+        "{node:n0212.weight_shape[1]} → {node:n0212.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "cls",
+      "name": "score the choices",
+      "kind": "stack",
+      "nodes": [
+        "n0217"
+      ],
+      "detail": [
+        "{node:n0217.weight_shape[1]} → {node:n0217.weight_shape[0]}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -1,
+          -2
+        ],
+        "labels": [
+          "channels",
+          "time steps"
+        ]
+      }
+    },
+    {
+      "id": "who",
+      "name": "softmax: who is talking",
+      "kind": "output",
+      "nodes": [
+        "n0220"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} moments × {stage.out_shape[2]} choices:",
+        "nobody, one of three people,",
+        "or two of them at once"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "recipe",
+      "to": "sinc"
+    },
+    {
+      "from": "audio",
+      "to": "norm"
+    },
+    {
+      "from": "norm",
+      "to": "sinc"
+    },
+    {
+      "from": "sinc",
+      "to": "pool1"
+    },
+    {
+      "from": "pool1",
+      "to": "conv2"
+    },
+    {
+      "from": "conv2",
+      "to": "pool2"
+    },
+    {
+      "from": "pool2",
+      "to": "conv3"
+    },
+    {
+      "from": "conv3",
+      "to": "pool3"
+    },
+    {
+      "from": "pool3",
+      "to": "lstm"
+    },
+    {
+      "from": "lstm",
+      "to": "fc1"
+    },
+    {
+      "from": "fc1",
+      "to": "fc2"
+    },
+    {
+      "from": "fc2",
+      "to": "cls"
+    },
+    {
+      "from": "cls",
+      "to": "who"
+    }
+  ],
+  "constants": {
+    "n0074.constants.stride": "Architectural: stated in the 2021 paper."
+  },
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Sizes from Bredin and Laurent, 2021 (arXiv:2104.04045), and Plaquet and Bredin, 2023 (arXiv:2310.13025); the layers follow pyannote.audio's code. The released model, segmentation-3.0, needs a sign-up and was not opened, but its weight file is the size these layers predict. It reads 10 s of audio at a time, at 16 kHz. Dropout, used only in training, is left out."
+}

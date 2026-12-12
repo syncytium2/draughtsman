@@ -1,0 +1,1108 @@
+{
+  "draughtsman": "0",
+  "model": {
+    "target": "voicefilter_lite:build_voicefilter_lite",
+    "input_shapes": [
+      [
+        1,
+        75,
+        512
+      ],
+      [
+        1,
+        256
+      ]
+    ],
+    "input_dtypes": [
+      "float32",
+      "float32"
+    ],
+    "params": 2255553,
+    "parameters": {
+      "lstm1.bias_hh_l0": 1024,
+      "lstm1.bias_ih_l0": 1024,
+      "lstm1.weight_hh_l0": 262144,
+      "lstm1.weight_ih_l0": 786432,
+      "lstm2.bias_hh_l0": 1024,
+      "lstm2.bias_ih_l0": 1024,
+      "lstm2.weight_hh_l0": 262144,
+      "lstm2.weight_ih_l0": 262144,
+      "lstm3.bias_hh_l0": 1024,
+      "lstm3.bias_ih_l0": 1024,
+      "lstm3.weight_hh_l0": 262144,
+      "lstm3.weight_ih_l0": 262144,
+      "mask.bias": 512,
+      "mask.weight": 131072,
+      "noise1.bias": 64,
+      "noise1.weight": 16384,
+      "noise2.bias": 64,
+      "noise2.weight": 4096,
+      "noise_out.bias": 1,
+      "noise_out.weight": 64
+    },
+    "parameter_shapes": {
+      "lstm1.bias_hh_l0": [
+        1024
+      ],
+      "lstm1.bias_ih_l0": [
+        1024
+      ],
+      "lstm1.weight_hh_l0": [
+        1024,
+        256
+      ],
+      "lstm1.weight_ih_l0": [
+        1024,
+        768
+      ],
+      "lstm2.bias_hh_l0": [
+        1024
+      ],
+      "lstm2.bias_ih_l0": [
+        1024
+      ],
+      "lstm2.weight_hh_l0": [
+        1024,
+        256
+      ],
+      "lstm2.weight_ih_l0": [
+        1024,
+        256
+      ],
+      "lstm3.bias_hh_l0": [
+        1024
+      ],
+      "lstm3.bias_ih_l0": [
+        1024
+      ],
+      "lstm3.weight_hh_l0": [
+        1024,
+        256
+      ],
+      "lstm3.weight_ih_l0": [
+        1024,
+        256
+      ],
+      "mask.bias": [
+        512
+      ],
+      "mask.weight": [
+        512,
+        256
+      ],
+      "noise1.bias": [
+        64
+      ],
+      "noise1.weight": [
+        64,
+        256
+      ],
+      "noise2.bias": [
+        64
+      ],
+      "noise2.weight": [
+        64,
+        64
+      ],
+      "noise_out.bias": [
+        1
+      ],
+      "noise_out.weight": [
+        1,
+        64
+      ]
+    }
+  },
+  "tracer": {
+    "backend": "torch.jit.trace",
+    "torch": "2.13.0"
+  },
+  "hazards": [
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 328,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    },
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 361,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    }
+  ],
+  "classification": {
+    "rule": "A node is structural if its kind is in structural_kinds: literals, list and tuple plumbing, attribute lookup, int/tensor crossings, shape queries, and no-op tensor moves. Everything that changes a tensor's values is substantive and must be covered by the spec (SPEC.md §5).",
+    "structural_kinds": [
+      "prim::Constant",
+      "prim::ListConstruct",
+      "prim::TupleConstruct",
+      "prim::ListUnpack",
+      "prim::TupleUnpack",
+      "prim::GetAttr",
+      "prim::NumToTensor",
+      "aten::Int",
+      "aten::ScalarImplicit",
+      "aten::size",
+      "aten::detach",
+      "aten::contiguous"
+    ],
+    "nodes_total": 101,
+    "nodes_substantive": 20,
+    "nodes_structural": 81
+  },
+  "params_attributed": 2255553,
+  "params_fully_attributed": true,
+  "inputs": [
+    {
+      "id": "in1",
+      "value": "noisy",
+      "shape": [
+        1,
+        75,
+        512
+      ]
+    },
+    {
+      "id": "in2",
+      "value": "voiceprint",
+      "shape": [
+        1,
+        256
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "producer": "n0100",
+      "value": "35",
+      "shape": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0008",
+      "kind": "aten::unsqueeze",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 63,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "in2",
+        "n0007"
+      ],
+      "tensor_inputs": [
+        "in2"
+      ],
+      "outputs": [
+        {
+          "value": "11",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1
+      }
+    },
+    {
+      "id": "n0017",
+      "kind": "aten::expand",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 63,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0008",
+        "n0015",
+        "n0016"
+      ],
+      "tensor_inputs": [
+        "n0008",
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "v",
+          "shape": [
+            1,
+            75,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": false
+      }
+    },
+    {
+      "id": "n0020",
+      "kind": "aten::cat",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 64,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0018",
+        "n0019"
+      ],
+      "tensor_inputs": [
+        "in1",
+        "n0017"
+      ],
+      "outputs": [
+        {
+          "value": "input.1",
+          "shape": [
+            1,
+            75,
+            768
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        768
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 2
+      }
+    },
+    {
+      "id": "n0036",
+      "kind": "aten::zeros",
+      "module": "lstm1",
+      "source": {
+        "file": "rnn.py",
+        "line": 1125,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0035",
+        "n0026",
+        "n0025",
+        "n0024",
+        "n0023"
+      ],
+      "tensor_inputs": [
+        "n0020"
+      ],
+      "outputs": [
+        {
+          "value": "hx.1",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0038",
+      "kind": "aten::zeros",
+      "module": "lstm1",
+      "source": {
+        "file": "rnn.py",
+        "line": 1132,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0037",
+        "n0026",
+        "n0025",
+        "n0024",
+        "n0023"
+      ],
+      "tensor_inputs": [
+        "n0020"
+      ],
+      "outputs": [
+        {
+          "value": "hx.3",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0041",
+      "kind": "aten::lstm",
+      "module": "lstm1",
+      "source": {
+        "file": "rnn.py",
+        "line": 1164,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0020",
+        "n0039",
+        "n0040",
+        "n0022",
+        "n0028",
+        "n0021",
+        "n0023",
+        "n0023",
+        "n0022"
+      ],
+      "tensor_inputs": [
+        "n0020",
+        "n0036",
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "input.3",
+          "shape": [
+            1,
+            75,
+            256
+          ]
+        },
+        {
+          "value": "57",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        },
+        {
+          "value": "58",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        256
+      ],
+      "params": 1050624,
+      "param_names": [
+        "lstm1.bias_hh_l0",
+        "lstm1.bias_ih_l0",
+        "lstm1.weight_hh_l0",
+        "lstm1.weight_ih_l0"
+      ],
+      "weight_shape": null,
+      "constants": {
+        "has_biases": true,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "train": false,
+        "bidirectional": false,
+        "batch_first": true
+      }
+    },
+    {
+      "id": "n0057",
+      "kind": "aten::zeros",
+      "module": "lstm2",
+      "source": {
+        "file": "rnn.py",
+        "line": 1125,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0056",
+        "n0047",
+        "n0046",
+        "n0045",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0041"
+      ],
+      "outputs": [
+        {
+          "value": "hx.5",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0059",
+      "kind": "aten::zeros",
+      "module": "lstm2",
+      "source": {
+        "file": "rnn.py",
+        "line": 1132,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0058",
+        "n0047",
+        "n0046",
+        "n0045",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0041"
+      ],
+      "outputs": [
+        {
+          "value": "hx.7",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0062",
+      "kind": "aten::lstm",
+      "module": "lstm2",
+      "source": {
+        "file": "rnn.py",
+        "line": 1164,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0041",
+        "n0060",
+        "n0061",
+        "n0043",
+        "n0049",
+        "n0042",
+        "n0044",
+        "n0044",
+        "n0043"
+      ],
+      "tensor_inputs": [
+        "n0041",
+        "n0057",
+        "n0059"
+      ],
+      "outputs": [
+        {
+          "value": "input.5",
+          "shape": [
+            1,
+            75,
+            256
+          ]
+        },
+        {
+          "value": "80",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        },
+        {
+          "value": "81",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        256
+      ],
+      "params": 526336,
+      "param_names": [
+        "lstm2.bias_hh_l0",
+        "lstm2.bias_ih_l0",
+        "lstm2.weight_hh_l0",
+        "lstm2.weight_ih_l0"
+      ],
+      "weight_shape": null,
+      "constants": {
+        "has_biases": true,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "train": false,
+        "bidirectional": false,
+        "batch_first": true
+      }
+    },
+    {
+      "id": "n0078",
+      "kind": "aten::zeros",
+      "module": "lstm3",
+      "source": {
+        "file": "rnn.py",
+        "line": 1125,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0077",
+        "n0068",
+        "n0067",
+        "n0066",
+        "n0065"
+      ],
+      "tensor_inputs": [
+        "n0062"
+      ],
+      "outputs": [
+        {
+          "value": "hx.9",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0080",
+      "kind": "aten::zeros",
+      "module": "lstm3",
+      "source": {
+        "file": "rnn.py",
+        "line": 1132,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0079",
+        "n0068",
+        "n0067",
+        "n0066",
+        "n0065"
+      ],
+      "tensor_inputs": [
+        "n0062"
+      ],
+      "outputs": [
+        {
+          "value": "hx",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        256
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0083",
+      "kind": "aten::lstm",
+      "module": "lstm3",
+      "source": {
+        "file": "rnn.py",
+        "line": 1164,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0062",
+        "n0081",
+        "n0082",
+        "n0064",
+        "n0070",
+        "n0063",
+        "n0065",
+        "n0065",
+        "n0064"
+      ],
+      "tensor_inputs": [
+        "n0062",
+        "n0078",
+        "n0080"
+      ],
+      "outputs": [
+        {
+          "value": "input.7",
+          "shape": [
+            1,
+            75,
+            256
+          ]
+        },
+        {
+          "value": "103",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        },
+        {
+          "value": "104",
+          "shape": [
+            1,
+            1,
+            256
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        256
+      ],
+      "params": 526336,
+      "param_names": [
+        "lstm3.bias_hh_l0",
+        "lstm3.bias_ih_l0",
+        "lstm3.weight_hh_l0",
+        "lstm3.weight_ih_l0"
+      ],
+      "weight_shape": null,
+      "constants": {
+        "has_biases": true,
+        "num_layers": 1,
+        "dropout": 0.0,
+        "train": false,
+        "bidirectional": false,
+        "batch_first": true
+      }
+    },
+    {
+      "id": "n0086",
+      "kind": "aten::linear",
+      "module": "mask",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0083",
+        "n0085",
+        "n0084"
+      ],
+      "tensor_inputs": [
+        "n0083"
+      ],
+      "outputs": [
+        {
+          "value": "107",
+          "shape": [
+            1,
+            75,
+            512
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        512
+      ],
+      "params": 131584,
+      "param_names": [
+        "mask.bias",
+        "mask.weight"
+      ],
+      "weight_shape": [
+        512,
+        256
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0087",
+      "kind": "aten::sigmoid",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 67,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0086"
+      ],
+      "tensor_inputs": [
+        "n0086"
+      ],
+      "outputs": [
+        {
+          "value": "28",
+          "shape": [
+            1,
+            75,
+            512
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        512
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0088",
+      "kind": "aten::mul",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 67,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0087",
+        "in1"
+      ],
+      "tensor_inputs": [
+        "n0087",
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "29",
+          "shape": [
+            1,
+            75,
+            512
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        512
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0091",
+      "kind": "aten::linear",
+      "module": "noise1",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0083",
+        "n0090",
+        "n0089"
+      ],
+      "tensor_inputs": [
+        "n0083"
+      ],
+      "outputs": [
+        {
+          "value": "110",
+          "shape": [
+            1,
+            75,
+            64
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        64
+      ],
+      "params": 16448,
+      "param_names": [
+        "noise1.bias",
+        "noise1.weight"
+      ],
+      "weight_shape": [
+        64,
+        256
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0092",
+      "kind": "aten::relu",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 68,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0091"
+      ],
+      "tensor_inputs": [
+        "n0091"
+      ],
+      "outputs": [
+        {
+          "value": "input.9",
+          "shape": [
+            1,
+            75,
+            64
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        64
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0095",
+      "kind": "aten::linear",
+      "module": "noise2",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0092",
+        "n0094",
+        "n0093"
+      ],
+      "tensor_inputs": [
+        "n0092"
+      ],
+      "outputs": [
+        {
+          "value": "113",
+          "shape": [
+            1,
+            75,
+            64
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        64
+      ],
+      "params": 4160,
+      "param_names": [
+        "noise2.bias",
+        "noise2.weight"
+      ],
+      "weight_shape": [
+        64,
+        64
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0096",
+      "kind": "aten::relu",
+      "module": null,
+      "source": {
+        "file": "voicefilter_lite.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0095"
+      ],
+      "tensor_inputs": [
+        "n0095"
+      ],
+      "outputs": [
+        {
+          "value": "input",
+          "shape": [
+            1,
+            75,
+            64
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        64
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0099",
+      "kind": "aten::linear",
+      "module": "noise_out",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0096",
+        "n0098",
+        "n0097"
+      ],
+      "tensor_inputs": [
+        "n0096"
+      ],
+      "outputs": [
+        {
+          "value": "116",
+          "shape": [
+            1,
+            75,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        75,
+        1
+      ],
+      "params": 65,
+      "param_names": [
+        "noise_out.bias",
+        "noise_out.weight"
+      ],
+      "weight_shape": [
+        1,
+        64
+      ],
+      "constants": {}
+    }
+  ]
+}

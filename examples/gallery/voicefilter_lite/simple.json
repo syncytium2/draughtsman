@@ -1,0 +1,115 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "VoiceFilter-Lite in brief",
+  "subtitle": "{model.params:,} parameters, without the network that makes the voiceprint",
+  "stages": [
+    {
+      "id": "voice",
+      "name": "voiceprint",
+      "kind": "input",
+      "nodes": [
+        "in2"
+      ],
+      "detail": [
+        "who to listen for"
+      ]
+    },
+    {
+      "id": "noisy",
+      "name": "noisy speech features",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "what the recognizer would have read"
+      ]
+    },
+    {
+      "id": "follow",
+      "name": "follow the wanted voice",
+      "kind": "stack",
+      "nodes": [
+        "n0008",
+        "n0017",
+        "n0020",
+        "n0036",
+        "n0038",
+        "n0041",
+        "n0057",
+        "n0059",
+        "n0062",
+        "n0078",
+        "n0080",
+        "n0083",
+        "n0086",
+        "n0087"
+      ],
+      "detail": [
+        "LSTM layers, then a mask:",
+        "how much of each number to keep"
+      ],
+      "note": "Joining the voiceprint, the three LSTM layers, and the layer that makes the mask."
+    },
+    {
+      "id": "out",
+      "name": "mask × noisy features",
+      "kind": "output",
+      "nodes": [
+        "n0088"
+      ],
+      "detail": [
+        "mostly the wanted talker,",
+        "passed to the recognizer"
+      ]
+    },
+    {
+      "id": "overlap",
+      "name": "is someone talking over them?",
+      "kind": "output",
+      "nodes": [
+        "n0091",
+        "n0092",
+        "n0095",
+        "n0096",
+        "n0099"
+      ],
+      "detail": [
+        "sets how hard to filter"
+      ],
+      "note": "The paper's noise-type prediction."
+    }
+  ],
+  "edges": [
+    {
+      "from": "voice",
+      "to": "follow"
+    },
+    {
+      "from": "noisy",
+      "to": "follow"
+    },
+    {
+      "from": "follow",
+      "to": "out"
+    },
+    {
+      "from": "noisy",
+      "to": "out"
+    },
+    {
+      "from": "follow",
+      "to": "overlap"
+    }
+  ],
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Drawn from the paper (Wang et al., 2020, arXiv:2009.04323); we know of no code from its authors. Every operation in the model is inside one of these boxes. The paper does not state the voiceprint's length: {node:in2.out_shape[1]}, as in VoiceFilter, reproduces the file sizes it reports."
+}

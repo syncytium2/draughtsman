@@ -1,0 +1,2768 @@
+{
+  "draughtsman": "0",
+  "model": {
+    "target": "pyannote_segmentation:build_pyannote_segmentation",
+    "input_shape": [
+      1,
+      1,
+      160000
+    ],
+    "input_dtype": "float32",
+    "input_shapes": [
+      [
+        1,
+        1,
+        160000
+      ]
+    ],
+    "input_dtypes": [
+      "float32"
+    ],
+    "params": 1473265,
+    "parameters": {
+      "classifier.bias": 7,
+      "classifier.weight": 896,
+      "conv2.bias": 60,
+      "conv2.weight": 24000,
+      "conv3.bias": 60,
+      "conv3.weight": 18000,
+      "fc1.bias": 128,
+      "fc1.weight": 32768,
+      "fc2.bias": 128,
+      "fc2.weight": 16384,
+      "lstm.bias_hh_l0": 512,
+      "lstm.bias_hh_l0_reverse": 512,
+      "lstm.bias_hh_l1": 512,
+      "lstm.bias_hh_l1_reverse": 512,
+      "lstm.bias_hh_l2": 512,
+      "lstm.bias_hh_l2_reverse": 512,
+      "lstm.bias_hh_l3": 512,
+      "lstm.bias_hh_l3_reverse": 512,
+      "lstm.bias_ih_l0": 512,
+      "lstm.bias_ih_l0_reverse": 512,
+      "lstm.bias_ih_l1": 512,
+      "lstm.bias_ih_l1_reverse": 512,
+      "lstm.bias_ih_l2": 512,
+      "lstm.bias_ih_l2_reverse": 512,
+      "lstm.bias_ih_l3": 512,
+      "lstm.bias_ih_l3_reverse": 512,
+      "lstm.weight_hh_l0": 65536,
+      "lstm.weight_hh_l0_reverse": 65536,
+      "lstm.weight_hh_l1": 65536,
+      "lstm.weight_hh_l1_reverse": 65536,
+      "lstm.weight_hh_l2": 65536,
+      "lstm.weight_hh_l2_reverse": 65536,
+      "lstm.weight_hh_l3": 65536,
+      "lstm.weight_hh_l3_reverse": 65536,
+      "lstm.weight_ih_l0": 30720,
+      "lstm.weight_ih_l0_reverse": 30720,
+      "lstm.weight_ih_l1": 131072,
+      "lstm.weight_ih_l1_reverse": 131072,
+      "lstm.weight_ih_l2": 131072,
+      "lstm.weight_ih_l2_reverse": 131072,
+      "lstm.weight_ih_l3": 131072,
+      "lstm.weight_ih_l3_reverse": 131072,
+      "norm0.bias": 1,
+      "norm0.weight": 1,
+      "norm1.bias": 80,
+      "norm1.weight": 80,
+      "norm2.bias": 60,
+      "norm2.weight": 60,
+      "norm3.bias": 60,
+      "norm3.weight": 60,
+      "sinc.band": 40,
+      "sinc.low": 40
+    },
+    "parameter_shapes": {
+      "classifier.bias": [
+        7
+      ],
+      "classifier.weight": [
+        7,
+        128
+      ],
+      "conv2.bias": [
+        60
+      ],
+      "conv2.weight": [
+        60,
+        80,
+        5
+      ],
+      "conv3.bias": [
+        60
+      ],
+      "conv3.weight": [
+        60,
+        60,
+        5
+      ],
+      "fc1.bias": [
+        128
+      ],
+      "fc1.weight": [
+        128,
+        256
+      ],
+      "fc2.bias": [
+        128
+      ],
+      "fc2.weight": [
+        128,
+        128
+      ],
+      "lstm.bias_hh_l0": [
+        512
+      ],
+      "lstm.bias_hh_l0_reverse": [
+        512
+      ],
+      "lstm.bias_hh_l1": [
+        512
+      ],
+      "lstm.bias_hh_l1_reverse": [
+        512
+      ],
+      "lstm.bias_hh_l2": [
+        512
+      ],
+      "lstm.bias_hh_l2_reverse": [
+        512
+      ],
+      "lstm.bias_hh_l3": [
+        512
+      ],
+      "lstm.bias_hh_l3_reverse": [
+        512
+      ],
+      "lstm.bias_ih_l0": [
+        512
+      ],
+      "lstm.bias_ih_l0_reverse": [
+        512
+      ],
+      "lstm.bias_ih_l1": [
+        512
+      ],
+      "lstm.bias_ih_l1_reverse": [
+        512
+      ],
+      "lstm.bias_ih_l2": [
+        512
+      ],
+      "lstm.bias_ih_l2_reverse": [
+        512
+      ],
+      "lstm.bias_ih_l3": [
+        512
+      ],
+      "lstm.bias_ih_l3_reverse": [
+        512
+      ],
+      "lstm.weight_hh_l0": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l0_reverse": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l1": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l1_reverse": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l2": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l2_reverse": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l3": [
+        512,
+        128
+      ],
+      "lstm.weight_hh_l3_reverse": [
+        512,
+        128
+      ],
+      "lstm.weight_ih_l0": [
+        512,
+        60
+      ],
+      "lstm.weight_ih_l0_reverse": [
+        512,
+        60
+      ],
+      "lstm.weight_ih_l1": [
+        512,
+        256
+      ],
+      "lstm.weight_ih_l1_reverse": [
+        512,
+        256
+      ],
+      "lstm.weight_ih_l2": [
+        512,
+        256
+      ],
+      "lstm.weight_ih_l2_reverse": [
+        512,
+        256
+      ],
+      "lstm.weight_ih_l3": [
+        512,
+        256
+      ],
+      "lstm.weight_ih_l3_reverse": [
+        512,
+        256
+      ],
+      "norm0.bias": [
+        1
+      ],
+      "norm0.weight": [
+        1
+      ],
+      "norm1.bias": [
+        80
+      ],
+      "norm1.weight": [
+        80
+      ],
+      "norm2.bias": [
+        60
+      ],
+      "norm2.weight": [
+        60
+      ],
+      "norm3.bias": [
+        60
+      ],
+      "norm3.weight": [
+        60
+      ],
+      "sinc.band": [
+        40,
+        1
+      ],
+      "sinc.low": [
+        40,
+        1
+      ]
+    }
+  },
+  "tracer": {
+    "backend": "torch.jit.trace",
+    "torch": "2.13.0"
+  },
+  "hazards": [
+    {
+      "kind": "python_value_baked",
+      "file": "functional.py",
+      "line": 2916,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    },
+    {
+      "kind": "python_value_baked",
+      "file": "instancenorm.py",
+      "line": 116,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    },
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 328,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    },
+    {
+      "kind": "python_value_baked",
+      "file": "rnn.py",
+      "line": 361,
+      "internal": true,
+      "message": "Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!"
+    }
+  ],
+  "classification": {
+    "rule": "A node is structural if its kind is in structural_kinds: literals, list and tuple plumbing, attribute lookup, int/tensor crossings, shape queries, and no-op tensor moves. Everything that changes a tensor's values is substantive and must be covered by the spec (SPEC.md §5).",
+    "structural_kinds": [
+      "prim::Constant",
+      "prim::ListConstruct",
+      "prim::TupleConstruct",
+      "prim::ListUnpack",
+      "prim::TupleUnpack",
+      "prim::GetAttr",
+      "prim::NumToTensor",
+      "aten::Int",
+      "aten::ScalarImplicit",
+      "aten::size",
+      "aten::detach",
+      "aten::contiguous"
+    ],
+    "nodes_total": 221,
+    "nodes_substantive": 57,
+    "nodes_structural": 164
+  },
+  "params_attributed": 1473265,
+  "params_fully_attributed": true,
+  "inputs": [
+    {
+      "id": "in1",
+      "value": "audio",
+      "shape": [
+        1,
+        1,
+        160000
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "producer": "n0220",
+      "value": "67",
+      "shape": [
+        1,
+        589,
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0017",
+      "kind": "aten::instance_norm",
+      "module": "norm0",
+      "source": {
+        "file": "functional.py",
+        "line": 2953,
+        "function": "instance_norm",
+        "internal": true
+      },
+      "inputs": [
+        "in1",
+        "n0016",
+        "n0015",
+        "n0014",
+        "n0014",
+        "n0013",
+        "n0012",
+        "n0011",
+        "n0013"
+      ],
+      "tensor_inputs": [
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "x.1",
+          "shape": [
+            1,
+            1,
+            160000
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1,
+        160000
+      ],
+      "params": 2,
+      "param_names": [
+        "norm0.bias",
+        "norm0.weight"
+      ],
+      "weight_shape": [
+        1
+      ],
+      "constants": {
+        "use_input_stats": true,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0032",
+      "kind": "aten::abs",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 63,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0031"
+      ],
+      "tensor_inputs": [],
+      "outputs": [
+        {
+          "value": "89",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 40,
+      "param_names": [
+        "sinc.low"
+      ],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0033",
+      "kind": "aten::add",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 63,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0032",
+        "n0027",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0032"
+      ],
+      "outputs": [
+        {
+          "value": "low.1",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0034",
+      "kind": "aten::add",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 64,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0033",
+        "n0027",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0033"
+      ],
+      "outputs": [
+        {
+          "value": "91",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0035",
+      "kind": "aten::abs",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 64,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0030"
+      ],
+      "tensor_inputs": [],
+      "outputs": [
+        {
+          "value": "92",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 40,
+      "param_names": [
+        "sinc.band"
+      ],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0036",
+      "kind": "aten::add",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 64,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0034",
+        "n0035",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0034",
+        "n0035"
+      ],
+      "outputs": [
+        {
+          "value": "93",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0037",
+      "kind": "aten::clamp",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 64,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0036",
+        "n0025",
+        "n0024"
+      ],
+      "tensor_inputs": [
+        "n0036"
+      ],
+      "outputs": [
+        {
+          "value": "high",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "min": 50,
+        "max": 8000.0
+      }
+    },
+    {
+      "id": "n0038",
+      "kind": "aten::sub",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 66,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0037",
+        "n0033",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0037",
+        "n0033"
+      ],
+      "outputs": [
+        {
+          "value": "band.1",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0039",
+      "kind": "aten::matmul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 67,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0033",
+        "n0029"
+      ],
+      "tensor_inputs": [
+        "n0033"
+      ],
+      "outputs": [
+        {
+          "value": "a",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0040",
+      "kind": "aten::matmul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 67,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0037",
+        "n0029"
+      ],
+      "tensor_inputs": [
+        "n0037"
+      ],
+      "outputs": [
+        {
+          "value": "b",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0041",
+      "kind": "aten::div",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 68,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0029",
+        "n0023"
+      ],
+      "tensor_inputs": [],
+      "outputs": [
+        {
+          "value": "half_time",
+          "shape": [
+            1,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0042",
+      "kind": "aten::sin",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0040"
+      ],
+      "outputs": [
+        {
+          "value": "99",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0043",
+      "kind": "aten::sin",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0039"
+      ],
+      "tensor_inputs": [
+        "n0039"
+      ],
+      "outputs": [
+        {
+          "value": "100",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0044",
+      "kind": "aten::sub",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0042",
+        "n0043",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0042",
+        "n0043"
+      ],
+      "outputs": [
+        {
+          "value": "101",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0045",
+      "kind": "aten::div",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0044",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0044",
+        "n0041"
+      ],
+      "outputs": [
+        {
+          "value": "102",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0046",
+      "kind": "aten::mul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 69,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0045",
+        "n0028"
+      ],
+      "tensor_inputs": [
+        "n0045"
+      ],
+      "outputs": [
+        {
+          "value": "left.1",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0047",
+      "kind": "aten::mul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 70,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0038",
+        "n0023"
+      ],
+      "tensor_inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "104",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0049",
+      "kind": "aten::flip",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 70,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0046",
+        "n0048"
+      ],
+      "tensor_inputs": [
+        "n0046"
+      ],
+      "outputs": [
+        {
+          "value": "106",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dims": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "n0051",
+      "kind": "aten::cat",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 70,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0050",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0046",
+        "n0047",
+        "n0049"
+      ],
+      "outputs": [
+        {
+          "value": "cosine",
+          "shape": [
+            40,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0052",
+      "kind": "aten::cos",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0039"
+      ],
+      "tensor_inputs": [
+        "n0039"
+      ],
+      "outputs": [
+        {
+          "value": "109",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0053",
+      "kind": "aten::cos",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0040"
+      ],
+      "outputs": [
+        {
+          "value": "110",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0054",
+      "kind": "aten::sub",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0052",
+        "n0053",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0052",
+        "n0053"
+      ],
+      "outputs": [
+        {
+          "value": "111",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0055",
+      "kind": "aten::div",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0054",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0054",
+        "n0041"
+      ],
+      "outputs": [
+        {
+          "value": "112",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0056",
+      "kind": "aten::mul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0055",
+        "n0028"
+      ],
+      "tensor_inputs": [
+        "n0055"
+      ],
+      "outputs": [
+        {
+          "value": "left",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0057",
+      "kind": "aten::zeros_like",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 72,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0038",
+        "n0022",
+        "n0022",
+        "n0022",
+        "n0021",
+        "n0022"
+      ],
+      "tensor_inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "114",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "device": false
+      }
+    },
+    {
+      "id": "n0059",
+      "kind": "aten::flip",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 72,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0056",
+        "n0058"
+      ],
+      "tensor_inputs": [
+        "n0056"
+      ],
+      "outputs": [
+        {
+          "value": "116",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dims": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "n0060",
+      "kind": "aten::neg",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 72,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0059"
+      ],
+      "tensor_inputs": [
+        "n0059"
+      ],
+      "outputs": [
+        {
+          "value": "117",
+          "shape": [
+            40,
+            125
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        125
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0062",
+      "kind": "aten::cat",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 72,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0061",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0056",
+        "n0057",
+        "n0060"
+      ],
+      "outputs": [
+        {
+          "value": "sine",
+          "shape": [
+            40,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0063",
+      "kind": "aten::mul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 73,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0038",
+        "n0023"
+      ],
+      "tensor_inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "120",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0064",
+      "kind": "aten::div",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 73,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0051",
+        "n0063"
+      ],
+      "tensor_inputs": [
+        "n0051",
+        "n0063"
+      ],
+      "outputs": [
+        {
+          "value": "121",
+          "shape": [
+            40,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0065",
+      "kind": "aten::mul",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 73,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0038",
+        "n0023"
+      ],
+      "tensor_inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        {
+          "value": "122",
+          "shape": [
+            40,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0066",
+      "kind": "aten::div",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 73,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0062",
+        "n0065"
+      ],
+      "tensor_inputs": [
+        "n0062",
+        "n0065"
+      ],
+      "outputs": [
+        {
+          "value": "123",
+          "shape": [
+            40,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        40,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0068",
+      "kind": "aten::cat",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 73,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0067",
+        "n0020"
+      ],
+      "tensor_inputs": [
+        "n0064",
+        "n0066"
+      ],
+      "outputs": [
+        {
+          "value": "filters",
+          "shape": [
+            80,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        80,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 0
+      }
+    },
+    {
+      "id": "n0069",
+      "kind": "aten::unsqueeze",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0068",
+        "n0026"
+      ],
+      "tensor_inputs": [
+        "n0068"
+      ],
+      "outputs": [
+        {
+          "value": "126",
+          "shape": [
+            80,
+            1,
+            251
+          ]
+        }
+      ],
+      "out_shape": [
+        80,
+        1,
+        251
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1
+      }
+    },
+    {
+      "id": "n0074",
+      "kind": "aten::_convolution",
+      "module": "sinc",
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0017",
+        "n0069",
+        "n0022",
+        "n0070",
+        "n0071",
+        "n0072",
+        "n0021",
+        "n0073",
+        "n0026",
+        "n0021",
+        "n0021",
+        "n0018",
+        "n0018"
+      ],
+      "tensor_inputs": [
+        "n0017",
+        "n0069"
+      ],
+      "outputs": [
+        {
+          "value": "131",
+          "shape": [
+            1,
+            80,
+            15975
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        15975
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "stride": [
+          10
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0075",
+      "kind": "aten::abs",
+      "module": null,
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 95,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0074"
+      ],
+      "tensor_inputs": [
+        "n0074"
+      ],
+      "outputs": [
+        {
+          "value": "input.1",
+          "shape": [
+            1,
+            80,
+            15975
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        15975
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0084",
+      "kind": "aten::max_pool1d",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 747,
+        "function": "_max_pool1d",
+        "internal": true
+      },
+      "inputs": [
+        "n0075",
+        "n0077",
+        "n0078",
+        "n0080",
+        "n0082",
+        "n0083"
+      ],
+      "tensor_inputs": [
+        "n0075"
+      ],
+      "outputs": [
+        {
+          "value": "input.3",
+          "shape": [
+            1,
+            80,
+            5325
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        5325
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "kernel_size": [
+          3
+        ],
+        "stride": [],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "ceil_mode": false
+      }
+    },
+    {
+      "id": "n0091",
+      "kind": "aten::instance_norm",
+      "module": "norm1",
+      "source": {
+        "file": "functional.py",
+        "line": 2953,
+        "function": "instance_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0084",
+        "n0090",
+        "n0089",
+        "n0088",
+        "n0088",
+        "n0087",
+        "n0086",
+        "n0085",
+        "n0087"
+      ],
+      "tensor_inputs": [
+        "n0084"
+      ],
+      "outputs": [
+        {
+          "value": "input.5",
+          "shape": [
+            1,
+            80,
+            5325
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        5325
+      ],
+      "params": 160,
+      "param_names": [
+        "norm1.bias",
+        "norm1.weight"
+      ],
+      "weight_shape": [
+        80
+      ],
+      "constants": {
+        "use_input_stats": true,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0093",
+      "kind": "aten::leaky_relu",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 1969,
+        "function": "leaky_relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0091",
+        "n0092"
+      ],
+      "tensor_inputs": [
+        "n0091"
+      ],
+      "outputs": [
+        {
+          "value": "input.7",
+          "shape": [
+            1,
+            80,
+            5325
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        5325
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "negative_slope": 0.01
+      }
+    },
+    {
+      "id": "n0104",
+      "kind": "aten::_convolution",
+      "module": "conv2",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0093",
+        "n0099",
+        "n0098",
+        "n0100",
+        "n0101",
+        "n0102",
+        "n0095",
+        "n0103",
+        "n0097",
+        "n0095",
+        "n0095",
+        "n0094",
+        "n0094"
+      ],
+      "tensor_inputs": [
+        "n0093"
+      ],
+      "outputs": [
+        {
+          "value": "input.9",
+          "shape": [
+            1,
+            60,
+            5321
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        5321
+      ],
+      "params": 24060,
+      "param_names": [
+        "conv2.bias",
+        "conv2.weight"
+      ],
+      "weight_shape": [
+        60,
+        80,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0113",
+      "kind": "aten::max_pool1d",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 747,
+        "function": "_max_pool1d",
+        "internal": true
+      },
+      "inputs": [
+        "n0104",
+        "n0106",
+        "n0107",
+        "n0109",
+        "n0111",
+        "n0112"
+      ],
+      "tensor_inputs": [
+        "n0104"
+      ],
+      "outputs": [
+        {
+          "value": "input.11",
+          "shape": [
+            1,
+            60,
+            1773
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        1773
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "kernel_size": [
+          3
+        ],
+        "stride": [],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "ceil_mode": false
+      }
+    },
+    {
+      "id": "n0120",
+      "kind": "aten::instance_norm",
+      "module": "norm2",
+      "source": {
+        "file": "functional.py",
+        "line": 2953,
+        "function": "instance_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0113",
+        "n0119",
+        "n0118",
+        "n0117",
+        "n0117",
+        "n0116",
+        "n0115",
+        "n0114",
+        "n0116"
+      ],
+      "tensor_inputs": [
+        "n0113"
+      ],
+      "outputs": [
+        {
+          "value": "input.13",
+          "shape": [
+            1,
+            60,
+            1773
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        1773
+      ],
+      "params": 120,
+      "param_names": [
+        "norm2.bias",
+        "norm2.weight"
+      ],
+      "weight_shape": [
+        60
+      ],
+      "constants": {
+        "use_input_stats": true,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0122",
+      "kind": "aten::leaky_relu",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 1969,
+        "function": "leaky_relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0120",
+        "n0121"
+      ],
+      "tensor_inputs": [
+        "n0120"
+      ],
+      "outputs": [
+        {
+          "value": "input.15",
+          "shape": [
+            1,
+            60,
+            1773
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        1773
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "negative_slope": 0.01
+      }
+    },
+    {
+      "id": "n0133",
+      "kind": "aten::_convolution",
+      "module": "conv3",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0122",
+        "n0128",
+        "n0127",
+        "n0129",
+        "n0130",
+        "n0131",
+        "n0124",
+        "n0132",
+        "n0126",
+        "n0124",
+        "n0124",
+        "n0123",
+        "n0123"
+      ],
+      "tensor_inputs": [
+        "n0122"
+      ],
+      "outputs": [
+        {
+          "value": "input.17",
+          "shape": [
+            1,
+            60,
+            1769
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        1769
+      ],
+      "params": 18060,
+      "param_names": [
+        "conv3.bias",
+        "conv3.weight"
+      ],
+      "weight_shape": [
+        60,
+        60,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0142",
+      "kind": "aten::max_pool1d",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 747,
+        "function": "_max_pool1d",
+        "internal": true
+      },
+      "inputs": [
+        "n0133",
+        "n0135",
+        "n0136",
+        "n0138",
+        "n0140",
+        "n0141"
+      ],
+      "tensor_inputs": [
+        "n0133"
+      ],
+      "outputs": [
+        {
+          "value": "input.19",
+          "shape": [
+            1,
+            60,
+            589
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        589
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "kernel_size": [
+          3
+        ],
+        "stride": [],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "ceil_mode": false
+      }
+    },
+    {
+      "id": "n0149",
+      "kind": "aten::instance_norm",
+      "module": "norm3",
+      "source": {
+        "file": "functional.py",
+        "line": 2953,
+        "function": "instance_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0142",
+        "n0148",
+        "n0147",
+        "n0146",
+        "n0146",
+        "n0145",
+        "n0144",
+        "n0143",
+        "n0145"
+      ],
+      "tensor_inputs": [
+        "n0142"
+      ],
+      "outputs": [
+        {
+          "value": "input.21",
+          "shape": [
+            1,
+            60,
+            589
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        589
+      ],
+      "params": 120,
+      "param_names": [
+        "norm3.bias",
+        "norm3.weight"
+      ],
+      "weight_shape": [
+        60
+      ],
+      "constants": {
+        "use_input_stats": true,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0151",
+      "kind": "aten::leaky_relu",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 1969,
+        "function": "leaky_relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0149",
+        "n0150"
+      ],
+      "tensor_inputs": [
+        "n0149"
+      ],
+      "outputs": [
+        {
+          "value": "x",
+          "shape": [
+            1,
+            60,
+            589
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        60,
+        589
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "negative_slope": 0.01
+      }
+    },
+    {
+      "id": "n0154",
+      "kind": "aten::transpose",
+      "module": null,
+      "source": {
+        "file": "pyannote_segmentation.py",
+        "line": 99,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0151",
+        "n0152",
+        "n0153"
+      ],
+      "tensor_inputs": [
+        "n0151"
+      ],
+      "outputs": [
+        {
+          "value": "input.23",
+          "shape": [
+            1,
+            589,
+            60
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        60
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 1,
+        "arg2": 2
+      }
+    },
+    {
+      "id": "n0199",
+      "kind": "aten::zeros",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1125,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0198",
+        "n0161",
+        "n0160",
+        "n0159",
+        "n0158"
+      ],
+      "tensor_inputs": [
+        "n0154"
+      ],
+      "outputs": [
+        {
+          "value": "hx.1",
+          "shape": [
+            8,
+            1,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        8,
+        1,
+        128
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0201",
+      "kind": "aten::zeros",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1132,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0200",
+        "n0161",
+        "n0160",
+        "n0159",
+        "n0158"
+      ],
+      "tensor_inputs": [
+        "n0154"
+      ],
+      "outputs": [
+        {
+          "value": "hx",
+          "shape": [
+            8,
+            1,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        8,
+        1,
+        128
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 6,
+        "device": false
+      }
+    },
+    {
+      "id": "n0204",
+      "kind": "aten::lstm",
+      "module": "lstm",
+      "source": {
+        "file": "rnn.py",
+        "line": 1164,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0154",
+        "n0202",
+        "n0203",
+        "n0157",
+        "n0156",
+        "n0155",
+        "n0158",
+        "n0157",
+        "n0157"
+      ],
+      "tensor_inputs": [
+        "n0154",
+        "n0199",
+        "n0201"
+      ],
+      "outputs": [
+        {
+          "value": "input.25",
+          "shape": [
+            1,
+            589,
+            256
+          ]
+        },
+        {
+          "value": "225",
+          "shape": [
+            8,
+            1,
+            128
+          ]
+        },
+        {
+          "value": "226",
+          "shape": [
+            8,
+            1,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        256
+      ],
+      "params": 1380352,
+      "param_names": [
+        "lstm.bias_hh_l0",
+        "lstm.bias_hh_l0_reverse",
+        "lstm.bias_hh_l1",
+        "lstm.bias_hh_l1_reverse",
+        "lstm.bias_hh_l2",
+        "lstm.bias_hh_l2_reverse",
+        "lstm.bias_hh_l3",
+        "lstm.bias_hh_l3_reverse",
+        "lstm.bias_ih_l0",
+        "lstm.bias_ih_l0_reverse",
+        "lstm.bias_ih_l1",
+        "lstm.bias_ih_l1_reverse",
+        "lstm.bias_ih_l2",
+        "lstm.bias_ih_l2_reverse",
+        "lstm.bias_ih_l3",
+        "lstm.bias_ih_l3_reverse",
+        "lstm.weight_hh_l0",
+        "lstm.weight_hh_l0_reverse",
+        "lstm.weight_hh_l1",
+        "lstm.weight_hh_l1_reverse",
+        "lstm.weight_hh_l2",
+        "lstm.weight_hh_l2_reverse",
+        "lstm.weight_hh_l3",
+        "lstm.weight_hh_l3_reverse",
+        "lstm.weight_ih_l0",
+        "lstm.weight_ih_l0_reverse",
+        "lstm.weight_ih_l1",
+        "lstm.weight_ih_l1_reverse",
+        "lstm.weight_ih_l2",
+        "lstm.weight_ih_l2_reverse",
+        "lstm.weight_ih_l3",
+        "lstm.weight_ih_l3_reverse"
+      ],
+      "weight_shape": null,
+      "constants": {
+        "has_biases": true,
+        "num_layers": 4,
+        "dropout": 0.0,
+        "train": false,
+        "bidirectional": true,
+        "batch_first": true
+      }
+    },
+    {
+      "id": "n0207",
+      "kind": "aten::linear",
+      "module": "fc1",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0204",
+        "n0206",
+        "n0205"
+      ],
+      "tensor_inputs": [
+        "n0204"
+      ],
+      "outputs": [
+        {
+          "value": "input.27",
+          "shape": [
+            1,
+            589,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        128
+      ],
+      "params": 32896,
+      "param_names": [
+        "fc1.bias",
+        "fc1.weight"
+      ],
+      "weight_shape": [
+        128,
+        256
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0209",
+      "kind": "aten::leaky_relu",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 1969,
+        "function": "leaky_relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0207",
+        "n0208"
+      ],
+      "tensor_inputs": [
+        "n0207"
+      ],
+      "outputs": [
+        {
+          "value": "input.29",
+          "shape": [
+            1,
+            589,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        128
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "negative_slope": 0.01
+      }
+    },
+    {
+      "id": "n0212",
+      "kind": "aten::linear",
+      "module": "fc2",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0209",
+        "n0211",
+        "n0210"
+      ],
+      "tensor_inputs": [
+        "n0209"
+      ],
+      "outputs": [
+        {
+          "value": "input.31",
+          "shape": [
+            1,
+            589,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        128
+      ],
+      "params": 16512,
+      "param_names": [
+        "fc2.bias",
+        "fc2.weight"
+      ],
+      "weight_shape": [
+        128,
+        128
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0214",
+      "kind": "aten::leaky_relu",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 1969,
+        "function": "leaky_relu",
+        "internal": true
+      },
+      "inputs": [
+        "n0212",
+        "n0213"
+      ],
+      "tensor_inputs": [
+        "n0212"
+      ],
+      "outputs": [
+        {
+          "value": "input.33",
+          "shape": [
+            1,
+            589,
+            128
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        128
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "negative_slope": 0.01
+      }
+    },
+    {
+      "id": "n0217",
+      "kind": "aten::linear",
+      "module": "classifier",
+      "source": {
+        "file": "linear.py",
+        "line": 134,
+        "function": "forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0214",
+        "n0216",
+        "n0215"
+      ],
+      "tensor_inputs": [
+        "n0214"
+      ],
+      "outputs": [
+        {
+          "value": "input",
+          "shape": [
+            1,
+            589,
+            7
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        7
+      ],
+      "params": 903,
+      "param_names": [
+        "classifier.bias",
+        "classifier.weight"
+      ],
+      "weight_shape": [
+        7,
+        128
+      ],
+      "constants": {}
+    },
+    {
+      "id": "n0220",
+      "kind": "aten::log_softmax",
+      "module": null,
+      "source": {
+        "file": "functional.py",
+        "line": 2315,
+        "function": "log_softmax",
+        "internal": true
+      },
+      "inputs": [
+        "n0217",
+        "n0218",
+        "n0219"
+      ],
+      "tensor_inputs": [
+        "n0217"
+      ],
+      "outputs": [
+        {
+          "value": "67",
+          "shape": [
+            1,
+            589,
+            7
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        589,
+        7
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": -1
+      }
+    }
+  ]
+}

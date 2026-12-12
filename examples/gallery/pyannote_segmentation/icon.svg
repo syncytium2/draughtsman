@@ -1,0 +1,25 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="pyannote segmentation — who is talking, and when" viewBox="106.98 38.89 246.03 681.72">
+<title>pyannote segmentation — who is talking, and when</title>
+<desc>pyannote segmentation — who is talking, and when: 6 stages over 57 traced operations, 1473265 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(104.09 36)">
+<path class="ds-edge ds-edge-solid" data-from="audio" data-to="sinc" d="M125.91 61.5 C125.91 88.5 125.91 88.5 125.91 115.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="sinc" data-to="conv" d="M125.91 186 C125.91 213 125.91 213 125.91 240" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="conv" data-to="lstm" d="M125.91 310.5 C125.91 337.5 125.91 337.5 125.91 364.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="lstm" data-to="fc" d="M125.91 435 C125.91 462 125.91 462 125.91 489" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="fc" data-to="who" d="M125.91 547 C125.91 574 125.91 574 125.91 601" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="audio"><rect x="44.62" y="16" width="162.57" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="sinc"><rect x="36.81" y="115.5" width="178.19" height="70.5" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="conv"><rect x="51.34" y="240" width="149.13" height="70.5" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="lstm"><rect x="18.33" y="364.5" width="215.15" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="fc"><rect x="25.99" y="489" width="199.84" height="58" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="who"><rect x="16" y="601" width="219.81" height="70.5" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+
+</svg>

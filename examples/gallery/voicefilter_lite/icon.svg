@@ -1,0 +1,27 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="VoiceFilter-Lite — small enough to run on a phone" viewBox="5.63 41.63 463.46 539.24">
+<title>VoiceFilter-Lite — small enough to run on a phone</title>
+<desc>VoiceFilter-Lite — small enough to run on a phone: 7 stages over 20 traced operations, 2255553 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(0 36)">
+<path class="ds-edge ds-edge-solid" data-from="voice" data-to="join" d="M135.63 74 C135.63 101 178.38 101 178.38 128" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="noisy" data-to="join" d="M344.82 74 C344.82 101 178.38 101 178.38 128" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="join" data-to="lstm" d="M178.38 173.5 C178.38 200.5 190.22 200.5 190.22 227.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="lstm" data-to="overlap" d="M190.22 298 C190.22 325 114.25 325 114.25 352" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="lstm" data-to="mask" d="M190.22 298 C190.22 328.12 332.61 328.12 332.61 358.25" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mask" data-to="out" d="M332.61 416.25 C332.61 446.38 289.85 446.38 289.85 476.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="noisy" data-to="out" d="M344.82 74 C344.82 101 352.37 101 352.37 128 C352.37 150.75 352.37 150.75 352.37 173.5 C352.37 200.5 394.86 200.5 394.86 227.5 C394.86 262.75 394.86 262.75 394.86 298 C394.86 325 458.72 325 458.72 352 C458.72 387.25 458.72 387.25 458.72 422.5 C458.72 449.5 289.85 449.5 289.85 476.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="voice"><rect x="42.05" y="16" width="187.15" height="58" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="noisy"><rect x="255.2" y="16" width="179.24" height="58" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-concat" data-stage="join"><rect x="67.05" y="128" width="222.66" height="45.5" rx="4" style="fill:var(--ds-fill-concat,#ece6f2);stroke:var(--ds-stroke-concat,#8d7ba8);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="lstm"><rect x="91.35" y="227.5" width="197.73" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="overlap"><rect x="16" y="352" width="196.5" height="70.5" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="mask"><rect x="238.5" y="358.25" width="188.23" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="out"><rect x="215.82" y="476.5" width="148.07" height="58" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+</svg>

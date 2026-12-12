@@ -190,6 +190,9 @@ MEASURED = {
     "unet": NOISE, "whisper": NOISE,
     "ecapa": NOISE,                        # looked at 2026-12-12: a thin column
     "voicefilter": NOISE,                  # looked at 2026-12-12: a thin column
+    "voicefilter_lite": NOISE,             # looked at 2026-12-12: a thin column
+    "pyannote_segmentation": NOISE,        # looked at 2026-12-12: a thin column
+    "td_speakerbeam": NOISE,               # looked at 2026-12-12: two thin columns
 }
 
 

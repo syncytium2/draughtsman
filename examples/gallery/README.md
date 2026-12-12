@@ -10,7 +10,9 @@
 > corrections are the most valuable thing here — read them first.
 
 Every model is written out in full in [`models.py`](models.py),
-[`whisper_tiny.py`](whisper_tiny.py), [`voicefilter.py`](voicefilter.py) and
+[`whisper_tiny.py`](whisper_tiny.py), [`voicefilter.py`](voicefilter.py),
+[`voicefilter_lite.py`](voicefilter_lite.py), [`td_speakerbeam.py`](td_speakerbeam.py),
+[`pyannote_segmentation.py`](pyannote_segmentation.py) and
 [`ecapa_tdnn.py`](ecapa_tdnn.py), so the gallery reproduces from this repo
 alone: no torchvision, no downloads, no pinned third-party version. Weights are
 random. These draw architectures, not trained models.
@@ -30,9 +32,12 @@ random. These draw architectures, not trained models.
 | [`whisper`](whisper/) | encoder–decoder, cross-attention | **broke two things** |
 | [`ecapa`](ecapa/) | time convolutions, attentive pooling | held; its parameter count matches the released weights |
 | [`voicefilter`](voicefilter/) | speaker-conditioned mask, conv + LSTM | held; drawn from the paper alone, for a 700 px column |
+| [`voicefilter_lite`](voicefilter_lite/) | streaming LSTM mask, two outputs | held; drawn from the paper, whose file sizes its count reproduces |
+| [`td_speakerbeam`](td_speakerbeam/) | dilated convolutions steered by a second network | held; drawn from the paper; `repeat` verified 8, 7 and 24 copies of one layer |
+| [`pyannote_segmentation`](pyannote_segmentation/) | filters computed from their band edges, two-way LSTM | held; its count matches the released file's size |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 3,009 traced nodes, 727 substantive, one spec and one green coverage
+Totals: 5,112 traced nodes, 1142 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.
@@ -59,15 +64,18 @@ makes a claim about scope, and scope is not something the trace can check.
 
 ## Some models at three levels of detail
 
-[`voicefilter`](voicefilter/) and [`ecapa`](ecapa/) are each drawn three times from
-one trace, for a 700 px column:
+The models below are each drawn three times from one trace, for a 700 px column. The
+simple figure has the fewest boxes that still hold every operation. The medium one
+is the gallery figure, grouped by what each part does. The detailed one goes layer
+by layer, with tensors drawn to scale.
 
-- `simple.svg` ([VoiceFilter](voicefilter/simple.svg), [ECAPA-TDNN](ecapa/simple.svg)): the fewest boxes that still hold every
-  operation.
-- `figure.svg` ([VoiceFilter](voicefilter/figure.svg), [ECAPA-TDNN](ecapa/figure.svg)): the gallery figure, grouped by what each
-  part does.
-- `detailed.svg` ([VoiceFilter](voicefilter/detailed.svg),
-  [ECAPA-TDNN](ecapa/detailed.svg)): layer by layer, with tensors drawn to scale.
+| model | simple | medium | detailed |
+|---|---|---|---|
+| VoiceFilter | [simple](voicefilter/simple.svg) | [medium](voicefilter/figure.svg) | [detailed](voicefilter/detailed.svg) |
+| VoiceFilter-Lite | [simple](voicefilter_lite/simple.svg) | [medium](voicefilter_lite/figure.svg) | [detailed](voicefilter_lite/detailed.svg) |
+| Time-domain SpeakerBeam | [simple](td_speakerbeam/simple.svg) | [medium](td_speakerbeam/figure.svg) | [detailed](td_speakerbeam/detailed.svg) |
+| ECAPA-TDNN | [simple](ecapa/simple.svg) | [medium](ecapa/figure.svg) | [detailed](ecapa/detailed.svg) |
+| pyannote segmentation | [simple](pyannote_segmentation/simple.svg) | [medium](pyannote_segmentation/figure.svg) | [detailed](pyannote_segmentation/detailed.svg) |
 
 All three read the same `graph.json`, so they cannot disagree about a number, and
 `tests/test_levels.py` holds the outer two to the checks every gallery figure gets.

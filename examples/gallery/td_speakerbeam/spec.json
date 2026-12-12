@@ -1,0 +1,536 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "Time-domain SpeakerBeam — a clip says whom to keep",
+  "subtitle": "{model.params:,} parameters, including the part that learns the voice",
+  "stages": [
+    {
+      "id": "clip",
+      "name": "a clip of the wanted talker",
+      "kind": "input",
+      "nodes": [
+        "in2"
+      ],
+      "detail": [
+        "on their own, raw audio"
+      ]
+    },
+    {
+      "id": "mix",
+      "name": "everyone talking at once",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "raw audio"
+      ]
+    },
+    {
+      "id": "cenc",
+      "name": "turn the clip into features",
+      "kind": "conv",
+      "nodes": [
+        "n0026",
+        "n0027",
+        "n0037",
+        "n0041",
+        "n0042",
+        "n0049"
+      ],
+      "detail": [
+        "{node:n0026.out_shape[1]} learned waveform filters",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "enc",
+      "name": "turn the mixture into features",
+      "kind": "conv",
+      "nodes": [
+        "n0399",
+        "n0400"
+      ],
+      "detail": [
+        "{node:n0399.out_shape[1]} learned waveform filters,",
+        "{node:n0399.weight_shape[2]} samples long",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "cblock",
+      "name": "listen to the clip",
+      "kind": "conv",
+      "nodes": [
+        "n0084",
+        "n0086",
+        "n0089",
+        "n0096",
+        "n0098",
+        "n0101",
+        "n0108",
+        "n0109",
+        "n0123",
+        "n0125",
+        "n0128",
+        "n0135",
+        "n0137",
+        "n0140",
+        "n0147",
+        "n0148",
+        "n0162",
+        "n0164",
+        "n0167",
+        "n0174",
+        "n0176",
+        "n0179",
+        "n0186",
+        "n0187",
+        "n0201",
+        "n0203",
+        "n0206",
+        "n0213",
+        "n0215",
+        "n0218",
+        "n0225",
+        "n0226",
+        "n0240",
+        "n0242",
+        "n0245",
+        "n0252",
+        "n0254",
+        "n0257",
+        "n0264",
+        "n0265",
+        "n0279",
+        "n0281",
+        "n0284",
+        "n0291",
+        "n0293",
+        "n0296",
+        "n0303",
+        "n0304",
+        "n0318",
+        "n0320",
+        "n0323",
+        "n0330",
+        "n0332",
+        "n0335",
+        "n0342",
+        "n0343",
+        "n0357",
+        "n0359",
+        "n0362",
+        "n0369",
+        "n0371",
+        "n0374",
+        "n0381",
+        "n0382"
+      ],
+      "detail": [
+        "eight layers, reaching further each time",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "b1",
+      "name": "first pass over the mixture",
+      "kind": "conv",
+      "nodes": [
+        "n0410",
+        "n0414",
+        "n0415",
+        "n0422",
+        "n0457",
+        "n0459",
+        "n0462",
+        "n0469",
+        "n0471",
+        "n0474",
+        "n0481",
+        "n0482",
+        "n0496",
+        "n0498",
+        "n0501",
+        "n0508",
+        "n0510",
+        "n0513",
+        "n0520",
+        "n0521",
+        "n0535",
+        "n0537",
+        "n0540",
+        "n0547",
+        "n0549",
+        "n0552",
+        "n0559",
+        "n0560",
+        "n0574",
+        "n0576",
+        "n0579",
+        "n0586",
+        "n0588",
+        "n0591",
+        "n0598",
+        "n0599",
+        "n0613",
+        "n0615",
+        "n0618",
+        "n0625",
+        "n0627",
+        "n0630",
+        "n0637",
+        "n0638",
+        "n0652",
+        "n0654",
+        "n0657",
+        "n0664",
+        "n0666",
+        "n0669",
+        "n0676",
+        "n0677",
+        "n0691",
+        "n0693",
+        "n0696",
+        "n0703",
+        "n0705",
+        "n0708",
+        "n0715",
+        "n0716",
+        "n0730",
+        "n0732",
+        "n0735",
+        "n0742",
+        "n0744",
+        "n0747",
+        "n0754",
+        "n0755"
+      ],
+      "detail": [
+        "eight layers, reaching further each time",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "mean",
+      "name": "average over the clip",
+      "kind": "reduce",
+      "nodes": [
+        "n0387"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} numbers that sum up the voice"
+      ]
+    },
+    {
+      "id": "adapt",
+      "name": "turn features up or down",
+      "kind": "op",
+      "nodes": [
+        "n0756"
+      ],
+      "detail": [
+        "features × the voice summary"
+      ],
+      "note": "The adaptation layer: the only place the clip steers the rest."
+    },
+    {
+      "id": "rest",
+      "name": "pick out the voice",
+      "kind": "conv",
+      "nodes": [
+        "n0791",
+        "n0793",
+        "n0796",
+        "n0803",
+        "n0805",
+        "n0808",
+        "n0815",
+        "n0816",
+        "n0830",
+        "n0832",
+        "n0835",
+        "n0842",
+        "n0844",
+        "n0847",
+        "n0854",
+        "n0855",
+        "n0869",
+        "n0871",
+        "n0874",
+        "n0881",
+        "n0883",
+        "n0886",
+        "n0893",
+        "n0894",
+        "n0908",
+        "n0910",
+        "n0913",
+        "n0920",
+        "n0922",
+        "n0925",
+        "n0932",
+        "n0933",
+        "n0947",
+        "n0949",
+        "n0952",
+        "n0959",
+        "n0961",
+        "n0964",
+        "n0971",
+        "n0972",
+        "n0986",
+        "n0988",
+        "n0991",
+        "n0998",
+        "n1000",
+        "n1003",
+        "n1010",
+        "n1011",
+        "n1025",
+        "n1027",
+        "n1030",
+        "n1037",
+        "n1039",
+        "n1042",
+        "n1049",
+        "n1050",
+        "n1064",
+        "n1066",
+        "n1069",
+        "n1076",
+        "n1078",
+        "n1081",
+        "n1088",
+        "n1089",
+        "n1124",
+        "n1126",
+        "n1129",
+        "n1136",
+        "n1138",
+        "n1141",
+        "n1148",
+        "n1149",
+        "n1163",
+        "n1165",
+        "n1168",
+        "n1175",
+        "n1177",
+        "n1180",
+        "n1187",
+        "n1188",
+        "n1202",
+        "n1204",
+        "n1207",
+        "n1214",
+        "n1216",
+        "n1219",
+        "n1226",
+        "n1227",
+        "n1241",
+        "n1243",
+        "n1246",
+        "n1253",
+        "n1255",
+        "n1258",
+        "n1265",
+        "n1266",
+        "n1280",
+        "n1282",
+        "n1285",
+        "n1292",
+        "n1294",
+        "n1297",
+        "n1304",
+        "n1305",
+        "n1319",
+        "n1321",
+        "n1324",
+        "n1331",
+        "n1333",
+        "n1336",
+        "n1343",
+        "n1344",
+        "n1358",
+        "n1360",
+        "n1363",
+        "n1370",
+        "n1372",
+        "n1375",
+        "n1382",
+        "n1383",
+        "n1397",
+        "n1399",
+        "n1402",
+        "n1409",
+        "n1411",
+        "n1414",
+        "n1421",
+        "n1422",
+        "n1457",
+        "n1459",
+        "n1462",
+        "n1469",
+        "n1471",
+        "n1474",
+        "n1481",
+        "n1482",
+        "n1496",
+        "n1498",
+        "n1501",
+        "n1508",
+        "n1510",
+        "n1513",
+        "n1520",
+        "n1521",
+        "n1535",
+        "n1537",
+        "n1540",
+        "n1547",
+        "n1549",
+        "n1552",
+        "n1559",
+        "n1560",
+        "n1574",
+        "n1576",
+        "n1579",
+        "n1586",
+        "n1588",
+        "n1591",
+        "n1598",
+        "n1599",
+        "n1613",
+        "n1615",
+        "n1618",
+        "n1625",
+        "n1627",
+        "n1630",
+        "n1637",
+        "n1638",
+        "n1652",
+        "n1654",
+        "n1657",
+        "n1664",
+        "n1666",
+        "n1669",
+        "n1676",
+        "n1677",
+        "n1691",
+        "n1693",
+        "n1696",
+        "n1703",
+        "n1705",
+        "n1708",
+        "n1715",
+        "n1716",
+        "n1730",
+        "n1732",
+        "n1735",
+        "n1742",
+        "n1744",
+        "n1747",
+        "n1754",
+        "n1755"
+      ],
+      "detail": [
+        "three more passes of eight layers",
+        "{stage.params:,} parameters, most of the model"
+      ]
+    },
+    {
+      "id": "mask",
+      "name": "predict the mask",
+      "kind": "op",
+      "nodes": [
+        "n1766",
+        "n1767"
+      ],
+      "detail": [
+        "for each feature: 0 = remove, 1 = keep",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "apply",
+      "name": "mask × mixture features",
+      "kind": "op",
+      "nodes": [
+        "n1768"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} features × {stage.out_shape[2]:,} time steps"
+      ]
+    },
+    {
+      "id": "out",
+      "name": "the wanted voice",
+      "kind": "output",
+      "nodes": [
+        "n1780"
+      ],
+      "detail": [
+        "turned back into audio",
+        "{stage.params:,} parameters"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "clip",
+      "to": "cenc"
+    },
+    {
+      "from": "cenc",
+      "to": "cblock"
+    },
+    {
+      "from": "cblock",
+      "to": "mean"
+    },
+    {
+      "from": "mean",
+      "to": "adapt"
+    },
+    {
+      "from": "mix",
+      "to": "enc"
+    },
+    {
+      "from": "enc",
+      "to": "b1"
+    },
+    {
+      "from": "b1",
+      "to": "adapt"
+    },
+    {
+      "from": "adapt",
+      "to": "rest"
+    },
+    {
+      "from": "rest",
+      "to": "mask"
+    },
+    {
+      "from": "mask",
+      "to": "apply"
+    },
+    {
+      "from": "apply",
+      "to": "out"
+    },
+    {
+      "from": "enc",
+      "to": "apply"
+    }
+  ],
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Drawn from the paper (Delcroix et al., 2020, arXiv:2001.08378), with layer details from Conv-TasNet (Luo and Mesgarani, arXiv:1809.07454v1), which it builds on. This is the time-domain version. The original SpeakerBeam (2019, doi:10.1109/JSTSP.2019.2922820) works on spectrograms with LSTMs. The paper gives no parameter count. Not stated either: the voice summary's length, which must match the {node:n0387.out_shape[1]} channels it multiplies; the layers before the clip's block, taken to match the mixture's; and the mask's last step, taken as a sigmoid."
+}

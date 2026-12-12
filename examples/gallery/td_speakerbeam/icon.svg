@@ -1,0 +1,39 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="Time-domain SpeakerBeam — a clip says whom to keep" viewBox="-2.33 33.67 472.89 953.16">
+<title>Time-domain SpeakerBeam — a clip says whom to keep</title>
+<desc>Time-domain SpeakerBeam — a clip says whom to keep: 12 stages over 338 traced operations, 10894160 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(0 36)">
+<path class="ds-edge ds-edge-solid" data-from="clip" data-to="cenc" d="M110.53 61.5 C110.53 91.62 111.11 91.62 111.11 121.75" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="cenc" data-to="cblock" d="M111.11 179.75 C111.11 209.88 111.92 209.88 111.92 240" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="cblock" data-to="mean" d="M111.92 298 C111.92 325 112.88 325 112.88 352" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mean" data-to="adapt" d="M112.88 397.5 C112.88 424.5 113.89 424.5 113.89 451.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mix" data-to="enc" d="M324.68 61.5 C324.68 88.5 325.28 88.5 325.28 115.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="enc" data-to="b1" d="M325.28 186 C325.28 213 326.13 213 326.13 240" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="b1" data-to="adapt" d="M326.13 298 C326.13 325 231.07 325 231.07 352 C231.07 374.75 231.07 374.75 231.07 397.5 C231.07 424.5 113.89 424.5 113.89 451.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="adapt" data-to="rest" d="M113.89 497 C113.89 524 114.86 524 114.86 551" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="rest" data-to="mask" d="M114.86 609 C114.86 636 115.69 636 115.69 663" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mask" data-to="apply" d="M115.69 721 C115.69 748 116.29 748 116.29 775" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="apply" data-to="out" d="M116.29 820.5 C116.29 847.5 116.61 847.5 116.61 874.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="enc" data-to="apply" d="M325.28 186 C325.28 213 452.23 213 452.23 240 C452.23 269 452.23 269 452.23 298 C452.23 325 366.98 325 366.98 352 C366.98 374.75 366.98 374.75 366.98 397.5 C366.98 424.5 324.89 424.5 324.89 451.5 C324.89 474.25 324.89 474.25 324.89 497 C324.89 524 282.76 524 282.76 551 C282.76 580 282.76 580 282.76 609 C282.76 636 240.49 636 240.49 663 C240.49 692 240.49 692 240.49 721 C240.49 748 116.29 748 116.29 775" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="clip"><rect x="26.41" y="16" width="168.23" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="mix"><rect x="243.74" y="16" width="161.87" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="cenc"><rect x="29.47" y="121.75" width="163.28" height="58" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="enc"><rect x="232.33" y="115.5" width="185.9" height="70.5" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="cblock"><rect x="17.81" y="240" width="188.21" height="58" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="b1"><rect x="232.02" y="240" width="188.21" height="58" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-reduce" data-stage="mean"><rect x="26.69" y="352" width="172.38" height="45.5" rx="4" style="fill:var(--ds-fill-reduce,#d5e5ef);stroke:var(--ds-stroke-reduce,#5b829a);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="adapt"><rect x="32.96" y="451.5" width="161.87" height="45.5" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="rest"><rect x="16" y="551" width="197.73" height="58" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="mask"><rect x="22.89" y="663" width="185.59" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="apply"><rect x="36.25" y="775" width="160.08" height="45.5" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="out"><rect x="56.88" y="874.5" width="119.45" height="58" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+
+
+</svg>
