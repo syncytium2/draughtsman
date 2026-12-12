@@ -10,7 +10,8 @@
 > corrections are the most valuable thing here — read them first.
 
 Every model is written out in full in [`models.py`](models.py),
-[`whisper_tiny.py`](whisper_tiny.py) and [`voicefilter.py`](voicefilter.py), so the gallery reproduces from this repo
+[`whisper_tiny.py`](whisper_tiny.py), [`voicefilter.py`](voicefilter.py) and
+[`ecapa_tdnn.py`](ecapa_tdnn.py), so the gallery reproduces from this repo
 alone: no torchvision, no downloads, no pinned third-party version. Weights are
 random. These draw architectures, not trained models.
 
@@ -27,10 +28,11 @@ random. These draw architectures, not trained models.
 | [`transformer`](transformer/) | fused attention, ×4 blocks | gap: repetition |
 | [`lstm`](lstm/) | fused recurrent op | gap: nothing to abstract |
 | [`whisper`](whisper/) | encoder–decoder, cross-attention | **broke two things** |
+| [`ecapa`](ecapa/) | time convolutions, attentive pooling | held; its parameter count matches the released weights |
 | [`voicefilter`](voicefilter/) | speaker-conditioned mask, conv + LSTM | held; drawn from the paper alone, for a 700 px column |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 2,224 traced nodes, 536 substantive, one spec and one green coverage
+Totals: 3,009 traced nodes, 727 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.
@@ -55,17 +57,17 @@ the smoothing applied to the target. One figure serves all of them, and a captio
 naming a single model would have been wrong about the rest. A figure's caption
 makes a claim about scope, and scope is not something the trace can check.
 
-## One model at three levels of detail
+## Some models at three levels of detail
 
-[`voicefilter`](voicefilter/) is drawn three times from one trace, for a 700 px
-column:
+[`voicefilter`](voicefilter/) and [`ecapa`](ecapa/) are each drawn three times from
+one trace, for a 700 px column:
 
-- [`simple.svg`](voicefilter/simple.svg): the fewest boxes that still hold every
+- `simple.svg` ([VoiceFilter](voicefilter/simple.svg), [ECAPA-TDNN](ecapa/simple.svg)): the fewest boxes that still hold every
   operation.
-- [`figure.svg`](voicefilter/figure.svg): the gallery figure, grouped by what each
+- `figure.svg` ([VoiceFilter](voicefilter/figure.svg), [ECAPA-TDNN](ecapa/figure.svg)): the gallery figure, grouped by what each
   part does.
-- [`detailed.svg`](voicefilter/detailed.svg): layer by layer, with each
-  convolution's output drawn to scale.
+- `detailed.svg` ([VoiceFilter](voicefilter/detailed.svg),
+  [ECAPA-TDNN](ecapa/detailed.svg)): layer by layer, with tensors drawn to scale.
 
 All three read the same `graph.json`, so they cannot disagree about a number, and
 `tests/test_levels.py` holds the outer two to the checks every gallery figure gets.

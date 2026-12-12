@@ -1,7 +1,7 @@
 # Third-party notices
 
-This repository is BSD-3-Clause. One file in it is derived from software under a
-different license, and this is where that is said.
+This repository is BSD-3-Clause. Some files in it are derived from software under
+a different license, and this is where that is said.
 
 ## OpenAI Whisper — `examples/gallery/whisper_tiny.py`
 
@@ -53,3 +53,20 @@ either way, which costs nothing and settles it.
 **This file travels with the source distribution.** The wheel contains
 `src/draughtsman` only, so the derived file is not in it; the sdist carries the
 whole tree, including `examples/`, and therefore carries this.
+
+## SpeechBrain — `examples/gallery/ecapa_tdnn.py`
+
+[`examples/gallery/ecapa_tdnn.py`](examples/gallery/ecapa_tdnn.py) writes out
+ECAPA-TDNN in PyTorch, following `speechbrain/lobes/models/ECAPA_TDNN.py` by Hwidong
+Na and the sizes in the released model `speechbrain/spkrec-ecapa-voxceleb`. The
+block structure, the order of the layers, the reflected padding and the pooling are
+that implementation's.
+
+**The file was changed.** Plain `torch` modules replace SpeechBrain's wrappers, and
+the length masks, unused options and training classifier are gone. No weights are
+included.
+
+Upstream: <https://github.com/speechbrain/speechbrain>, under the Apache License,
+Version 2.0. The license is in full in
+[`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt). Upstream had no `NOTICE` file
+when this was written.

@@ -225,7 +225,7 @@ def test_the_glyph_and_chrome_blocks_show_what_they_describe():
 # mechanism: the number is cheap to change and impossible to change by accident.
 BOXED_SHAPE_STAGES = {
     "dual": 6, "lenet": 5, "lstm": 5, "mlp": 5, "resnet": 2,
-    "transformer": 10, "tube": 1, "vae": 10, "voicefilter": 8,
+    "transformer": 10, "tube": 1, "vae": 10, "voicefilter": 8, "ecapa": 5,
     "whisper": 11,
 }
 

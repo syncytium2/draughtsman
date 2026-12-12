@@ -1,0 +1,10006 @@
+{
+  "draughtsman": "0",
+  "model": {
+    "target": "ecapa_tdnn:build_ecapa",
+    "input_shape": [
+      1,
+      80,
+      300
+    ],
+    "input_dtype": "float32",
+    "input_shapes": [
+      [
+        1,
+        80,
+        300
+      ]
+    ],
+    "input_dtypes": [
+      "float32"
+    ],
+    "params": 20767552,
+    "parameters": {
+      "blocks.0.res2net.blocks.0.conv.bias": 128,
+      "blocks.0.res2net.blocks.0.conv.weight": 49152,
+      "blocks.0.res2net.blocks.0.norm.bias": 128,
+      "blocks.0.res2net.blocks.0.norm.weight": 128,
+      "blocks.0.res2net.blocks.1.conv.bias": 128,
+      "blocks.0.res2net.blocks.1.conv.weight": 49152,
+      "blocks.0.res2net.blocks.1.norm.bias": 128,
+      "blocks.0.res2net.blocks.1.norm.weight": 128,
+      "blocks.0.res2net.blocks.2.conv.bias": 128,
+      "blocks.0.res2net.blocks.2.conv.weight": 49152,
+      "blocks.0.res2net.blocks.2.norm.bias": 128,
+      "blocks.0.res2net.blocks.2.norm.weight": 128,
+      "blocks.0.res2net.blocks.3.conv.bias": 128,
+      "blocks.0.res2net.blocks.3.conv.weight": 49152,
+      "blocks.0.res2net.blocks.3.norm.bias": 128,
+      "blocks.0.res2net.blocks.3.norm.weight": 128,
+      "blocks.0.res2net.blocks.4.conv.bias": 128,
+      "blocks.0.res2net.blocks.4.conv.weight": 49152,
+      "blocks.0.res2net.blocks.4.norm.bias": 128,
+      "blocks.0.res2net.blocks.4.norm.weight": 128,
+      "blocks.0.res2net.blocks.5.conv.bias": 128,
+      "blocks.0.res2net.blocks.5.conv.weight": 49152,
+      "blocks.0.res2net.blocks.5.norm.bias": 128,
+      "blocks.0.res2net.blocks.5.norm.weight": 128,
+      "blocks.0.res2net.blocks.6.conv.bias": 128,
+      "blocks.0.res2net.blocks.6.conv.weight": 49152,
+      "blocks.0.res2net.blocks.6.norm.bias": 128,
+      "blocks.0.res2net.blocks.6.norm.weight": 128,
+      "blocks.0.se.conv1.bias": 128,
+      "blocks.0.se.conv1.weight": 131072,
+      "blocks.0.se.conv2.bias": 1024,
+      "blocks.0.se.conv2.weight": 131072,
+      "blocks.0.tdnn1.conv.bias": 1024,
+      "blocks.0.tdnn1.conv.weight": 1048576,
+      "blocks.0.tdnn1.norm.bias": 1024,
+      "blocks.0.tdnn1.norm.weight": 1024,
+      "blocks.0.tdnn2.conv.bias": 1024,
+      "blocks.0.tdnn2.conv.weight": 1048576,
+      "blocks.0.tdnn2.norm.bias": 1024,
+      "blocks.0.tdnn2.norm.weight": 1024,
+      "blocks.1.res2net.blocks.0.conv.bias": 128,
+      "blocks.1.res2net.blocks.0.conv.weight": 49152,
+      "blocks.1.res2net.blocks.0.norm.bias": 128,
+      "blocks.1.res2net.blocks.0.norm.weight": 128,
+      "blocks.1.res2net.blocks.1.conv.bias": 128,
+      "blocks.1.res2net.blocks.1.conv.weight": 49152,
+      "blocks.1.res2net.blocks.1.norm.bias": 128,
+      "blocks.1.res2net.blocks.1.norm.weight": 128,
+      "blocks.1.res2net.blocks.2.conv.bias": 128,
+      "blocks.1.res2net.blocks.2.conv.weight": 49152,
+      "blocks.1.res2net.blocks.2.norm.bias": 128,
+      "blocks.1.res2net.blocks.2.norm.weight": 128,
+      "blocks.1.res2net.blocks.3.conv.bias": 128,
+      "blocks.1.res2net.blocks.3.conv.weight": 49152,
+      "blocks.1.res2net.blocks.3.norm.bias": 128,
+      "blocks.1.res2net.blocks.3.norm.weight": 128,
+      "blocks.1.res2net.blocks.4.conv.bias": 128,
+      "blocks.1.res2net.blocks.4.conv.weight": 49152,
+      "blocks.1.res2net.blocks.4.norm.bias": 128,
+      "blocks.1.res2net.blocks.4.norm.weight": 128,
+      "blocks.1.res2net.blocks.5.conv.bias": 128,
+      "blocks.1.res2net.blocks.5.conv.weight": 49152,
+      "blocks.1.res2net.blocks.5.norm.bias": 128,
+      "blocks.1.res2net.blocks.5.norm.weight": 128,
+      "blocks.1.res2net.blocks.6.conv.bias": 128,
+      "blocks.1.res2net.blocks.6.conv.weight": 49152,
+      "blocks.1.res2net.blocks.6.norm.bias": 128,
+      "blocks.1.res2net.blocks.6.norm.weight": 128,
+      "blocks.1.se.conv1.bias": 128,
+      "blocks.1.se.conv1.weight": 131072,
+      "blocks.1.se.conv2.bias": 1024,
+      "blocks.1.se.conv2.weight": 131072,
+      "blocks.1.tdnn1.conv.bias": 1024,
+      "blocks.1.tdnn1.conv.weight": 1048576,
+      "blocks.1.tdnn1.norm.bias": 1024,
+      "blocks.1.tdnn1.norm.weight": 1024,
+      "blocks.1.tdnn2.conv.bias": 1024,
+      "blocks.1.tdnn2.conv.weight": 1048576,
+      "blocks.1.tdnn2.norm.bias": 1024,
+      "blocks.1.tdnn2.norm.weight": 1024,
+      "blocks.2.res2net.blocks.0.conv.bias": 128,
+      "blocks.2.res2net.blocks.0.conv.weight": 49152,
+      "blocks.2.res2net.blocks.0.norm.bias": 128,
+      "blocks.2.res2net.blocks.0.norm.weight": 128,
+      "blocks.2.res2net.blocks.1.conv.bias": 128,
+      "blocks.2.res2net.blocks.1.conv.weight": 49152,
+      "blocks.2.res2net.blocks.1.norm.bias": 128,
+      "blocks.2.res2net.blocks.1.norm.weight": 128,
+      "blocks.2.res2net.blocks.2.conv.bias": 128,
+      "blocks.2.res2net.blocks.2.conv.weight": 49152,
+      "blocks.2.res2net.blocks.2.norm.bias": 128,
+      "blocks.2.res2net.blocks.2.norm.weight": 128,
+      "blocks.2.res2net.blocks.3.conv.bias": 128,
+      "blocks.2.res2net.blocks.3.conv.weight": 49152,
+      "blocks.2.res2net.blocks.3.norm.bias": 128,
+      "blocks.2.res2net.blocks.3.norm.weight": 128,
+      "blocks.2.res2net.blocks.4.conv.bias": 128,
+      "blocks.2.res2net.blocks.4.conv.weight": 49152,
+      "blocks.2.res2net.blocks.4.norm.bias": 128,
+      "blocks.2.res2net.blocks.4.norm.weight": 128,
+      "blocks.2.res2net.blocks.5.conv.bias": 128,
+      "blocks.2.res2net.blocks.5.conv.weight": 49152,
+      "blocks.2.res2net.blocks.5.norm.bias": 128,
+      "blocks.2.res2net.blocks.5.norm.weight": 128,
+      "blocks.2.res2net.blocks.6.conv.bias": 128,
+      "blocks.2.res2net.blocks.6.conv.weight": 49152,
+      "blocks.2.res2net.blocks.6.norm.bias": 128,
+      "blocks.2.res2net.blocks.6.norm.weight": 128,
+      "blocks.2.se.conv1.bias": 128,
+      "blocks.2.se.conv1.weight": 131072,
+      "blocks.2.se.conv2.bias": 1024,
+      "blocks.2.se.conv2.weight": 131072,
+      "blocks.2.tdnn1.conv.bias": 1024,
+      "blocks.2.tdnn1.conv.weight": 1048576,
+      "blocks.2.tdnn1.norm.bias": 1024,
+      "blocks.2.tdnn1.norm.weight": 1024,
+      "blocks.2.tdnn2.conv.bias": 1024,
+      "blocks.2.tdnn2.conv.weight": 1048576,
+      "blocks.2.tdnn2.norm.bias": 1024,
+      "blocks.2.tdnn2.norm.weight": 1024,
+      "first.conv.bias": 1024,
+      "first.conv.weight": 409600,
+      "first.norm.bias": 1024,
+      "first.norm.weight": 1024,
+      "join.conv.bias": 3072,
+      "join.conv.weight": 9437184,
+      "join.norm.bias": 3072,
+      "join.norm.weight": 3072,
+      "out.bias": 192,
+      "out.weight": 1179648,
+      "pool.conv.bias": 3072,
+      "pool.conv.weight": 393216,
+      "pool.tdnn.conv.bias": 128,
+      "pool.tdnn.conv.weight": 1179648,
+      "pool.tdnn.norm.bias": 128,
+      "pool.tdnn.norm.weight": 128,
+      "pool_norm.bias": 6144,
+      "pool_norm.weight": 6144
+    },
+    "parameter_shapes": {
+      "blocks.0.res2net.blocks.0.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.0.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.0.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.0.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.1.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.1.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.1.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.1.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.2.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.2.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.2.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.2.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.3.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.3.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.3.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.3.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.4.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.4.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.4.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.4.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.5.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.5.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.5.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.5.norm.weight": [
+        128
+      ],
+      "blocks.0.res2net.blocks.6.conv.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.6.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.0.res2net.blocks.6.norm.bias": [
+        128
+      ],
+      "blocks.0.res2net.blocks.6.norm.weight": [
+        128
+      ],
+      "blocks.0.se.conv1.bias": [
+        128
+      ],
+      "blocks.0.se.conv1.weight": [
+        128,
+        1024,
+        1
+      ],
+      "blocks.0.se.conv2.bias": [
+        1024
+      ],
+      "blocks.0.se.conv2.weight": [
+        1024,
+        128,
+        1
+      ],
+      "blocks.0.tdnn1.conv.bias": [
+        1024
+      ],
+      "blocks.0.tdnn1.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.0.tdnn1.norm.bias": [
+        1024
+      ],
+      "blocks.0.tdnn1.norm.weight": [
+        1024
+      ],
+      "blocks.0.tdnn2.conv.bias": [
+        1024
+      ],
+      "blocks.0.tdnn2.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.0.tdnn2.norm.bias": [
+        1024
+      ],
+      "blocks.0.tdnn2.norm.weight": [
+        1024
+      ],
+      "blocks.1.res2net.blocks.0.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.0.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.0.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.0.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.1.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.1.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.1.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.1.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.2.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.2.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.2.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.2.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.3.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.3.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.3.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.3.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.4.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.4.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.4.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.4.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.5.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.5.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.5.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.5.norm.weight": [
+        128
+      ],
+      "blocks.1.res2net.blocks.6.conv.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.6.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.1.res2net.blocks.6.norm.bias": [
+        128
+      ],
+      "blocks.1.res2net.blocks.6.norm.weight": [
+        128
+      ],
+      "blocks.1.se.conv1.bias": [
+        128
+      ],
+      "blocks.1.se.conv1.weight": [
+        128,
+        1024,
+        1
+      ],
+      "blocks.1.se.conv2.bias": [
+        1024
+      ],
+      "blocks.1.se.conv2.weight": [
+        1024,
+        128,
+        1
+      ],
+      "blocks.1.tdnn1.conv.bias": [
+        1024
+      ],
+      "blocks.1.tdnn1.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.1.tdnn1.norm.bias": [
+        1024
+      ],
+      "blocks.1.tdnn1.norm.weight": [
+        1024
+      ],
+      "blocks.1.tdnn2.conv.bias": [
+        1024
+      ],
+      "blocks.1.tdnn2.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.1.tdnn2.norm.bias": [
+        1024
+      ],
+      "blocks.1.tdnn2.norm.weight": [
+        1024
+      ],
+      "blocks.2.res2net.blocks.0.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.0.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.0.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.0.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.1.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.1.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.1.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.1.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.2.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.2.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.2.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.2.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.3.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.3.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.3.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.3.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.4.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.4.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.4.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.4.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.5.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.5.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.5.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.5.norm.weight": [
+        128
+      ],
+      "blocks.2.res2net.blocks.6.conv.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.6.conv.weight": [
+        128,
+        128,
+        3
+      ],
+      "blocks.2.res2net.blocks.6.norm.bias": [
+        128
+      ],
+      "blocks.2.res2net.blocks.6.norm.weight": [
+        128
+      ],
+      "blocks.2.se.conv1.bias": [
+        128
+      ],
+      "blocks.2.se.conv1.weight": [
+        128,
+        1024,
+        1
+      ],
+      "blocks.2.se.conv2.bias": [
+        1024
+      ],
+      "blocks.2.se.conv2.weight": [
+        1024,
+        128,
+        1
+      ],
+      "blocks.2.tdnn1.conv.bias": [
+        1024
+      ],
+      "blocks.2.tdnn1.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.2.tdnn1.norm.bias": [
+        1024
+      ],
+      "blocks.2.tdnn1.norm.weight": [
+        1024
+      ],
+      "blocks.2.tdnn2.conv.bias": [
+        1024
+      ],
+      "blocks.2.tdnn2.conv.weight": [
+        1024,
+        1024,
+        1
+      ],
+      "blocks.2.tdnn2.norm.bias": [
+        1024
+      ],
+      "blocks.2.tdnn2.norm.weight": [
+        1024
+      ],
+      "first.conv.bias": [
+        1024
+      ],
+      "first.conv.weight": [
+        1024,
+        80,
+        5
+      ],
+      "first.norm.bias": [
+        1024
+      ],
+      "first.norm.weight": [
+        1024
+      ],
+      "join.conv.bias": [
+        3072
+      ],
+      "join.conv.weight": [
+        3072,
+        3072,
+        1
+      ],
+      "join.norm.bias": [
+        3072
+      ],
+      "join.norm.weight": [
+        3072
+      ],
+      "out.bias": [
+        192
+      ],
+      "out.weight": [
+        192,
+        6144,
+        1
+      ],
+      "pool.conv.bias": [
+        3072
+      ],
+      "pool.conv.weight": [
+        3072,
+        128,
+        1
+      ],
+      "pool.tdnn.conv.bias": [
+        128
+      ],
+      "pool.tdnn.conv.weight": [
+        128,
+        9216,
+        1
+      ],
+      "pool.tdnn.norm.bias": [
+        128
+      ],
+      "pool.tdnn.norm.weight": [
+        128
+      ],
+      "pool_norm.bias": [
+        6144
+      ],
+      "pool_norm.weight": [
+        6144
+      ]
+    }
+  },
+  "tracer": {
+    "backend": "torch.jit.trace",
+    "torch": "2.13.0"
+  },
+  "hazards": [],
+  "classification": {
+    "rule": "A node is structural if its kind is in structural_kinds: literals, list and tuple plumbing, attribute lookup, int/tensor crossings, shape queries, and no-op tensor moves. Everything that changes a tensor's values is substantive and must be covered by the spec (SPEC.md §5).",
+    "structural_kinds": [
+      "prim::Constant",
+      "prim::ListConstruct",
+      "prim::TupleConstruct",
+      "prim::ListUnpack",
+      "prim::TupleUnpack",
+      "prim::GetAttr",
+      "prim::NumToTensor",
+      "aten::Int",
+      "aten::ScalarImplicit",
+      "aten::size",
+      "aten::detach",
+      "aten::contiguous"
+    ],
+    "nodes_total": 785,
+    "nodes_substantive": 191,
+    "nodes_structural": 594
+  },
+  "params_attributed": 20767552,
+  "params_fully_attributed": true,
+  "inputs": [
+    {
+      "id": "in1",
+      "value": "mel",
+      "shape": [
+        1,
+        80,
+        300
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "producer": "n0784",
+      "value": "25",
+      "shape": [
+        1,
+        192
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0025",
+      "kind": "aten::pad",
+      "module": "first.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "in1",
+        "n0024",
+        "n0014",
+        "n0015"
+      ],
+      "tensor_inputs": [
+        "in1"
+      ],
+      "outputs": [
+        {
+          "value": "40",
+          "shape": [
+            1,
+            80,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        80,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0030",
+      "kind": "aten::_convolution",
+      "module": "first.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0025",
+        "n0023",
+        "n0022",
+        "n0026",
+        "n0027",
+        "n0028",
+        "n0018",
+        "n0029",
+        "n0016",
+        "n0018",
+        "n0018",
+        "n0019",
+        "n0019"
+      ],
+      "tensor_inputs": [
+        "n0025"
+      ],
+      "outputs": [
+        {
+          "value": "45",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 410624,
+      "param_names": [
+        "first.conv.bias",
+        "first.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        80,
+        5
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0031",
+      "kind": "aten::relu",
+      "module": "first",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0030"
+      ],
+      "tensor_inputs": [
+        "n0030"
+      ],
+      "outputs": [
+        {
+          "value": "input.1",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0036",
+      "kind": "aten::batch_norm",
+      "module": "first.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0031",
+        "n0035",
+        "n0034",
+        "n0033",
+        "n0032",
+        "n0018",
+        "n0011",
+        "n0012",
+        "n0019"
+      ],
+      "tensor_inputs": [
+        "n0031"
+      ],
+      "outputs": [
+        {
+          "value": "input.3",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "first.norm.bias",
+        "first.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0059",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.tdnn1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0036",
+        "n0054",
+        "n0053",
+        "n0055",
+        "n0056",
+        "n0057",
+        "n0042",
+        "n0058",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0036"
+      ],
+      "outputs": [
+        {
+          "value": "74",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.0.tdnn1.conv.bias",
+        "blocks.0.tdnn1.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0060",
+      "kind": "aten::relu",
+      "module": "blocks.0.tdnn1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0059"
+      ],
+      "tensor_inputs": [
+        "n0059"
+      ],
+      "outputs": [
+        {
+          "value": "input.5",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0065",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.tdnn1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0060",
+        "n0064",
+        "n0063",
+        "n0062",
+        "n0061",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0060"
+      ],
+      "outputs": [
+        {
+          "value": "x.1",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.0.tdnn1.norm.bias",
+        "blocks.0.tdnn1.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0080",
+      "kind": "aten::chunk",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0065",
+        "n0037",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0065"
+      ],
+      "outputs": [
+        {
+          "value": "95",
+          "shape": null
+        }
+      ],
+      "out_shape": null,
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 8,
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0087",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.0.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0081",
+        "n0086",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0080"
+      ],
+      "outputs": [
+        {
+          "value": "109",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0092",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.0.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0087",
+        "n0085",
+        "n0084",
+        "n0088",
+        "n0089",
+        "n0090",
+        "n0042",
+        "n0091",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0087"
+      ],
+      "outputs": [
+        {
+          "value": "114",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.0.conv.bias",
+        "blocks.0.res2net.blocks.0.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0093",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.0",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0092"
+      ],
+      "tensor_inputs": [
+        "n0092"
+      ],
+      "outputs": [
+        {
+          "value": "input.9",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0098",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.0.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0093",
+        "n0097",
+        "n0096",
+        "n0095",
+        "n0094",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0093"
+      ],
+      "outputs": [
+        {
+          "value": "120",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.0.norm.bias",
+        "blocks.0.res2net.blocks.0.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0099",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0098",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0098"
+      ],
+      "outputs": [
+        {
+          "value": "input.11",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0105",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.1.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0099",
+        "n0104",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0099"
+      ],
+      "outputs": [
+        {
+          "value": "127",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0110",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0105",
+        "n0103",
+        "n0102",
+        "n0106",
+        "n0107",
+        "n0108",
+        "n0042",
+        "n0109",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0105"
+      ],
+      "outputs": [
+        {
+          "value": "132",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.1.conv.bias",
+        "blocks.0.res2net.blocks.1.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0111",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0110"
+      ],
+      "tensor_inputs": [
+        "n0110"
+      ],
+      "outputs": [
+        {
+          "value": "input.13",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0116",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0111",
+        "n0115",
+        "n0114",
+        "n0113",
+        "n0112",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0111"
+      ],
+      "outputs": [
+        {
+          "value": "138",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.1.norm.bias",
+        "blocks.0.res2net.blocks.1.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0117",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0116",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0116"
+      ],
+      "outputs": [
+        {
+          "value": "input.15",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0123",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.2.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0117",
+        "n0122",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0117"
+      ],
+      "outputs": [
+        {
+          "value": "145",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0128",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0123",
+        "n0121",
+        "n0120",
+        "n0124",
+        "n0125",
+        "n0126",
+        "n0042",
+        "n0127",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0123"
+      ],
+      "outputs": [
+        {
+          "value": "150",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.2.conv.bias",
+        "blocks.0.res2net.blocks.2.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0129",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0128"
+      ],
+      "tensor_inputs": [
+        "n0128"
+      ],
+      "outputs": [
+        {
+          "value": "input.17",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0134",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0129",
+        "n0133",
+        "n0132",
+        "n0131",
+        "n0130",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0129"
+      ],
+      "outputs": [
+        {
+          "value": "156",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.2.norm.bias",
+        "blocks.0.res2net.blocks.2.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0135",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0134",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0134"
+      ],
+      "outputs": [
+        {
+          "value": "input.19",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0141",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.3.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0135",
+        "n0140",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0135"
+      ],
+      "outputs": [
+        {
+          "value": "163",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0146",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.3.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0141",
+        "n0139",
+        "n0138",
+        "n0142",
+        "n0143",
+        "n0144",
+        "n0042",
+        "n0145",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0141"
+      ],
+      "outputs": [
+        {
+          "value": "168",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.3.conv.bias",
+        "blocks.0.res2net.blocks.3.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0147",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.3",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0146"
+      ],
+      "tensor_inputs": [
+        "n0146"
+      ],
+      "outputs": [
+        {
+          "value": "input.21",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0152",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.3.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0147",
+        "n0151",
+        "n0150",
+        "n0149",
+        "n0148",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0147"
+      ],
+      "outputs": [
+        {
+          "value": "174",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.3.norm.bias",
+        "blocks.0.res2net.blocks.3.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0153",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0152",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0152"
+      ],
+      "outputs": [
+        {
+          "value": "input.23",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0159",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.4.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0153",
+        "n0158",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0153"
+      ],
+      "outputs": [
+        {
+          "value": "181",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0164",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.4.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0159",
+        "n0157",
+        "n0156",
+        "n0160",
+        "n0161",
+        "n0162",
+        "n0042",
+        "n0163",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0159"
+      ],
+      "outputs": [
+        {
+          "value": "186",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.4.conv.bias",
+        "blocks.0.res2net.blocks.4.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0165",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.4",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0164"
+      ],
+      "tensor_inputs": [
+        "n0164"
+      ],
+      "outputs": [
+        {
+          "value": "input.25",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0170",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.4.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0165",
+        "n0169",
+        "n0168",
+        "n0167",
+        "n0166",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0165"
+      ],
+      "outputs": [
+        {
+          "value": "192",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.4.norm.bias",
+        "blocks.0.res2net.blocks.4.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0171",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0170",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0170"
+      ],
+      "outputs": [
+        {
+          "value": "input.27",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0177",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.5.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0171",
+        "n0176",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0171"
+      ],
+      "outputs": [
+        {
+          "value": "199",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0182",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.5.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0177",
+        "n0175",
+        "n0174",
+        "n0178",
+        "n0179",
+        "n0180",
+        "n0042",
+        "n0181",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0177"
+      ],
+      "outputs": [
+        {
+          "value": "204",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.5.conv.bias",
+        "blocks.0.res2net.blocks.5.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0183",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.5",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0182"
+      ],
+      "tensor_inputs": [
+        "n0182"
+      ],
+      "outputs": [
+        {
+          "value": "input.29",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0188",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.5.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0183",
+        "n0187",
+        "n0186",
+        "n0185",
+        "n0184",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0183"
+      ],
+      "outputs": [
+        {
+          "value": "210",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.5.norm.bias",
+        "blocks.0.res2net.blocks.5.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0189",
+      "kind": "aten::add",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0081",
+        "n0188",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0188"
+      ],
+      "outputs": [
+        {
+          "value": "input.31",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0195",
+      "kind": "aten::pad",
+      "module": "blocks.0.res2net.blocks.6.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0189",
+        "n0194",
+        "n0039",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0189"
+      ],
+      "outputs": [
+        {
+          "value": "217",
+          "shape": [
+            1,
+            128,
+            304
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        304
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          2,
+          2
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0200",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.res2net.blocks.6.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0195",
+        "n0193",
+        "n0192",
+        "n0196",
+        "n0197",
+        "n0198",
+        "n0042",
+        "n0199",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0195"
+      ],
+      "outputs": [
+        {
+          "value": "222",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.0.res2net.blocks.6.conv.bias",
+        "blocks.0.res2net.blocks.6.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          2
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0201",
+      "kind": "aten::relu",
+      "module": "blocks.0.res2net.blocks.6",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0200"
+      ],
+      "tensor_inputs": [
+        "n0200"
+      ],
+      "outputs": [
+        {
+          "value": "input.33",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0206",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.res2net.blocks.6.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0201",
+        "n0205",
+        "n0204",
+        "n0203",
+        "n0202",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0201"
+      ],
+      "outputs": [
+        {
+          "value": "228",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.0.res2net.blocks.6.norm.bias",
+        "blocks.0.res2net.blocks.6.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0208",
+      "kind": "aten::cat",
+      "module": "blocks.0.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 75,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0207",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0080",
+        "n0098",
+        "n0116",
+        "n0134",
+        "n0152",
+        "n0170",
+        "n0188",
+        "n0206"
+      ],
+      "outputs": [
+        {
+          "value": "input.35",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0217",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.tdnn2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0208",
+        "n0212",
+        "n0211",
+        "n0213",
+        "n0214",
+        "n0215",
+        "n0042",
+        "n0216",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0208"
+      ],
+      "outputs": [
+        {
+          "value": "239",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.0.tdnn2.conv.bias",
+        "blocks.0.tdnn2.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0218",
+      "kind": "aten::relu",
+      "module": "blocks.0.tdnn2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0217"
+      ],
+      "tensor_inputs": [
+        "n0217"
+      ],
+      "outputs": [
+        {
+          "value": "input.37",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0223",
+      "kind": "aten::batch_norm",
+      "module": "blocks.0.tdnn2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0218",
+        "n0222",
+        "n0221",
+        "n0220",
+        "n0219",
+        "n0042",
+        "n0046",
+        "n0045",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0218"
+      ],
+      "outputs": [
+        {
+          "value": "x.3",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.0.tdnn2.norm.bias",
+        "blocks.0.tdnn2.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0227",
+      "kind": "aten::mean",
+      "module": "blocks.0.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 87,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0223",
+        "n0226",
+        "n0041",
+        "n0040"
+      ],
+      "tensor_inputs": [
+        "n0223"
+      ],
+      "outputs": [
+        {
+          "value": "input.39",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": true
+      }
+    },
+    {
+      "id": "n0234",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.se.conv1",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0227",
+        "n0229",
+        "n0228",
+        "n0230",
+        "n0231",
+        "n0232",
+        "n0042",
+        "n0233",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0227"
+      ],
+      "outputs": [
+        {
+          "value": "256",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 131200,
+      "param_names": [
+        "blocks.0.se.conv1.bias",
+        "blocks.0.se.conv1.weight"
+      ],
+      "weight_shape": [
+        128,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0235",
+      "kind": "aten::relu",
+      "module": "blocks.0.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0234"
+      ],
+      "tensor_inputs": [
+        "n0234"
+      ],
+      "outputs": [
+        {
+          "value": "input.41",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0242",
+      "kind": "aten::_convolution",
+      "module": "blocks.0.se.conv2",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0235",
+        "n0237",
+        "n0236",
+        "n0238",
+        "n0239",
+        "n0240",
+        "n0042",
+        "n0241",
+        "n0044",
+        "n0042",
+        "n0042",
+        "n0041",
+        "n0041"
+      ],
+      "tensor_inputs": [
+        "n0235"
+      ],
+      "outputs": [
+        {
+          "value": "264",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 132096,
+      "param_names": [
+        "blocks.0.se.conv2.bias",
+        "blocks.0.se.conv2.weight"
+      ],
+      "weight_shape": [
+        1024,
+        128,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0243",
+      "kind": "aten::sigmoid",
+      "module": "blocks.0.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0242"
+      ],
+      "tensor_inputs": [
+        "n0242"
+      ],
+      "outputs": [
+        {
+          "value": "s.1",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0244",
+      "kind": "aten::mul",
+      "module": "blocks.0.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 89,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0243",
+        "n0223"
+      ],
+      "tensor_inputs": [
+        "n0243",
+        "n0223"
+      ],
+      "outputs": [
+        {
+          "value": "266",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0245",
+      "kind": "aten::add",
+      "module": "blocks.0",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 101,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0244",
+        "n0036",
+        "n0044"
+      ],
+      "tensor_inputs": [
+        "n0244",
+        "n0036"
+      ],
+      "outputs": [
+        {
+          "value": "input.43",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0269",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.tdnn1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0245",
+        "n0264",
+        "n0263",
+        "n0265",
+        "n0266",
+        "n0267",
+        "n0252",
+        "n0268",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0245"
+      ],
+      "outputs": [
+        {
+          "value": "291",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.1.tdnn1.conv.bias",
+        "blocks.1.tdnn1.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0270",
+      "kind": "aten::relu",
+      "module": "blocks.1.tdnn1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0269"
+      ],
+      "tensor_inputs": [
+        "n0269"
+      ],
+      "outputs": [
+        {
+          "value": "input.45",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0275",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.tdnn1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0270",
+        "n0274",
+        "n0273",
+        "n0272",
+        "n0271",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0270"
+      ],
+      "outputs": [
+        {
+          "value": "x.5",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.1.tdnn1.norm.bias",
+        "blocks.1.tdnn1.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0290",
+      "kind": "aten::chunk",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0275",
+        "n0247",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0275"
+      ],
+      "outputs": [
+        {
+          "value": "312",
+          "shape": null
+        }
+      ],
+      "out_shape": null,
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 8,
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0297",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.0.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0291",
+        "n0296",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0290"
+      ],
+      "outputs": [
+        {
+          "value": "326",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0302",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.0.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0297",
+        "n0295",
+        "n0294",
+        "n0298",
+        "n0299",
+        "n0300",
+        "n0252",
+        "n0301",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0297"
+      ],
+      "outputs": [
+        {
+          "value": "331",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.0.conv.bias",
+        "blocks.1.res2net.blocks.0.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0303",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.0",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0302"
+      ],
+      "tensor_inputs": [
+        "n0302"
+      ],
+      "outputs": [
+        {
+          "value": "input.49",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0308",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.0.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0303",
+        "n0307",
+        "n0306",
+        "n0305",
+        "n0304",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0303"
+      ],
+      "outputs": [
+        {
+          "value": "337",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.0.norm.bias",
+        "blocks.1.res2net.blocks.0.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0309",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0308",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0308"
+      ],
+      "outputs": [
+        {
+          "value": "input.51",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0315",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.1.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0309",
+        "n0314",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0309"
+      ],
+      "outputs": [
+        {
+          "value": "344",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0320",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0315",
+        "n0313",
+        "n0312",
+        "n0316",
+        "n0317",
+        "n0318",
+        "n0252",
+        "n0319",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0315"
+      ],
+      "outputs": [
+        {
+          "value": "349",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.1.conv.bias",
+        "blocks.1.res2net.blocks.1.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0321",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0320"
+      ],
+      "tensor_inputs": [
+        "n0320"
+      ],
+      "outputs": [
+        {
+          "value": "input.53",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0326",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0321",
+        "n0325",
+        "n0324",
+        "n0323",
+        "n0322",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0321"
+      ],
+      "outputs": [
+        {
+          "value": "355",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.1.norm.bias",
+        "blocks.1.res2net.blocks.1.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0327",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0326",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0326"
+      ],
+      "outputs": [
+        {
+          "value": "input.55",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0333",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.2.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0327",
+        "n0332",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0327"
+      ],
+      "outputs": [
+        {
+          "value": "362",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0338",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0333",
+        "n0331",
+        "n0330",
+        "n0334",
+        "n0335",
+        "n0336",
+        "n0252",
+        "n0337",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0333"
+      ],
+      "outputs": [
+        {
+          "value": "367",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.2.conv.bias",
+        "blocks.1.res2net.blocks.2.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0339",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0338"
+      ],
+      "tensor_inputs": [
+        "n0338"
+      ],
+      "outputs": [
+        {
+          "value": "input.57",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0344",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0339",
+        "n0343",
+        "n0342",
+        "n0341",
+        "n0340",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0339"
+      ],
+      "outputs": [
+        {
+          "value": "373",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.2.norm.bias",
+        "blocks.1.res2net.blocks.2.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0345",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0344",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0344"
+      ],
+      "outputs": [
+        {
+          "value": "input.59",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0351",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.3.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0345",
+        "n0350",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0345"
+      ],
+      "outputs": [
+        {
+          "value": "380",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0356",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.3.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0351",
+        "n0349",
+        "n0348",
+        "n0352",
+        "n0353",
+        "n0354",
+        "n0252",
+        "n0355",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0351"
+      ],
+      "outputs": [
+        {
+          "value": "385",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.3.conv.bias",
+        "blocks.1.res2net.blocks.3.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0357",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.3",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0356"
+      ],
+      "tensor_inputs": [
+        "n0356"
+      ],
+      "outputs": [
+        {
+          "value": "input.61",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0362",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.3.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0357",
+        "n0361",
+        "n0360",
+        "n0359",
+        "n0358",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0357"
+      ],
+      "outputs": [
+        {
+          "value": "391",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.3.norm.bias",
+        "blocks.1.res2net.blocks.3.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0363",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0362",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0362"
+      ],
+      "outputs": [
+        {
+          "value": "input.63",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0369",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.4.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0363",
+        "n0368",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0363"
+      ],
+      "outputs": [
+        {
+          "value": "398",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0374",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.4.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0369",
+        "n0367",
+        "n0366",
+        "n0370",
+        "n0371",
+        "n0372",
+        "n0252",
+        "n0373",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0369"
+      ],
+      "outputs": [
+        {
+          "value": "403",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.4.conv.bias",
+        "blocks.1.res2net.blocks.4.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0375",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.4",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0374"
+      ],
+      "tensor_inputs": [
+        "n0374"
+      ],
+      "outputs": [
+        {
+          "value": "input.65",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0380",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.4.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0375",
+        "n0379",
+        "n0378",
+        "n0377",
+        "n0376",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0375"
+      ],
+      "outputs": [
+        {
+          "value": "409",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.4.norm.bias",
+        "blocks.1.res2net.blocks.4.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0381",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0380",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0380"
+      ],
+      "outputs": [
+        {
+          "value": "input.67",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0387",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.5.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0381",
+        "n0386",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0381"
+      ],
+      "outputs": [
+        {
+          "value": "416",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0392",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.5.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0387",
+        "n0385",
+        "n0384",
+        "n0388",
+        "n0389",
+        "n0390",
+        "n0252",
+        "n0391",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0387"
+      ],
+      "outputs": [
+        {
+          "value": "421",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.5.conv.bias",
+        "blocks.1.res2net.blocks.5.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0393",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.5",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0392"
+      ],
+      "tensor_inputs": [
+        "n0392"
+      ],
+      "outputs": [
+        {
+          "value": "input.69",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0398",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.5.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0393",
+        "n0397",
+        "n0396",
+        "n0395",
+        "n0394",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0393"
+      ],
+      "outputs": [
+        {
+          "value": "427",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.5.norm.bias",
+        "blocks.1.res2net.blocks.5.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0399",
+      "kind": "aten::add",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0291",
+        "n0398",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0398"
+      ],
+      "outputs": [
+        {
+          "value": "input.71",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0405",
+      "kind": "aten::pad",
+      "module": "blocks.1.res2net.blocks.6.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0399",
+        "n0404",
+        "n0249",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0399"
+      ],
+      "outputs": [
+        {
+          "value": "434",
+          "shape": [
+            1,
+            128,
+            306
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        306
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          3,
+          3
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0410",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.res2net.blocks.6.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0405",
+        "n0403",
+        "n0402",
+        "n0406",
+        "n0407",
+        "n0408",
+        "n0252",
+        "n0409",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0405"
+      ],
+      "outputs": [
+        {
+          "value": "439",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.1.res2net.blocks.6.conv.bias",
+        "blocks.1.res2net.blocks.6.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          3
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0411",
+      "kind": "aten::relu",
+      "module": "blocks.1.res2net.blocks.6",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0410"
+      ],
+      "tensor_inputs": [
+        "n0410"
+      ],
+      "outputs": [
+        {
+          "value": "input.73",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0416",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.res2net.blocks.6.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0411",
+        "n0415",
+        "n0414",
+        "n0413",
+        "n0412",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0411"
+      ],
+      "outputs": [
+        {
+          "value": "445",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.1.res2net.blocks.6.norm.bias",
+        "blocks.1.res2net.blocks.6.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0418",
+      "kind": "aten::cat",
+      "module": "blocks.1.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 75,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0417",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0290",
+        "n0308",
+        "n0326",
+        "n0344",
+        "n0362",
+        "n0380",
+        "n0398",
+        "n0416"
+      ],
+      "outputs": [
+        {
+          "value": "input.75",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0427",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.tdnn2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0418",
+        "n0422",
+        "n0421",
+        "n0423",
+        "n0424",
+        "n0425",
+        "n0252",
+        "n0426",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0418"
+      ],
+      "outputs": [
+        {
+          "value": "456",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.1.tdnn2.conv.bias",
+        "blocks.1.tdnn2.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0428",
+      "kind": "aten::relu",
+      "module": "blocks.1.tdnn2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0427"
+      ],
+      "tensor_inputs": [
+        "n0427"
+      ],
+      "outputs": [
+        {
+          "value": "input.77",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0433",
+      "kind": "aten::batch_norm",
+      "module": "blocks.1.tdnn2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0428",
+        "n0432",
+        "n0431",
+        "n0430",
+        "n0429",
+        "n0252",
+        "n0256",
+        "n0255",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0428"
+      ],
+      "outputs": [
+        {
+          "value": "x.7",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.1.tdnn2.norm.bias",
+        "blocks.1.tdnn2.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0437",
+      "kind": "aten::mean",
+      "module": "blocks.1.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 87,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0433",
+        "n0436",
+        "n0251",
+        "n0250"
+      ],
+      "tensor_inputs": [
+        "n0433"
+      ],
+      "outputs": [
+        {
+          "value": "input.79",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": true
+      }
+    },
+    {
+      "id": "n0444",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.se.conv1",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0437",
+        "n0439",
+        "n0438",
+        "n0440",
+        "n0441",
+        "n0442",
+        "n0252",
+        "n0443",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0437"
+      ],
+      "outputs": [
+        {
+          "value": "473",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 131200,
+      "param_names": [
+        "blocks.1.se.conv1.bias",
+        "blocks.1.se.conv1.weight"
+      ],
+      "weight_shape": [
+        128,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0445",
+      "kind": "aten::relu",
+      "module": "blocks.1.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0444"
+      ],
+      "tensor_inputs": [
+        "n0444"
+      ],
+      "outputs": [
+        {
+          "value": "input.81",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0452",
+      "kind": "aten::_convolution",
+      "module": "blocks.1.se.conv2",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0445",
+        "n0447",
+        "n0446",
+        "n0448",
+        "n0449",
+        "n0450",
+        "n0252",
+        "n0451",
+        "n0254",
+        "n0252",
+        "n0252",
+        "n0251",
+        "n0251"
+      ],
+      "tensor_inputs": [
+        "n0445"
+      ],
+      "outputs": [
+        {
+          "value": "481",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 132096,
+      "param_names": [
+        "blocks.1.se.conv2.bias",
+        "blocks.1.se.conv2.weight"
+      ],
+      "weight_shape": [
+        1024,
+        128,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0453",
+      "kind": "aten::sigmoid",
+      "module": "blocks.1.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0452"
+      ],
+      "tensor_inputs": [
+        "n0452"
+      ],
+      "outputs": [
+        {
+          "value": "s.3",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0454",
+      "kind": "aten::mul",
+      "module": "blocks.1.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 89,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0453",
+        "n0433"
+      ],
+      "tensor_inputs": [
+        "n0453",
+        "n0433"
+      ],
+      "outputs": [
+        {
+          "value": "483",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0455",
+      "kind": "aten::add",
+      "module": "blocks.1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 101,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0454",
+        "n0245",
+        "n0254"
+      ],
+      "tensor_inputs": [
+        "n0454",
+        "n0245"
+      ],
+      "outputs": [
+        {
+          "value": "input.83",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0479",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.tdnn1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0455",
+        "n0474",
+        "n0473",
+        "n0475",
+        "n0476",
+        "n0477",
+        "n0462",
+        "n0478",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0455"
+      ],
+      "outputs": [
+        {
+          "value": "508",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.2.tdnn1.conv.bias",
+        "blocks.2.tdnn1.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0480",
+      "kind": "aten::relu",
+      "module": "blocks.2.tdnn1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0479"
+      ],
+      "tensor_inputs": [
+        "n0479"
+      ],
+      "outputs": [
+        {
+          "value": "input.85",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0485",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.tdnn1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0480",
+        "n0484",
+        "n0483",
+        "n0482",
+        "n0481",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0480"
+      ],
+      "outputs": [
+        {
+          "value": "x.9",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.2.tdnn1.norm.bias",
+        "blocks.2.tdnn1.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0500",
+      "kind": "aten::chunk",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 71,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0485",
+        "n0457",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0485"
+      ],
+      "outputs": [
+        {
+          "value": "529",
+          "shape": null
+        }
+      ],
+      "out_shape": null,
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 8,
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0507",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.0.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0501",
+        "n0506",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0500"
+      ],
+      "outputs": [
+        {
+          "value": "543",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0512",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.0.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0507",
+        "n0505",
+        "n0504",
+        "n0508",
+        "n0509",
+        "n0510",
+        "n0462",
+        "n0511",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0507"
+      ],
+      "outputs": [
+        {
+          "value": "548",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.0.conv.bias",
+        "blocks.2.res2net.blocks.0.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0513",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.0",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0512"
+      ],
+      "tensor_inputs": [
+        "n0512"
+      ],
+      "outputs": [
+        {
+          "value": "input.89",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0518",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.0.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0513",
+        "n0517",
+        "n0516",
+        "n0515",
+        "n0514",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0513"
+      ],
+      "outputs": [
+        {
+          "value": "554",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.0.norm.bias",
+        "blocks.2.res2net.blocks.0.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0519",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0518",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0518"
+      ],
+      "outputs": [
+        {
+          "value": "input.91",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0525",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.1.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0519",
+        "n0524",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0519"
+      ],
+      "outputs": [
+        {
+          "value": "561",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0530",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.1.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0525",
+        "n0523",
+        "n0522",
+        "n0526",
+        "n0527",
+        "n0528",
+        "n0462",
+        "n0529",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0525"
+      ],
+      "outputs": [
+        {
+          "value": "566",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.1.conv.bias",
+        "blocks.2.res2net.blocks.1.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0531",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.1",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0530"
+      ],
+      "tensor_inputs": [
+        "n0530"
+      ],
+      "outputs": [
+        {
+          "value": "input.93",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0536",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.1.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0531",
+        "n0535",
+        "n0534",
+        "n0533",
+        "n0532",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0531"
+      ],
+      "outputs": [
+        {
+          "value": "572",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.1.norm.bias",
+        "blocks.2.res2net.blocks.1.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0537",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0536",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0536"
+      ],
+      "outputs": [
+        {
+          "value": "input.95",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0543",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.2.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0537",
+        "n0542",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0537"
+      ],
+      "outputs": [
+        {
+          "value": "579",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0548",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0543",
+        "n0541",
+        "n0540",
+        "n0544",
+        "n0545",
+        "n0546",
+        "n0462",
+        "n0547",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0543"
+      ],
+      "outputs": [
+        {
+          "value": "584",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.2.conv.bias",
+        "blocks.2.res2net.blocks.2.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0549",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0548"
+      ],
+      "tensor_inputs": [
+        "n0548"
+      ],
+      "outputs": [
+        {
+          "value": "input.97",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0554",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0549",
+        "n0553",
+        "n0552",
+        "n0551",
+        "n0550",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0549"
+      ],
+      "outputs": [
+        {
+          "value": "590",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.2.norm.bias",
+        "blocks.2.res2net.blocks.2.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0555",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0554",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0554"
+      ],
+      "outputs": [
+        {
+          "value": "input.99",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0561",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.3.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0555",
+        "n0560",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0555"
+      ],
+      "outputs": [
+        {
+          "value": "597",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0566",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.3.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0561",
+        "n0559",
+        "n0558",
+        "n0562",
+        "n0563",
+        "n0564",
+        "n0462",
+        "n0565",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0561"
+      ],
+      "outputs": [
+        {
+          "value": "602",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.3.conv.bias",
+        "blocks.2.res2net.blocks.3.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0567",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.3",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0566"
+      ],
+      "tensor_inputs": [
+        "n0566"
+      ],
+      "outputs": [
+        {
+          "value": "input.101",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0572",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.3.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0567",
+        "n0571",
+        "n0570",
+        "n0569",
+        "n0568",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0567"
+      ],
+      "outputs": [
+        {
+          "value": "608",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.3.norm.bias",
+        "blocks.2.res2net.blocks.3.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0573",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0572",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0572"
+      ],
+      "outputs": [
+        {
+          "value": "input.103",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0579",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.4.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0573",
+        "n0578",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0573"
+      ],
+      "outputs": [
+        {
+          "value": "615",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0584",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.4.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0579",
+        "n0577",
+        "n0576",
+        "n0580",
+        "n0581",
+        "n0582",
+        "n0462",
+        "n0583",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0579"
+      ],
+      "outputs": [
+        {
+          "value": "620",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.4.conv.bias",
+        "blocks.2.res2net.blocks.4.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0585",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.4",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0584"
+      ],
+      "tensor_inputs": [
+        "n0584"
+      ],
+      "outputs": [
+        {
+          "value": "input.105",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0590",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.4.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0585",
+        "n0589",
+        "n0588",
+        "n0587",
+        "n0586",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0585"
+      ],
+      "outputs": [
+        {
+          "value": "626",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.4.norm.bias",
+        "blocks.2.res2net.blocks.4.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0591",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0590",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0590"
+      ],
+      "outputs": [
+        {
+          "value": "input.107",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0597",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.5.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0591",
+        "n0596",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0591"
+      ],
+      "outputs": [
+        {
+          "value": "633",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0602",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.5.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0597",
+        "n0595",
+        "n0594",
+        "n0598",
+        "n0599",
+        "n0600",
+        "n0462",
+        "n0601",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0597"
+      ],
+      "outputs": [
+        {
+          "value": "638",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.5.conv.bias",
+        "blocks.2.res2net.blocks.5.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0603",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.5",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0602"
+      ],
+      "tensor_inputs": [
+        "n0602"
+      ],
+      "outputs": [
+        {
+          "value": "input.109",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0608",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.5.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0603",
+        "n0607",
+        "n0606",
+        "n0605",
+        "n0604",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0603"
+      ],
+      "outputs": [
+        {
+          "value": "644",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.5.norm.bias",
+        "blocks.2.res2net.blocks.5.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0609",
+      "kind": "aten::add",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 74,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0501",
+        "n0608",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0608"
+      ],
+      "outputs": [
+        {
+          "value": "input.111",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0615",
+      "kind": "aten::pad",
+      "module": "blocks.2.res2net.blocks.6.conv",
+      "source": {
+        "file": "functional.py",
+        "line": 5823,
+        "function": "pad",
+        "internal": true
+      },
+      "inputs": [
+        "n0609",
+        "n0614",
+        "n0459",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0609"
+      ],
+      "outputs": [
+        {
+          "value": "651",
+          "shape": [
+            1,
+            128,
+            308
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        308
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "pad": [
+          4,
+          4
+        ],
+        "mode": "reflect"
+      }
+    },
+    {
+      "id": "n0620",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.res2net.blocks.6.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 368,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0615",
+        "n0613",
+        "n0612",
+        "n0616",
+        "n0617",
+        "n0618",
+        "n0462",
+        "n0619",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0615"
+      ],
+      "outputs": [
+        {
+          "value": "656",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 49280,
+      "param_names": [
+        "blocks.2.res2net.blocks.6.conv.bias",
+        "blocks.2.res2net.blocks.6.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        128,
+        3
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          4
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0621",
+      "kind": "aten::relu",
+      "module": "blocks.2.res2net.blocks.6",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0620"
+      ],
+      "tensor_inputs": [
+        "n0620"
+      ],
+      "outputs": [
+        {
+          "value": "input.113",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0626",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.res2net.blocks.6.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0621",
+        "n0625",
+        "n0624",
+        "n0623",
+        "n0622",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0621"
+      ],
+      "outputs": [
+        {
+          "value": "662",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "blocks.2.res2net.blocks.6.norm.bias",
+        "blocks.2.res2net.blocks.6.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0628",
+      "kind": "aten::cat",
+      "module": "blocks.2.res2net",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 75,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0627",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0500",
+        "n0518",
+        "n0536",
+        "n0554",
+        "n0572",
+        "n0590",
+        "n0608",
+        "n0626"
+      ],
+      "outputs": [
+        {
+          "value": "input.115",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0637",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.tdnn2.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0628",
+        "n0632",
+        "n0631",
+        "n0633",
+        "n0634",
+        "n0635",
+        "n0462",
+        "n0636",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0628"
+      ],
+      "outputs": [
+        {
+          "value": "673",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 1049600,
+      "param_names": [
+        "blocks.2.tdnn2.conv.bias",
+        "blocks.2.tdnn2.conv.weight"
+      ],
+      "weight_shape": [
+        1024,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0638",
+      "kind": "aten::relu",
+      "module": "blocks.2.tdnn2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0637"
+      ],
+      "tensor_inputs": [
+        "n0637"
+      ],
+      "outputs": [
+        {
+          "value": "input.117",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0643",
+      "kind": "aten::batch_norm",
+      "module": "blocks.2.tdnn2.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0638",
+        "n0642",
+        "n0641",
+        "n0640",
+        "n0639",
+        "n0462",
+        "n0466",
+        "n0465",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0638"
+      ],
+      "outputs": [
+        {
+          "value": "x.11",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 2048,
+      "param_names": [
+        "blocks.2.tdnn2.norm.bias",
+        "blocks.2.tdnn2.norm.weight"
+      ],
+      "weight_shape": [
+        1024
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0647",
+      "kind": "aten::mean",
+      "module": "blocks.2.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 87,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0643",
+        "n0646",
+        "n0461",
+        "n0460"
+      ],
+      "tensor_inputs": [
+        "n0643"
+      ],
+      "outputs": [
+        {
+          "value": "input.119",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": true
+      }
+    },
+    {
+      "id": "n0654",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.se.conv1",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0647",
+        "n0649",
+        "n0648",
+        "n0650",
+        "n0651",
+        "n0652",
+        "n0462",
+        "n0653",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0647"
+      ],
+      "outputs": [
+        {
+          "value": "690",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 131200,
+      "param_names": [
+        "blocks.2.se.conv1.bias",
+        "blocks.2.se.conv1.weight"
+      ],
+      "weight_shape": [
+        128,
+        1024,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0655",
+      "kind": "aten::relu",
+      "module": "blocks.2.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0654"
+      ],
+      "tensor_inputs": [
+        "n0654"
+      ],
+      "outputs": [
+        {
+          "value": "input.121",
+          "shape": [
+            1,
+            128,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0662",
+      "kind": "aten::_convolution",
+      "module": "blocks.2.se.conv2",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0655",
+        "n0657",
+        "n0656",
+        "n0658",
+        "n0659",
+        "n0660",
+        "n0462",
+        "n0661",
+        "n0464",
+        "n0462",
+        "n0462",
+        "n0461",
+        "n0461"
+      ],
+      "tensor_inputs": [
+        "n0655"
+      ],
+      "outputs": [
+        {
+          "value": "698",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 132096,
+      "param_names": [
+        "blocks.2.se.conv2.bias",
+        "blocks.2.se.conv2.weight"
+      ],
+      "weight_shape": [
+        1024,
+        128,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0663",
+      "kind": "aten::sigmoid",
+      "module": "blocks.2.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 88,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0662"
+      ],
+      "tensor_inputs": [
+        "n0662"
+      ],
+      "outputs": [
+        {
+          "value": "s",
+          "shape": [
+            1,
+            1024,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0664",
+      "kind": "aten::mul",
+      "module": "blocks.2.se",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 89,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0663",
+        "n0643"
+      ],
+      "tensor_inputs": [
+        "n0663",
+        "n0643"
+      ],
+      "outputs": [
+        {
+          "value": "700",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0665",
+      "kind": "aten::add",
+      "module": "blocks.2",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 101,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0664",
+        "n0455",
+        "n0464"
+      ],
+      "tensor_inputs": [
+        "n0664",
+        "n0455"
+      ],
+      "outputs": [
+        {
+          "value": "x.13",
+          "shape": [
+            1,
+            1024,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        1024,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0668",
+      "kind": "aten::cat",
+      "module": null,
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 146,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0666",
+        "n0667"
+      ],
+      "tensor_inputs": [
+        "n0245",
+        "n0455",
+        "n0665"
+      ],
+      "outputs": [
+        {
+          "value": "input.123",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0683",
+      "kind": "aten::_convolution",
+      "module": "join.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0668",
+        "n0678",
+        "n0677",
+        "n0679",
+        "n0680",
+        "n0681",
+        "n0673",
+        "n0682",
+        "n0671",
+        "n0673",
+        "n0673",
+        "n0674",
+        "n0674"
+      ],
+      "tensor_inputs": [
+        "n0668"
+      ],
+      "outputs": [
+        {
+          "value": "716",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 9440256,
+      "param_names": [
+        "join.conv.bias",
+        "join.conv.weight"
+      ],
+      "weight_shape": [
+        3072,
+        3072,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0684",
+      "kind": "aten::relu",
+      "module": "join",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0683"
+      ],
+      "tensor_inputs": [
+        "n0683"
+      ],
+      "outputs": [
+        {
+          "value": "input.125",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0689",
+      "kind": "aten::batch_norm",
+      "module": "join.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0684",
+        "n0688",
+        "n0687",
+        "n0686",
+        "n0685",
+        "n0673",
+        "n0669",
+        "n0670",
+        "n0674"
+      ],
+      "tensor_inputs": [
+        "n0684"
+      ],
+      "outputs": [
+        {
+          "value": "x",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 6144,
+      "param_names": [
+        "join.norm.bias",
+        "join.norm.weight"
+      ],
+      "weight_shape": [
+        3072
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0704",
+      "kind": "aten::reciprocal",
+      "module": "pool",
+      "source": {
+        "file": "_tensor.py",
+        "line": 1112,
+        "function": "__rdiv__",
+        "internal": true
+      },
+      "inputs": [
+        "n0703"
+      ],
+      "tensor_inputs": [
+        "n0689"
+      ],
+      "outputs": [
+        {
+          "value": "737",
+          "shape": []
+        }
+      ],
+      "out_shape": [],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0705",
+      "kind": "aten::mul",
+      "module": "pool",
+      "source": {
+        "file": "_tensor.py",
+        "line": 1112,
+        "function": "__rdiv__",
+        "internal": true
+      },
+      "inputs": [
+        "n0704",
+        "n0698"
+      ],
+      "tensor_inputs": [
+        "n0704"
+      ],
+      "outputs": [
+        {
+          "value": "w.1",
+          "shape": []
+        }
+      ],
+      "out_shape": [],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0706",
+      "kind": "aten::mul",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 105,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0705",
+        "n0689"
+      ],
+      "tensor_inputs": [
+        "n0705",
+        "n0689"
+      ],
+      "outputs": [
+        {
+          "value": "739",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0708",
+      "kind": "aten::sum",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 105,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0706",
+        "n0707",
+        "n0697",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0706"
+      ],
+      "outputs": [
+        {
+          "value": "mean.1",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": false
+      }
+    },
+    {
+      "id": "n0709",
+      "kind": "aten::unsqueeze",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0708",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0708"
+      ],
+      "outputs": [
+        {
+          "value": "742",
+          "shape": [
+            1,
+            3072,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    },
+    {
+      "id": "n0710",
+      "kind": "aten::sub",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0689",
+        "n0709",
+        "n0695"
+      ],
+      "tensor_inputs": [
+        "n0689",
+        "n0709"
+      ],
+      "outputs": [
+        {
+          "value": "743",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0711",
+      "kind": "aten::pow",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0710",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0710"
+      ],
+      "outputs": [
+        {
+          "value": "744",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "exponent": 2
+      }
+    },
+    {
+      "id": "n0712",
+      "kind": "aten::mul",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0705",
+        "n0711"
+      ],
+      "tensor_inputs": [
+        "n0705",
+        "n0711"
+      ],
+      "outputs": [
+        {
+          "value": "745",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0714",
+      "kind": "aten::sum",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0712",
+        "n0713",
+        "n0697",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0712"
+      ],
+      "outputs": [
+        {
+          "value": "var.1",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": false
+      }
+    },
+    {
+      "id": "n0715",
+      "kind": "aten::clamp",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 107,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0714",
+        "n0694",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0714"
+      ],
+      "outputs": [
+        {
+          "value": "748",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "min": 1e-12
+      }
+    },
+    {
+      "id": "n0716",
+      "kind": "aten::sqrt",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 107,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0715"
+      ],
+      "tensor_inputs": [
+        "n0715"
+      ],
+      "outputs": [
+        {
+          "value": "std.1",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0717",
+      "kind": "aten::unsqueeze",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 121,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0708",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0708"
+      ],
+      "outputs": [
+        {
+          "value": "750",
+          "shape": [
+            1,
+            3072,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    },
+    {
+      "id": "n0719",
+      "kind": "aten::repeat",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 121,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0717",
+        "n0718"
+      ],
+      "tensor_inputs": [
+        "n0717",
+        "n0689"
+      ],
+      "outputs": [
+        {
+          "value": "752",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0720",
+      "kind": "aten::unsqueeze",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 122,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0716",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0716"
+      ],
+      "outputs": [
+        {
+          "value": "753",
+          "shape": [
+            1,
+            3072,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    },
+    {
+      "id": "n0722",
+      "kind": "aten::repeat",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 122,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0720",
+        "n0721"
+      ],
+      "tensor_inputs": [
+        "n0720",
+        "n0689"
+      ],
+      "outputs": [
+        {
+          "value": "755",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0724",
+      "kind": "aten::cat",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 121,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0723",
+        "n0695"
+      ],
+      "tensor_inputs": [
+        "n0689",
+        "n0719",
+        "n0722"
+      ],
+      "outputs": [
+        {
+          "value": "input.127",
+          "shape": [
+            1,
+            9216,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        9216,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0733",
+      "kind": "aten::_convolution",
+      "module": "pool.tdnn.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0724",
+        "n0728",
+        "n0727",
+        "n0729",
+        "n0730",
+        "n0731",
+        "n0697",
+        "n0732",
+        "n0695",
+        "n0697",
+        "n0697",
+        "n0690",
+        "n0690"
+      ],
+      "tensor_inputs": [
+        "n0724"
+      ],
+      "outputs": [
+        {
+          "value": "766",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 1179776,
+      "param_names": [
+        "pool.tdnn.conv.bias",
+        "pool.tdnn.conv.weight"
+      ],
+      "weight_shape": [
+        128,
+        9216,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0734",
+      "kind": "aten::relu",
+      "module": "pool.tdnn",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 58,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0733"
+      ],
+      "tensor_inputs": [
+        "n0733"
+      ],
+      "outputs": [
+        {
+          "value": "input.129",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0739",
+      "kind": "aten::batch_norm",
+      "module": "pool.tdnn.norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0734",
+        "n0738",
+        "n0737",
+        "n0736",
+        "n0735",
+        "n0697",
+        "n0693",
+        "n0692",
+        "n0690"
+      ],
+      "tensor_inputs": [
+        "n0734"
+      ],
+      "outputs": [
+        {
+          "value": "772",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 256,
+      "param_names": [
+        "pool.tdnn.norm.bias",
+        "pool.tdnn.norm.weight"
+      ],
+      "weight_shape": [
+        128
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0740",
+      "kind": "aten::tanh",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 123,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0739"
+      ],
+      "tensor_inputs": [
+        "n0739"
+      ],
+      "outputs": [
+        {
+          "value": "input.131",
+          "shape": [
+            1,
+            128,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        128,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0747",
+      "kind": "aten::_convolution",
+      "module": "pool.conv",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0740",
+        "n0742",
+        "n0741",
+        "n0743",
+        "n0744",
+        "n0745",
+        "n0697",
+        "n0746",
+        "n0695",
+        "n0697",
+        "n0697",
+        "n0690",
+        "n0690"
+      ],
+      "tensor_inputs": [
+        "n0740"
+      ],
+      "outputs": [
+        {
+          "value": "780",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 396288,
+      "param_names": [
+        "pool.conv.bias",
+        "pool.conv.weight"
+      ],
+      "weight_shape": [
+        3072,
+        128,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0748",
+      "kind": "aten::softmax",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 123,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0747",
+        "n0699",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0747"
+      ],
+      "outputs": [
+        {
+          "value": "w",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 2
+      }
+    },
+    {
+      "id": "n0749",
+      "kind": "aten::mul",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 105,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0748",
+        "n0689"
+      ],
+      "tensor_inputs": [
+        "n0748",
+        "n0689"
+      ],
+      "outputs": [
+        {
+          "value": "782",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0751",
+      "kind": "aten::sum",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 105,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0749",
+        "n0750",
+        "n0697",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0749"
+      ],
+      "outputs": [
+        {
+          "value": "mean",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": false
+      }
+    },
+    {
+      "id": "n0752",
+      "kind": "aten::unsqueeze",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0751",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0751"
+      ],
+      "outputs": [
+        {
+          "value": "785",
+          "shape": [
+            1,
+            3072,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    },
+    {
+      "id": "n0753",
+      "kind": "aten::sub",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0689",
+        "n0752",
+        "n0695"
+      ],
+      "tensor_inputs": [
+        "n0689",
+        "n0752"
+      ],
+      "outputs": [
+        {
+          "value": "786",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg2": 1
+      }
+    },
+    {
+      "id": "n0754",
+      "kind": "aten::pow",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0753",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0753"
+      ],
+      "outputs": [
+        {
+          "value": "787",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "exponent": 2
+      }
+    },
+    {
+      "id": "n0755",
+      "kind": "aten::mul",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0748",
+        "n0754"
+      ],
+      "tensor_inputs": [
+        "n0748",
+        "n0754"
+      ],
+      "outputs": [
+        {
+          "value": "788",
+          "shape": [
+            1,
+            3072,
+            300
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072,
+        300
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0757",
+      "kind": "aten::sum",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 106,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0755",
+        "n0756",
+        "n0697",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0755"
+      ],
+      "outputs": [
+        {
+          "value": "var",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": [
+          2
+        ],
+        "keepdim": false
+      }
+    },
+    {
+      "id": "n0758",
+      "kind": "aten::clamp",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 107,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0757",
+        "n0694",
+        "n0696"
+      ],
+      "tensor_inputs": [
+        "n0757"
+      ],
+      "outputs": [
+        {
+          "value": "791",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "min": 1e-12
+      }
+    },
+    {
+      "id": "n0759",
+      "kind": "aten::sqrt",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 107,
+        "function": "weighted_stats",
+        "internal": false
+      },
+      "inputs": [
+        "n0758"
+      ],
+      "tensor_inputs": [
+        "n0758"
+      ],
+      "outputs": [
+        {
+          "value": "std",
+          "shape": [
+            1,
+            3072
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        3072
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {}
+    },
+    {
+      "id": "n0761",
+      "kind": "aten::cat",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 125,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0760",
+        "n0695"
+      ],
+      "tensor_inputs": [
+        "n0751",
+        "n0759"
+      ],
+      "outputs": [
+        {
+          "value": "794",
+          "shape": [
+            1,
+            6144
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        6144
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "dim": 1
+      }
+    },
+    {
+      "id": "n0762",
+      "kind": "aten::unsqueeze",
+      "module": "pool",
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 125,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0761",
+        "n0699"
+      ],
+      "tensor_inputs": [
+        "n0761"
+      ],
+      "outputs": [
+        {
+          "value": "input.133",
+          "shape": [
+            1,
+            6144,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        6144,
+        1
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    },
+    {
+      "id": "n0771",
+      "kind": "aten::batch_norm",
+      "module": "pool_norm",
+      "source": {
+        "file": "functional.py",
+        "line": 2898,
+        "function": "batch_norm",
+        "internal": true
+      },
+      "inputs": [
+        "n0762",
+        "n0770",
+        "n0769",
+        "n0768",
+        "n0767",
+        "n0766",
+        "n0765",
+        "n0764",
+        "n0763"
+      ],
+      "tensor_inputs": [
+        "n0762"
+      ],
+      "outputs": [
+        {
+          "value": "input",
+          "shape": [
+            1,
+            6144,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        6144,
+        1
+      ],
+      "params": 12288,
+      "param_names": [
+        "pool_norm.bias",
+        "pool_norm.weight"
+      ],
+      "weight_shape": [
+        6144
+      ],
+      "constants": {
+        "training": false,
+        "momentum": 0.1,
+        "eps": 1e-05,
+        "cudnn_enabled": true
+      }
+    },
+    {
+      "id": "n0782",
+      "kind": "aten::_convolution",
+      "module": "out",
+      "source": {
+        "file": "conv.py",
+        "line": 380,
+        "function": "_conv_forward",
+        "internal": true
+      },
+      "inputs": [
+        "n0771",
+        "n0777",
+        "n0776",
+        "n0778",
+        "n0779",
+        "n0780",
+        "n0773",
+        "n0781",
+        "n0775",
+        "n0773",
+        "n0773",
+        "n0772",
+        "n0772"
+      ],
+      "tensor_inputs": [
+        "n0771"
+      ],
+      "outputs": [
+        {
+          "value": "815",
+          "shape": [
+            1,
+            192,
+            1
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        192,
+        1
+      ],
+      "params": 1179840,
+      "param_names": [
+        "out.bias",
+        "out.weight"
+      ],
+      "weight_shape": [
+        192,
+        6144,
+        1
+      ],
+      "constants": {
+        "stride": [
+          1
+        ],
+        "padding": [
+          0
+        ],
+        "dilation": [
+          1
+        ],
+        "transposed": false,
+        "output_padding": [
+          0
+        ],
+        "groups": 1,
+        "benchmark": false,
+        "deterministic": false,
+        "cudnn_enabled": true,
+        "allow_tf32": true
+      }
+    },
+    {
+      "id": "n0784",
+      "kind": "aten::squeeze",
+      "module": null,
+      "source": {
+        "file": "ecapa_tdnn.py",
+        "line": 147,
+        "function": "forward",
+        "internal": false
+      },
+      "inputs": [
+        "n0782",
+        "n0783"
+      ],
+      "tensor_inputs": [
+        "n0782"
+      ],
+      "outputs": [
+        {
+          "value": "25",
+          "shape": [
+            1,
+            192
+          ]
+        }
+      ],
+      "out_shape": [
+        1,
+        192
+      ],
+      "params": 0,
+      "param_names": [],
+      "weight_shape": null,
+      "constants": {
+        "arg1": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "ECAPA-TDNN, step by step",
+  "subtitle": "{model.params:,} parameters, as released by SpeechBrain",
+  "stages": [
+    {
+      "id": "mel",
+      "name": "one person talking",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} frequency bands × {stage.out_shape[2]} time frames"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "first",
+      "name": "first filters",
+      "kind": "conv",
+      "nodes": [
+        "n0025",
+        "n0030",
+        "n0031",
+        "n0036"
+      ],
+      "detail": [
+        "each spans {node:n0030.weight_shape[2]} frames",
+        "{stage.out_shape[1]:,} channels, {stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "mix",
+      "name": "short-reach block: mix the channels",
+      "kind": "conv",
+      "nodes": [
+        "n0059",
+        "n0060",
+        "n0065"
+      ],
+      "detail": [
+        "one frame at a time",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "split",
+      "name": "split into groups, each with a longer reach",
+      "kind": "kernel",
+      "nodes": [
+        "n0080",
+        "n0087",
+        "n0092",
+        "n0093",
+        "n0098",
+        "n0099",
+        "n0105",
+        "n0110",
+        "n0111",
+        "n0116",
+        "n0117",
+        "n0123",
+        "n0128",
+        "n0129",
+        "n0134",
+        "n0135",
+        "n0141",
+        "n0146",
+        "n0147",
+        "n0152",
+        "n0153",
+        "n0159",
+        "n0164",
+        "n0165",
+        "n0170",
+        "n0171",
+        "n0177",
+        "n0182",
+        "n0183",
+        "n0188",
+        "n0189",
+        "n0195",
+        "n0200",
+        "n0201",
+        "n0206",
+        "n0208"
+      ],
+      "detail": [
+        "{node:n0092.weight_shape[0]} channels per group",
+        "filters of {node:n0092.weight_shape[2]}, spaced {node:n0092.constants.dilation[0]} frames apart",
+        "each group also hears the one above it",
+        "{stage.params:,} parameters"
+      ],
+      "lanes": {
+        "count_from": "{node:n0080.constants.arg1}",
+        "labels": [
+          "passes through",
+          "one filter",
+          "two in a row",
+          "three in a row",
+          "four in a row",
+          "five in a row",
+          "six in a row",
+          "seven in a row"
+        ]
+      },
+      "note": "Res2Net. The groups run one after another, not side by side: each adds the output of the one before to its own input, so the labels count the filters a signal has been through."
+    },
+    {
+      "id": "remix",
+      "name": "mix the channels again",
+      "kind": "conv",
+      "nodes": [
+        "n0217",
+        "n0218",
+        "n0223"
+      ],
+      "detail": [
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "gate",
+      "name": "score each channel",
+      "kind": "reduce",
+      "nodes": [
+        "n0227",
+        "n0234",
+        "n0235",
+        "n0242",
+        "n0243"
+      ],
+      "detail": [
+        "average over the clip, then",
+        "{node:n0234.weight_shape[1]:,} → {node:n0234.weight_shape[0]} → {node:n0242.weight_shape[0]:,}",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      },
+      "note": "Squeeze-and-excitation: one score per channel for the whole clip, so time is gone from this tensor."
+    },
+    {
+      "id": "apply",
+      "name": "turn channels up or down",
+      "kind": "op",
+      "nodes": [
+        "n0244"
+      ],
+      "detail": [
+        "scores × channels"
+      ]
+    },
+    {
+      "id": "add",
+      "name": "add the block's input back",
+      "kind": "op",
+      "nodes": [
+        "n0245"
+      ],
+      "detail": [
+        "{stage.out_shape[1]:,} channels"
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "medium- and long-reach blocks",
+      "kind": "stack",
+      "nodes": [
+        "n0269",
+        "n0270",
+        "n0275",
+        "n0290",
+        "n0297",
+        "n0302",
+        "n0303",
+        "n0308",
+        "n0309",
+        "n0315",
+        "n0320",
+        "n0321",
+        "n0326",
+        "n0327",
+        "n0333",
+        "n0338",
+        "n0339",
+        "n0344",
+        "n0345",
+        "n0351",
+        "n0356",
+        "n0357",
+        "n0362",
+        "n0363",
+        "n0369",
+        "n0374",
+        "n0375",
+        "n0380",
+        "n0381",
+        "n0387",
+        "n0392",
+        "n0393",
+        "n0398",
+        "n0399",
+        "n0405",
+        "n0410",
+        "n0411",
+        "n0416",
+        "n0418",
+        "n0427",
+        "n0428",
+        "n0433",
+        "n0437",
+        "n0444",
+        "n0445",
+        "n0452",
+        "n0453",
+        "n0454",
+        "n0455",
+        "n0479",
+        "n0480",
+        "n0485",
+        "n0500",
+        "n0507",
+        "n0512",
+        "n0513",
+        "n0518",
+        "n0519",
+        "n0525",
+        "n0530",
+        "n0531",
+        "n0536",
+        "n0537",
+        "n0543",
+        "n0548",
+        "n0549",
+        "n0554",
+        "n0555",
+        "n0561",
+        "n0566",
+        "n0567",
+        "n0572",
+        "n0573",
+        "n0579",
+        "n0584",
+        "n0585",
+        "n0590",
+        "n0591",
+        "n0597",
+        "n0602",
+        "n0603",
+        "n0608",
+        "n0609",
+        "n0615",
+        "n0620",
+        "n0621",
+        "n0626",
+        "n0628",
+        "n0637",
+        "n0638",
+        "n0643",
+        "n0647",
+        "n0654",
+        "n0655",
+        "n0662",
+        "n0663",
+        "n0664",
+        "n0665"
+      ],
+      "repeat": {
+        "template": [
+          "mix",
+          "split",
+          "remix",
+          "gate",
+          "apply",
+          "add"
+        ]
+      },
+      "detail": [
+        "each repeats the short-reach steps",
+        "filters spaced {node:n0302.constants.dilation[0]}, then {node:n0512.constants.dilation[0]} frames apart",
+        "both feed the next step",
+        "{stage.params:,} parameters"
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "stack the blocks' outputs",
+      "kind": "concat",
+      "nodes": [
+        "n0668"
+      ],
+      "detail": [
+        "{stage.out_shape[1]:,} channels"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "join",
+      "name": "combine them",
+      "kind": "conv",
+      "nodes": [
+        "n0683",
+        "n0684",
+        "n0689"
+      ],
+      "detail": [
+        "one frame at a time",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "plain",
+      "name": "the clip's plain average and spread",
+      "kind": "reduce",
+      "nodes": [
+        "n0704",
+        "n0705",
+        "n0706",
+        "n0708",
+        "n0709",
+        "n0710",
+        "n0711",
+        "n0712",
+        "n0714",
+        "n0715",
+        "n0716",
+        "n0717",
+        "n0719",
+        "n0720",
+        "n0722"
+      ],
+      "detail": [
+        "copied to every frame"
+      ]
+    },
+    {
+      "id": "ctx",
+      "name": "put each frame beside them",
+      "kind": "concat",
+      "nodes": [
+        "n0724"
+      ],
+      "detail": [
+        "{stage.out_shape[1]:,} channels"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "narrow",
+      "name": "narrow down",
+      "kind": "conv",
+      "nodes": [
+        "n0733",
+        "n0734",
+        "n0739",
+        "n0740"
+      ],
+      "detail": [
+        "{stage.out_shape[1]} channels",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "weights",
+      "name": "weigh every frame",
+      "kind": "kernel",
+      "nodes": [
+        "n0747",
+        "n0748"
+      ],
+      "detail": [
+        "separately in each channel",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "wstats",
+      "name": "weighted average and spread",
+      "kind": "reduce",
+      "nodes": [
+        "n0749",
+        "n0751",
+        "n0752",
+        "n0753",
+        "n0754",
+        "n0755",
+        "n0757",
+        "n0758",
+        "n0759",
+        "n0761",
+        "n0762"
+      ],
+      "detail": [
+        "{stage.out_shape[1]:,} numbers, time is gone"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{stage.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    },
+    {
+      "id": "voice",
+      "name": "voiceprint",
+      "kind": "output",
+      "nodes": [
+        "n0771",
+        "n0782",
+        "n0784"
+      ],
+      "detail": [
+        "{node:n0782.out_shape[1]} numbers that identify the voice",
+        "{stage.params:,} parameters"
+      ],
+      "chrome": "none",
+      "glyph": {
+        "of": "{node:n0782.out_shape}",
+        "axes": [
+          -2,
+          -1
+        ],
+        "labels": [
+          "channels",
+          "time frames"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "mel",
+      "to": "first"
+    },
+    {
+      "from": "first",
+      "to": "mix"
+    },
+    {
+      "from": "mix",
+      "to": "split"
+    },
+    {
+      "from": "split",
+      "to": "remix"
+    },
+    {
+      "from": "remix",
+      "to": "gate"
+    },
+    {
+      "from": "gate",
+      "to": "apply"
+    },
+    {
+      "from": "apply",
+      "to": "add"
+    },
+    {
+      "from": "add",
+      "to": "rest"
+    },
+    {
+      "from": "rest",
+      "to": "cat"
+    },
+    {
+      "from": "cat",
+      "to": "join"
+    },
+    {
+      "from": "join",
+      "to": "plain"
+    },
+    {
+      "from": "plain",
+      "to": "ctx"
+    },
+    {
+      "from": "ctx",
+      "to": "narrow"
+    },
+    {
+      "from": "narrow",
+      "to": "weights"
+    },
+    {
+      "from": "weights",
+      "to": "wstats"
+    },
+    {
+      "from": "wstats",
+      "to": "voice"
+    },
+    {
+      "from": "remix",
+      "to": "apply"
+    },
+    {
+      "from": "first",
+      "to": "add"
+    },
+    {
+      "from": "add",
+      "to": "cat"
+    },
+    {
+      "from": "join",
+      "to": "ctx"
+    },
+    {
+      "from": "join",
+      "to": "wstats"
+    }
+  ],
+  "constants": {
+    "n0092.constants.dilation": "Architectural: the release's hyperparams.yaml.",
+    "n0302.constants.dilation": "Architectural: the release's hyperparams.yaml.",
+    "n0512.constants.dilation": "Architectural: the release's hyperparams.yaml."
+  },
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "The architecture is from Desplanques et al., 2020 (arXiv:2005.07143); the sizes are SpeechBrain's release, spkrec-ecapa-voxceleb. Every filter is followed by a ReLU and batch normalization, except in the channel scores, the frame weights and the last layer. The paper's own version is smaller, 14.7 M parameters, because it combines the blocks into 1,536 channels. Not counted: the classifier used only in training."
+}
