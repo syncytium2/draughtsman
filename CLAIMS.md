@@ -259,6 +259,7 @@ vae: clean
 voicefilter: clean
 voicefilter_lite: clean
 whisper: clean
+whisper_small: clean
 tube: clean
 ```
 

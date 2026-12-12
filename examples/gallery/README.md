@@ -10,7 +10,7 @@
 > corrections are the most valuable thing here — read them first.
 
 Every model is written out in full in [`models.py`](models.py),
-[`whisper_tiny.py`](whisper_tiny.py), [`voicefilter.py`](voicefilter.py),
+[`whisper_tiny.py`](whisper_tiny.py), [`whisper_sizes.py`](whisper_sizes.py), [`voicefilter.py`](voicefilter.py),
 [`voicefilter_lite.py`](voicefilter_lite.py), [`td_speakerbeam.py`](td_speakerbeam.py),
 [`pyannote_segmentation.py`](pyannote_segmentation.py) and
 [`ecapa_tdnn.py`](ecapa_tdnn.py), so the gallery reproduces from this repo
@@ -30,6 +30,7 @@ random. These draw architectures, not trained models.
 | [`transformer`](transformer/) | fused attention, ×4 blocks | gap: repetition |
 | [`lstm`](lstm/) | fused recurrent op | gap: nothing to abstract |
 | [`whisper`](whisper/) | encoder–decoder, cross-attention | **broke two things** |
+| [`whisper_small`](whisper_small/) | the same family, for a narrow column | held; `repeat` verified 11 copies of a block in each half |
 | [`ecapa`](ecapa/) | time convolutions, attentive pooling | held; its parameter count matches the released weights |
 | [`voicefilter`](voicefilter/) | speaker-conditioned mask, conv + LSTM | held; drawn from the paper alone, for a 700 px column |
 | [`voicefilter_lite`](voicefilter_lite/) | streaming LSTM mask, two outputs | held; drawn from the paper, whose file sizes its count reproduces |
@@ -37,7 +38,7 @@ random. These draw architectures, not trained models.
 | [`pyannote_segmentation`](pyannote_segmentation/) | filters computed from their band edges, two-way LSTM | held; its count matches the released file's size |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 5,112 traced nodes, 1142 substantive, one spec and one green coverage
+Totals: 7,467 traced nodes, 1925 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.
@@ -71,13 +72,29 @@ by layer, with tensors drawn to scale.
 
 | model | simple | medium | detailed |
 |---|---|---|---|
+| Whisper small | [simple](whisper_small/simple.svg) | [medium](whisper_small/figure.svg) | [detailed](whisper_small/detailed.svg) |
 | VoiceFilter | [simple](voicefilter/simple.svg) | [medium](voicefilter/figure.svg) | [detailed](voicefilter/detailed.svg) |
 | VoiceFilter-Lite | [simple](voicefilter_lite/simple.svg) | [medium](voicefilter_lite/figure.svg) | [detailed](voicefilter_lite/detailed.svg) |
 | Time-domain SpeakerBeam | [simple](td_speakerbeam/simple.svg) | [medium](td_speakerbeam/figure.svg) | [detailed](td_speakerbeam/detailed.svg) |
 | ECAPA-TDNN | [simple](ecapa/simple.svg) | [medium](ecapa/figure.svg) | [detailed](ecapa/detailed.svg) |
 | pyannote segmentation | [simple](pyannote_segmentation/simple.svg) | [medium](pyannote_segmentation/figure.svg) | [detailed](pyannote_segmentation/detailed.svg) |
 
-All three read the same `graph.json`, so they cannot disagree about a number, and
+### Whisper's sizes
+
+The Whisper sizes share one set of parts, so one is drawn and the rest are listed.
+[`whisper_sizes.py`](whisper_sizes.py) holds these numbers and counts the parameters.
+
+| size | parameters | width | heads | encoder blocks | decoder blocks | frequency bands |
+|---|---|---|---|---|---|---|
+| tiny | 37,184,640 | 384 | 6 | 4 | 4 | 80 |
+| base | 71,825,920 | 512 | 8 | 6 | 6 | 80 |
+| small | 240,582,912 | 768 | 12 | 12 | 12 | 80 |
+| medium | 762,321,920 | 1,024 | 16 | 24 | 24 | 80 |
+| large-v3-turbo | 806,958,080 | 1,280 | 20 | 32 | 4 | 128 |
+
+### Shared traces
+
+All three levels read the same `graph.json`, so they cannot disagree about a number, and
 `tests/test_levels.py` holds the outer two to the checks every gallery figure gets.
 
 ## What broke, and what it cost

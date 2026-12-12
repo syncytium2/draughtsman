@@ -3,7 +3,7 @@
 This repository is BSD-3-Clause. Some files in it are derived from software under
 a different license, and this is where that is said.
 
-## OpenAI Whisper — `examples/gallery/whisper_tiny.py`
+## OpenAI Whisper — `examples/gallery/whisper_tiny.py` and `whisper_sizes.py`
 
 [`examples/gallery/whisper_tiny.py`](examples/gallery/whisper_tiny.py) writes out
 Whisper `tiny` in PyTorch so that the gallery has an encoder--decoder to trace. It
@@ -13,6 +13,10 @@ published dimensions, and the resemblance is not incidental: the module names
 names (`attn_ln`, `cross_attn`, `mlp_ln`, `ln_post`, `positional_embedding`), the
 `sinusoids()` helper and its signature, the key projection carrying no bias, and
 the pre-norm residual pairs are all that implementation's.
+
+[`examples/gallery/whisper_sizes.py`](examples/gallery/whisper_sizes.py) builds the
+other sizes from the same blocks, with the sizes in OpenAI's released configurations.
+Everything said here covers it too.
 
 **What is not taken.** There is no tokenizer, no multilingual head, no timestamp
 logic, no KV cache, no decoding loop and no weights -- the weights are random,
