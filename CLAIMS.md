@@ -113,6 +113,7 @@ that nothing checks is decoration until something does.**
 
 | session | branch | paths | since | doing |
 |---|---|---|---|---|
+| `draughtsman-hollow-runner` | `voicefilter-pilot` | `examples/gallery/voicefilter.py`, `examples/gallery/voicefilter/graph.json`, `examples/gallery/voicefilter/spec.json`, `examples/gallery/voicefilter/figure.svg`, `examples/gallery/voicefilter/icon.svg`, `examples/gallery/README.md`, `tests/test_icon.py`, `tests/test_page.py` | 2026-12-12 | VoiceFilter drawn from its paper at 700 px, the pilot for first_audition's moonshot figures |
 
 An empty table is the correct state and a legal one — an earlier version of the check required a row
 and would have gone red forever the moment the last session released, which is
