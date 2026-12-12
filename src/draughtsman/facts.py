@@ -22,6 +22,10 @@ TIMES = "×"
 
 REF_RE = re.compile(r"\{([^{}]+)\}")
 
+#: `{model.params:,}` draws 9,876,088 where `{model.params}` draws 9876088.
+#: Opt-in, so no figure committed before it existed moves.
+GROUPED = ":,"
+
 
 class Graph:
     """``graph.json``, indexed."""
@@ -57,6 +61,21 @@ class Graph:
         self.model_hazards = [h for h in self.hazards if not h.get("internal")]
 
     # -- shaping -------------------------------------------------------------
+    @staticmethod
+    def grouped(value) -> str:
+        """One whole number with thousands separators, and nothing else.
+
+        `check` parses references itself in two places: one refuses a whole shape
+        that would hide a real axis, the other refuses a traced constant nobody
+        vouched for. Neither knows this suffix, so a suffix they could meet would
+        walk past them. A shape is refused here and a constant in `resolve`.
+        """
+        if isinstance(value, bool) or not isinstance(value, int):
+            raise FactError(
+                f"'{GROUPED}' groups the digits of one whole number, and this "
+                f"is {value!r}")
+        return f"{value:,}"
+
     @staticmethod
     def fmt(value) -> str:
         if value is None:
@@ -264,7 +283,9 @@ def resolve(text: str, graph: Graph, *, node_ids=None, stages=None,
 
     def sub(m: re.Match) -> str:
         ref = m.group(1).strip()
-        head, _, rest = ref.partition(".")
+        body = ref.removesuffix(GROUPED)
+        fmt = Graph.grouped if body != ref else Graph.fmt
+        head, _, rest = body.partition(".")
         path = [p for p in rest.split(".") if p] if rest else []
 
         def shaped(value, dig=None):
@@ -286,9 +307,12 @@ def resolve(text: str, graph: Graph, *, node_ids=None, stages=None,
                             f"does not draw it, so {{{ref}}} asks for a number "
                             "the figure has said carries nothing. Use a named "
                             "axis, or drop batch_axis if you need it shown")
-            return Graph.fmt(drop_batch(value, path, batch_axis))
+            return fmt(drop_batch(value, path, batch_axis))
 
         try:
+            if fmt is not Graph.fmt and "constants" in path:
+                raise FactError(f"'{GROUPED}' is for counts and sizes, not for a "
+                                "traced constant")
             if head == "model":
                 return shaped(graph.model_fact(path), graph.model_fact)
             if head == "stage":
@@ -299,7 +323,7 @@ def resolve(text: str, graph: Graph, *, node_ids=None, stages=None,
                     if n is None:
                         raise FactError(
                             "this stage has no verified repeat count")
-                    return Graph.fmt(n)
+                    return fmt(n)
                 return shaped(graph.stage_fact(node_ids, path),
                               lambda q: graph.stage_fact(node_ids, q))
             if head.startswith("node:"):

@@ -55,6 +55,21 @@ the smoothing applied to the target. One figure serves all of them, and a captio
 naming a single model would have been wrong about the rest. A figure's caption
 makes a claim about scope, and scope is not something the trace can check.
 
+## One model at three levels of detail
+
+[`voicefilter`](voicefilter/) is drawn three times from one trace, for a 700 px
+column:
+
+- [`simple.svg`](voicefilter/simple.svg): the fewest boxes that still hold every
+  operation.
+- [`figure.svg`](voicefilter/figure.svg): the gallery figure, grouped by what each
+  part does.
+- [`detailed.svg`](voicefilter/detailed.svg): layer by layer, with each
+  convolution's output drawn to scale.
+
+All three read the same `graph.json`, so they cannot disagree about a number, and
+`tests/test_levels.py` holds the outer two to the checks every gallery figure gets.
+
 ## What broke, and what it cost
 
 ### 1. A tied weight was counted twice

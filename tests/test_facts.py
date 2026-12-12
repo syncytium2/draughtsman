@@ -41,6 +41,28 @@ def test_an_unanswerable_reference_is_an_error(tube_graph, ref):
         resolve(ref, tube_graph)
 
 
+def test_a_count_can_be_grouped_and_is_not_unless_asked(tube_graph):
+    assert resolve("{model.params:,}", tube_graph) == "1,149"
+    assert resolve("{model.params}", tube_graph) == "1149"
+    assert resolve("{stage.params:,}", tube_graph, node_ids=["n0149"]) == \
+        f"{tube_graph.nodes['n0149']['params']:,}"
+    assert resolve("{node:n0116.out_shape[2]:,}", tube_graph) == "600"
+
+
+@pytest.mark.parametrize("ref", [
+    "{model.input_shape:,}",               # a whole shape
+    "{node:n0116.out_shape:,}",
+    "{node:n0189.constants.dilation:,}",   # a traced constant
+])
+def test_grouping_is_refused_where_check_parses_the_reference_itself(
+        tube_graph, ref):
+    """`check` reads these two kinds of reference with its own parsing, which does
+    not know the suffix. Accepting it here would walk a hidden axis or an
+    unvouched constant past the rule that exists to stop it."""
+    with pytest.raises(FactError, match="':,'"):
+        resolve(ref, tube_graph)
+
+
 def test_bare_numbers_seen_outside_references_only():
     assert bare_numbers("{model.params} parameters") == []
     assert bare_numbers("1149 parameters") == ["1149"]

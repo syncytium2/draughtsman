@@ -1,0 +1,124 @@
+{
+  "draughtsman": "0",
+  "graph": "graph.json",
+  "batch_axis": 0,
+  "title": "VoiceFilter in brief",
+  "subtitle": "{model.params:,} parameters, without the network that makes the voiceprint",
+  "stages": [
+    {
+      "id": "voice",
+      "name": "voiceprint",
+      "kind": "input",
+      "nodes": [
+        "in2"
+      ],
+      "detail": [
+        "who to listen for"
+      ]
+    },
+    {
+      "id": "noisy",
+      "name": "noisy spectrogram",
+      "kind": "input",
+      "nodes": [
+        "in1"
+      ],
+      "detail": [
+        "everyone talking at once"
+      ]
+    },
+    {
+      "id": "describe",
+      "name": "describe the sound",
+      "kind": "conv",
+      "nodes": [
+        "n0005",
+        "n0038",
+        "n0039",
+        "n0046",
+        "n0047",
+        "n0054",
+        "n0055",
+        "n0062",
+        "n0063",
+        "n0070",
+        "n0071",
+        "n0078",
+        "n0079",
+        "n0086",
+        "n0087",
+        "n0094",
+        "n0095",
+        "n0098",
+        "n0101"
+      ],
+      "detail": [
+        "convolution layers"
+      ],
+      "note": "All eight convolutions. They never see the voiceprint."
+    },
+    {
+      "id": "follow",
+      "name": "follow the wanted voice",
+      "kind": "stack",
+      "nodes": [
+        "n0103",
+        "n0112",
+        "n0115",
+        "n0131",
+        "n0133",
+        "n0136",
+        "n0139",
+        "n0140",
+        "n0143",
+        "n0144"
+      ],
+      "detail": [
+        "an LSTM, then a mask:",
+        "how much of each cell to keep"
+      ],
+      "note": "Joining the voiceprint, the LSTM, and the two layers that turn its output into the mask."
+    },
+    {
+      "id": "out",
+      "name": "mask × noisy spectrogram",
+      "kind": "output",
+      "nodes": [
+        "n0145"
+      ],
+      "detail": [
+        "mostly the wanted talker"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "voice",
+      "to": "follow"
+    },
+    {
+      "from": "noisy",
+      "to": "describe"
+    },
+    {
+      "from": "describe",
+      "to": "follow"
+    },
+    {
+      "from": "follow",
+      "to": "out"
+    },
+    {
+      "from": "noisy",
+      "to": "out"
+    }
+  ],
+  "layout": {
+    "orientation": "tb"
+  },
+  "output": {
+    "width": "700px",
+    "min_type": "9.5px"
+  },
+  "caption": "Drawn from the paper (Wang et al., 2019, arXiv:1810.04826). Every operation in the model is inside one of these boxes. The parameter count assumes a spectrogram {node:n0145.out_shape[2]} frequencies high, which the paper implies but does not state."
+}

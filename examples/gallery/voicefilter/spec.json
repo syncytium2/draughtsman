@@ -3,7 +3,7 @@
   "graph": "graph.json",
   "batch_axis": 0,
   "title": "VoiceFilter — keep one voice, turn down the rest",
-  "subtitle": "{model.params} parameters, without the network that makes the voiceprint",
+  "subtitle": "{model.params:,} parameters, without the network that makes the voiceprint",
   "stages": [
     {
       "id": "voice",
@@ -42,7 +42,7 @@
       ],
       "detail": [
         "one across frequency, then one across time",
-        "{stage.out_shape[1]} feature maps, {stage.params} parameters"
+        "{stage.out_shape[1]} feature maps, {stage.params:,} parameters"
       ],
       "note": "CNN 1 and CNN 2 of the paper's Table 1. The unsqueeze adds the channel axis a convolution needs."
     },
@@ -65,7 +65,7 @@
       "detail": [
         "{node:n0054.weight_shape[2]} × {node:n0054.weight_shape[3]} convolutions, one after another",
         "spacing in time grows {node:n0054.constants.dilation[0]} → {node:n0086.constants.dilation[0]} frames",
-        "{stage.params} parameters"
+        "{stage.params:,} parameters"
       ],
       "note": "CNN 3 to CNN 7. Dilation is in time only."
     },
@@ -80,8 +80,8 @@
         "n0101"
       ],
       "detail": [
-        "{node:n0094.out_shape[1]} maps, {stage.params} parameters",
-        "laid end to end: {stage.out_shape[2]} numbers per frame"
+        "{node:n0094.out_shape[1]} maps, {stage.params:,} parameters",
+        "laid end to end: {stage.out_shape[2]:,} numbers per frame"
       ],
       "note": "CNN 8, then the reshape that puts each frame's features in one row."
     },
@@ -95,7 +95,7 @@
         "n0115"
       ],
       "detail": [
-        "{node:n0101.out_shape[2]} + {node:n0112.out_shape[2]} = {stage.out_shape[2]} numbers per frame"
+        "{node:n0101.out_shape[2]:,} + {node:n0112.out_shape[2]} = {stage.out_shape[2]:,} numbers per frame"
       ],
       "note": "The only place the model learns whom to listen for."
     },
@@ -110,8 +110,8 @@
       ],
       "detail": [
         "reads the frames in order",
-        "{stage.out_shape[2]} numbers per frame",
-        "{stage.params} parameters, most of the model"
+        "{stage.out_shape[2]:,} numbers per frame",
+        "{stage.params:,} parameters, most of the model"
       ],
       "note": "One-directional, one of the variants the paper tests. The two zeros nodes are its empty starting state."
     },
@@ -128,7 +128,7 @@
       "detail": [
         "two fully connected layers",
         "for each cell: 0 = remove, 1 = keep",
-        "{stage.params} parameters"
+        "{stage.params:,} parameters"
       ],
       "note": "The sigmoid bounds the mask, so 0 and 1 are its limits rather than facts from the trace."
     },

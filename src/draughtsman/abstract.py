@@ -151,6 +151,7 @@ REFERENCE GRAMMAR — resolved against graph.json at render time.
   {node:n0031.constants.dilation}
   {node:n0031.params}
   {stage:head.params}            another stage, by id
+  {model.params:,}               any ONE whole number, with thousands separators
 """
 
 SCHEMA = """\
