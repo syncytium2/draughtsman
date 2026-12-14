@@ -113,7 +113,6 @@ that nothing checks is decoration until something does.**
 
 | session | branch | paths | since | doing |
 |---|---|---|---|---|
-| `draughtsman-hollow-runner` | `whisper-levels` | `examples/gallery/whisper_sizes.py`, `examples/gallery/whisper_small/graph.json`, `examples/gallery/whisper_small/spec.json`, `examples/gallery/whisper_small/figure.svg`, `examples/gallery/whisper_small/icon.svg`, `examples/gallery/whisper_small/simple.json`, `examples/gallery/whisper_small/simple.svg`, `examples/gallery/whisper_small/detailed.json`, `examples/gallery/whisper_small/detailed.svg`, `examples/gallery/README.md`, `tests/test_icon.py`, `tests/test_page.py`, `tests/test_whisper_sizes.py`, `THIRD_PARTY_NOTICES.md` | 2026-12-12 | Whisper small at three levels of detail and a size table for the family, for first_audition's moonshot figures |
 
 An empty table is the correct state and a legal one — an earlier version of the check required a row
 and would have gone red forever the moment the last session released, which is
