@@ -113,6 +113,7 @@ that nothing checks is decoration until something does.**
 
 | session | branch | paths | since | doing |
 |---|---|---|---|---|
+| `draughtsman-hollow-runner` | `dicow-levels` | `examples/gallery/dicow.py`, `examples/gallery/dicow/graph.json`, `examples/gallery/dicow/spec.json`, `examples/gallery/dicow/figure.svg`, `examples/gallery/dicow/icon.svg`, `examples/gallery/dicow/simple.json`, `examples/gallery/dicow/simple.svg`, `examples/gallery/dicow/detailed.json`, `examples/gallery/dicow/detailed.svg`, `examples/gallery/README.md`, `tests/test_icon.py`, `tests/test_page.py`, `tests/test_dicow.py`, `THIRD_PARTY_NOTICES.md` | 2026-12-14 | Target-speaker Whisper (DiCoW) at three levels of detail, for first_audition's moonshot figures |
 
 An empty table is the correct state and a legal one — an earlier version of the check required a row
 and would have gone red forever the moment the last session released, which is
