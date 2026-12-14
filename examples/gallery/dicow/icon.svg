@@ -1,0 +1,33 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="Target-speaker Whisper: told whose words to write" viewBox="3.66 39.66 641.50 568.17">
+<title>Target-speaker Whisper: told whose words to write</title>
+<desc>Target-speaker Whisper: told whose words to write: 10 stages over 1704 traced operations, 890063360 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(0 36)">
+<path class="ds-edge ds-edge-solid" data-from="mel" data-to="front" d="M182.27 74 C182.27 101 203.09 101 203.09 128" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="front" data-to="enc" d="M203.09 198.5 C203.09 225.5 234.31 225.5 234.31 252.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="stno" data-to="enc" d="M392.65 74 C392.65 101 346.09 101 346.09 128 C346.09 163.25 346.09 163.25 346.09 198.5 C346.09 225.5 234.31 225.5 234.31 252.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="tok" data-to="emb" d="M568.04 67.75 C568.04 101 475.37 101 475.37 134.25" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="enc" data-to="dec" d="M234.31 323 C234.31 350 400.74 350 400.74 377" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="emb" data-to="dec" d="M475.37 192.25 C475.37 222.38 427.19 222.38 427.19 252.5 C427.19 287.75 427.19 287.75 427.19 323 C427.19 350 400.74 350 400.74 377" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="dec" data-to="out" d="M400.74 447.5 C400.74 477.62 390.35 477.62 390.35 507.75" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="enc" data-to="ctcbody" d="M234.31 323 C234.31 350 151.13 350 151.13 377" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="ctcbody" data-to="ctcout" d="M151.13 447.5 C151.13 474.5 140.74 474.5 140.74 501.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="mel"><rect x="82.48" y="16" width="199.58" height="58" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="stno"><rect x="308.06" y="16" width="169.19" height="58" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="tok"><rect x="503.24" y="22.25" width="129.59" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="front"><rect x="92.08" y="128" width="222.01" height="70.5" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="enc"><rect x="126.21" y="252.5" width="216.2" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="emb"><rect x="378.09" y="134.25" width="194.55" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="dec"><rect x="276.52" y="377" width="248.44" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="out"><rect x="296.5" y="507.75" width="187.69" height="45.5" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="ctcbody"><rect x="51.73" y="377" width="198.79" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="ctcout"><rect x="16" y="501.5" width="249.47" height="58" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+
+</svg>

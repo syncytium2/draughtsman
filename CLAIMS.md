@@ -245,6 +245,7 @@ fails when the output moves.*
 
 ```verified
 $ python3 tools/edge_collisions.py examples/gallery/*/figure.svg examples/tube/figure.svg
+dicow: clean
 dual: clean
 ecapa: clean
 lenet: clean

@@ -3,7 +3,7 @@
 This repository is BSD-3-Clause. Some files in it are derived from software under
 a different license, and this is where that is said.
 
-## OpenAI Whisper — `examples/gallery/whisper_tiny.py` and `whisper_sizes.py`
+## OpenAI Whisper — `examples/gallery/whisper_tiny.py`, `whisper_sizes.py` and `dicow.py`
 
 [`examples/gallery/whisper_tiny.py`](examples/gallery/whisper_tiny.py) writes out
 Whisper `tiny` in PyTorch so that the gallery has an encoder--decoder to trace. It
@@ -16,7 +16,8 @@ the pre-norm residual pairs are all that implementation's.
 
 [`examples/gallery/whisper_sizes.py`](examples/gallery/whisper_sizes.py) builds the
 other sizes from the same blocks, with the sizes in OpenAI's released configurations.
-Everything said here covers it too.
+[`examples/gallery/dicow.py`](examples/gallery/dicow.py) repeats those blocks at the
+large-v3-turbo sizes. Everything said here covers both.
 
 **What is not taken.** There is no tokenizer, no multilingual head, no timestamp
 logic, no KV cache, no decoding loop and no weights -- the weights are random,
@@ -72,6 +73,26 @@ included.
 
 Upstream: <https://github.com/speechbrain/speechbrain>, under the Apache License,
 Version 2.0. The license is in full in
+[`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt). Upstream had no `NOTICE` file
+when this was written.
+
+## TS-ASR-Whisper (DiCoW) — `examples/gallery/dicow.py`
+
+[`examples/gallery/dicow.py`](examples/gallery/dicow.py) writes out DiCoW, Whisper
+conditioned on a diarization, in PyTorch. The conditioning layers (`FDDT`, with a
+scale and a shift per channel for each of four classes), where they sit (before
+every encoder layer), and the CTC head (one attention layer, two convolutions that
+halve the frame rate, a projection to the word pieces and a blank) follow
+`src/models/dicow/encoder.py`, `FDDT.py` and `layers.py` at commit 4f100c0, and the
+sizes follow the released `BUT-FIT/DiCoW_v1` configuration.
+
+**What was changed.** Plain `torch` replaces the Hugging Face classes, the Whisper
+blocks are OpenAI's (above), and the options the released model does not use,
+training, decoding and initialization are gone. No weights are included; the
+released weights are under CC BY 4.0 and none of them are used here.
+
+Upstream: <https://github.com/BUTSpeechFIT/TS-ASR-Whisper>, Copyright 2025 BUT
+Speech@FIT, under the Apache License, Version 2.0. The license is in full in
 [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt). Upstream had no `NOTICE` file
 when this was written.
 

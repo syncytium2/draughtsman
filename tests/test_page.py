@@ -227,7 +227,7 @@ BOXED_SHAPE_STAGES = {
     "dual": 6, "lenet": 5, "lstm": 5, "mlp": 5, "resnet": 2,
     "transformer": 10, "tube": 1, "vae": 10, "voicefilter": 8, "ecapa": 5,
     "whisper": 11, "voicefilter_lite": 4, "pyannote_segmentation": 6,
-    "td_speakerbeam": 4, "whisper_small": 4,
+    "td_speakerbeam": 4, "whisper_small": 4, "dicow": 8,
 }
 
 
