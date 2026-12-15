@@ -113,6 +113,7 @@ that nothing checks is decoration until something does.**
 
 | session | branch | paths | since | doing |
 |---|---|---|---|---|
+| `draughtsman-hollow-runner` | `zipformer-levels` | `examples/gallery/zipformer_streaming.py`, `examples/gallery/zipformer/graph.json`, `examples/gallery/zipformer/spec.json`, `examples/gallery/zipformer/figure.svg`, `examples/gallery/zipformer/icon.svg`, `examples/gallery/zipformer/simple.json`, `examples/gallery/zipformer/simple.svg`, `examples/gallery/zipformer/detailed.json`, `examples/gallery/zipformer/detailed.svg`, `examples/gallery/README.md`, `tests/test_icon.py`, `tests/test_page.py`, `tests/test_zipformer.py`, `THIRD_PARTY_NOTICES.md` | 2026-12-14 | Streaming Zipformer transducer at three levels of detail, for first_audition's moonshot figures |
 
 An empty table is the correct state and a legal one — an earlier version of the check required a row
 and would have gone red forever the moment the last session released, which is
