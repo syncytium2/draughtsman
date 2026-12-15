@@ -113,7 +113,6 @@ that nothing checks is decoration until something does.**
 
 | session | branch | paths | since | doing |
 |---|---|---|---|---|
-| `draughtsman-hollow-runner` | `fastconformer-levels` | `examples/gallery/fastconformer_streaming.py`, `examples/gallery/fastconformer/graph.json`, `examples/gallery/fastconformer/spec.json`, `examples/gallery/fastconformer/figure.svg`, `examples/gallery/fastconformer/icon.svg`, `examples/gallery/fastconformer/simple.json`, `examples/gallery/fastconformer/simple.svg`, `examples/gallery/fastconformer/detailed.json`, `examples/gallery/fastconformer/detailed.svg`, `tests/test_fastconformer.py`, `examples/gallery/README.md`, `tests/test_icon.py`, `tests/test_page.py`, `THIRD_PARTY_NOTICES.md` | 2026-12-14 | NeMo's cache-aware streaming FastConformer at three levels, for first_audition's moonshot figures |
 
 An empty table is the correct state and a legal one — an earlier version of the check required a row
 and would have gone red forever the moment the last session released, which is
