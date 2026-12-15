@@ -1,0 +1,42 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="Streaming Zipformer: six stacks at four rates" viewBox="-9.06 26.94 529.13 1303.12">
+<title>Streaming Zipformer: six stacks at four rates</title>
+<desc>Streaming Zipformer: six stacks at four rates: 13 stages over 3021 traced operations, 65592171 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(0 36)">
+<path class="ds-edge ds-edge-solid" data-from="feat" data-to="front" d="M131.26 61.5 C131.26 88.5 131.9 88.5 131.9 115.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="front" data-to="s0" d="M131.9 173.5 C131.9 200.5 281.09 200.5 281.09 227.5 C281.09 256.5 281.09 256.5 281.09 285.5 C281.09 312.5 133.91 312.5 133.91 339.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="front" data-to="mask" d="M131.9 173.5 C131.9 200.5 132.8 200.5 132.8 227.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mask" data-to="s0" d="M132.8 285.5 C132.8 312.5 133.91 312.5 133.91 339.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s0" data-to="s1" d="M133.91 410 C133.91 437 135.14 437 135.14 464" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s1" data-to="s2" d="M135.14 534.5 C135.14 561.5 136.42 561.5 136.42 588.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s2" data-to="s3" d="M136.42 659 C136.42 686 137.65 686 137.65 713" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s3" data-to="s4" d="M137.65 783.5 C137.65 810.5 138.75 810.5 138.75 837.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s4" data-to="s5" d="M138.75 908 C138.75 935 139.64 935 139.64 962" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s3" data-to="comb" d="M137.65 783.5 C137.65 810.5 294.17 810.5 294.17 837.5 C294.17 872.75 294.17 872.75 294.17 908 C294.17 935 314.06 935 314.06 962 C314.06 997.25 314.06 997.25 314.06 1032.5 C314.06 1059.5 140.28 1059.5 140.28 1086.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s4" data-to="comb" d="M138.75 908 C138.75 935 276.06 935 276.06 962 C276.06 997.25 276.06 997.25 276.06 1032.5 C276.06 1059.5 140.28 1059.5 140.28 1086.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="s5" data-to="comb" d="M139.64 1032.5 C139.64 1059.5 140.28 1059.5 140.28 1086.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="comb" data-to="out" d="M140.28 1144.5 C140.28 1171.5 140.6 1171.5 140.6 1198.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="tok" data-to="dec" d="M383.77 61.5 C383.77 88.5 384.41 88.5 384.41 115.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="dec" data-to="out" d="M384.41 173.5 C384.41 200.5 374.37 200.5 374.37 227.5 C374.37 256.5 374.37 256.5 374.37 285.5 C374.37 312.5 370.16 312.5 370.16 339.5 C370.16 374.75 370.16 374.75 370.16 410 C370.16 437 366.26 437 366.26 464 C366.26 499.25 366.26 499.25 366.26 534.5 C366.26 561.5 362.62 561.5 362.62 588.5 C362.62 623.75 362.62 623.75 362.62 659 C362.62 686 359.13 686 359.13 713 C359.13 748.25 359.13 748.25 359.13 783.5 C359.13 810.5 355.65 810.5 355.65 837.5 C355.65 872.75 355.65 872.75 355.65 908 C355.65 935 352.06 935 352.06 962 C352.06 997.25 352.06 997.25 352.06 1032.5 C352.06 1059.5 289.27 1059.5 289.27 1086.5 C289.27 1115.5 289.27 1115.5 289.27 1144.5 C289.27 1171.5 140.6 1171.5 140.6 1198.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="feat"><rect x="43.89" y="16" width="174.75" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="tok"><rect x="295.07" y="16" width="177.4" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="front"><rect x="16" y="115.5" width="231.79" height="58" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="mask"><rect x="16.51" y="227.5" width="232.57" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s0"><rect x="66.76" y="339.5" width="134.3" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s1"><rect x="30.73" y="464" width="208.83" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s2"><rect x="32" y="588.5" width="208.83" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s3"><rect x="33.23" y="713" width="208.83" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s4"><rect x="34.33" y="837.5" width="208.83" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="s5"><rect x="35.23" y="962" width="208.83" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="comb"><rect x="23.29" y="1086.5" width="233.98" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="dec"><rect x="273.79" y="115.5" width="221.22" height="58" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="out"><rect x="38.46" y="1198.5" width="204.28" height="70.5" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+
+</svg>

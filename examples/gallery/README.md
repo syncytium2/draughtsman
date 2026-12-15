@@ -10,7 +10,7 @@
 > corrections are the most valuable thing here — read them first.
 
 Every model is written out in full in [`models.py`](models.py),
-[`whisper_tiny.py`](whisper_tiny.py), [`whisper_sizes.py`](whisper_sizes.py), [`dicow.py`](dicow.py), [`voicefilter.py`](voicefilter.py),
+[`whisper_tiny.py`](whisper_tiny.py), [`whisper_sizes.py`](whisper_sizes.py), [`dicow.py`](dicow.py), [`zipformer_streaming.py`](zipformer_streaming.py), [`voicefilter.py`](voicefilter.py),
 [`voicefilter_lite.py`](voicefilter_lite.py), [`td_speakerbeam.py`](td_speakerbeam.py),
 [`pyannote_segmentation.py`](pyannote_segmentation.py) and
 [`ecapa_tdnn.py`](ecapa_tdnn.py), so the gallery reproduces from this repo
@@ -37,9 +37,10 @@ random. These draw architectures, not trained models.
 | [`td_speakerbeam`](td_speakerbeam/) | dilated convolutions steered by a second network | held; drawn from the paper; `repeat` verified 8, 7 and 24 copies of one layer |
 | [`pyannote_segmentation`](pyannote_segmentation/) | filters computed from their band edges, two-way LSTM | held; its count matches the released file's size |
 | [`dicow`](dicow/) | Whisper conditioned on a diarization, two outputs | held; its count matches the released model's, and `repeat` verified 31 conditioned blocks |
+| [`zipformer`](zipformer/) | six stacks at four frame rates, a streaming transducer | held; its count plus what icefall trains but never draws matches icefall's, and `repeat` verified a layer |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 11,556 traced nodes, 3629 substantive, one spec and one green coverage
+Totals: 17,898 traced nodes, 6650 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.
@@ -80,6 +81,7 @@ by layer, with tensors drawn to scale.
 | ECAPA-TDNN | [simple](ecapa/simple.svg) | [medium](ecapa/figure.svg) | [detailed](ecapa/detailed.svg) |
 | pyannote segmentation | [simple](pyannote_segmentation/simple.svg) | [medium](pyannote_segmentation/figure.svg) | [detailed](pyannote_segmentation/detailed.svg) |
 | Target-speaker Whisper (DiCoW) | [simple](dicow/simple.svg) | [medium](dicow/figure.svg) | [detailed](dicow/detailed.svg) |
+| Streaming Zipformer | [simple](zipformer/simple.svg) | [medium](zipformer/figure.svg) | [detailed](zipformer/detailed.svg) |
 
 ### Whisper's sizes
 

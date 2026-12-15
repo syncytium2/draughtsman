@@ -96,6 +96,25 @@ Speech@FIT, under the Apache License, Version 2.0. The license is in full in
 [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt). Upstream had no `NOTICE` file
 when this was written.
 
+## icefall (streaming Zipformer) — `examples/gallery/zipformer_streaming.py`
+
+[`examples/gallery/zipformer_streaming.py`](examples/gallery/zipformer_streaming.py)
+writes out icefall's streaming Zipformer transducer in PyTorch. The module names and
+their structure (`Zipformer2`, `Zipformer2EncoderLayer`, `BypassModule`,
+`SimpleDownsample`, `NonlinAttention`, `ChunkCausalDepthwiseConv1d`, `BiasNorm`,
+the Swoosh activations, `Conv2dSubsampling` with its `ConvNeXt`, the stateless
+`Decoder` and the `Joiner`) and the order of every step follow
+`egs/librispeech/ASR/zipformer/` at commit cfa0f4e, with the sizes in its `train.py`.
+
+**What was changed.** It is one file of plain `torch`. The training-only modules
+(`Balancer`, `Whiten`, `ScaleGrad`, dropouts, skip rates), chunk-by-chunk decoding
+with caches, the loss and its two projections, and a parameter the forward pass never
+reads are gone. No weights are included.
+
+Upstream: <https://github.com/k2-fsa/icefall>, under the Apache License, Version 2.0.
+The license is in full in [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
+Upstream had no `NOTICE` file when this was written.
+
 ## pyannote.audio and asteroid-filterbanks — `examples/gallery/pyannote_segmentation.py`
 
 [`examples/gallery/pyannote_segmentation.py`](examples/gallery/pyannote_segmentation.py)
