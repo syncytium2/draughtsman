@@ -10,7 +10,7 @@
 > corrections are the most valuable thing here — read them first.
 
 Every model is written out in full in [`models.py`](models.py),
-[`whisper_tiny.py`](whisper_tiny.py), [`whisper_sizes.py`](whisper_sizes.py), [`dicow.py`](dicow.py), [`zipformer_streaming.py`](zipformer_streaming.py), [`voicefilter.py`](voicefilter.py),
+[`whisper_tiny.py`](whisper_tiny.py), [`whisper_sizes.py`](whisper_sizes.py), [`dicow.py`](dicow.py), [`zipformer_streaming.py`](zipformer_streaming.py), [`fastconformer_streaming.py`](fastconformer_streaming.py), [`voicefilter.py`](voicefilter.py),
 [`voicefilter_lite.py`](voicefilter_lite.py), [`td_speakerbeam.py`](td_speakerbeam.py),
 [`pyannote_segmentation.py`](pyannote_segmentation.py) and
 [`ecapa_tdnn.py`](ecapa_tdnn.py), so the gallery reproduces from this repo
@@ -38,9 +38,10 @@ random. These draw architectures, not trained models.
 | [`pyannote_segmentation`](pyannote_segmentation/) | filters computed from their band edges, two-way LSTM | held; its count matches the released file's size |
 | [`dicow`](dicow/) | Whisper conditioned on a diarization, two outputs | held; its count matches the released model's, and `repeat` verified 31 conditioned blocks |
 | [`zipformer`](zipformer/) | six stacks at four frame rates, a streaming transducer | held; its count plus what icefall trains but never draws matches icefall's, and `repeat` verified a layer |
+| [`fastconformer`](fastconformer/) | seventeen Conformer layers, a transducer and a CTC head | held; its count matches the released checkpoint's less its fixed front end, and `repeat` verified sixteen layers |
 | [`../tube/`](../tube/) | filter bank, bypass, dilated stack | the control |
 
-Totals: 17,898 traced nodes, 6650 substantive, one spec and one green coverage
+Totals: 20,724 traced nodes, 7841 substantive, one spec and one green coverage
 check each, zero trace failures. These are computed from the committed graphs by
 `tests/test_counts.py`, not typed here — they were typed here once, and adding a
 model made every count in three READMEs wrong for a day.
@@ -82,6 +83,7 @@ by layer, with tensors drawn to scale.
 | pyannote segmentation | [simple](pyannote_segmentation/simple.svg) | [medium](pyannote_segmentation/figure.svg) | [detailed](pyannote_segmentation/detailed.svg) |
 | Target-speaker Whisper (DiCoW) | [simple](dicow/simple.svg) | [medium](dicow/figure.svg) | [detailed](dicow/detailed.svg) |
 | Streaming Zipformer | [simple](zipformer/simple.svg) | [medium](zipformer/figure.svg) | [detailed](zipformer/detailed.svg) |
+| Streaming FastConformer | [simple](fastconformer/simple.svg) | [medium](fastconformer/figure.svg) | [detailed](fastconformer/detailed.svg) |
 
 ### Whisper's sizes
 

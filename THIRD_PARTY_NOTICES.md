@@ -115,6 +115,27 @@ Upstream: <https://github.com/k2-fsa/icefall>, under the Apache License, Version
 The license is in full in [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
 Upstream had no `NOTICE` file when this was written.
 
+## NVIDIA NeMo (streaming FastConformer) — `examples/gallery/fastconformer_streaming.py`
+
+[`examples/gallery/fastconformer_streaming.py`](examples/gallery/fastconformer_streaming.py)
+writes out NeMo's cache-aware streaming FastConformer hybrid in PyTorch. The module
+names and their structure (`ConvSubsampling` with causal depthwise-striding
+convolutions, `ConformerEncoder`, `ConformerLayer`, `ConformerFeedForward`,
+`RelPositionMultiHeadAttention` with its relative shift, `ConformerConvolution`
+with `CausalConv1D`, `RelPositionalEncoding`, `RNNTDecoder`, `RNNTJoint` and
+`ConvASRDecoder`) and the order of every step follow NeMo at commit 2972184, with
+the sizes in the `model_config.yaml` of the released
+`nvidia/stt_en_fastconformer_hybrid_large_streaming_multi`.
+
+**What was changed.** It is one file of plain `torch`. Dropout, spec augmentation,
+the padding masks, the mel-spectrogram front end, chunk-by-chunk inference with
+caches, decoding and the loss are gone. No weights are included.
+
+Upstream: <https://github.com/NVIDIA/NeMo>, Copyright NVIDIA CORPORATION, under the
+Apache License, Version 2.0. The license is in full in
+[`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt). Upstream had no `NOTICE` file
+when this was written.
+
 ## pyannote.audio and asteroid-filterbanks — `examples/gallery/pyannote_segmentation.py`
 
 [`examples/gallery/pyannote_segmentation.py`](examples/gallery/pyannote_segmentation.py)

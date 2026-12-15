@@ -1,0 +1,31 @@
+<svg width="192" height="96" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" class="draughtsman" role="img" aria-label="Streaming FastConformer: one encoder, two heads" viewBox="5.38 41.38 512.15 552.24">
+<title>Streaming FastConformer: one encoder, two heads</title>
+<desc>Streaming FastConformer: one encoder, two heads: 8 stages over 1191 traced operations, 114752514 parameters.</desc>
+<defs><marker id="ds-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.6 L8 4 L0 7.4 Z" style="fill:currentColor"/></marker></defs>
+
+
+<g class="ds-body" transform="translate(0 36)">
+<path class="ds-edge ds-edge-solid" data-from="feat" data-to="front" d="M123.85 61.5 C123.85 88.5 145.38 88.5 145.38 115.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="front" data-to="layers" d="M145.38 186 C145.38 213 330.47 213 330.47 240 C330.47 269 330.47 269 330.47 298 C330.47 325 220.76 325 220.76 352" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="front" data-to="mask" d="M145.38 186 C145.38 213 177.69 213 177.69 240" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="mask" data-to="layers" d="M177.69 298 C177.69 325 220.76 325 220.76 352" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="layers" data-to="out" d="M220.76 422.5 C220.76 449.5 403.83 449.5 403.83 476.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="layers" data-to="ctc" d="M220.76 422.5 C220.76 452.62 145.37 452.62 145.37 482.75" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="tok" data-to="dec" d="M344.27 61.5 C344.27 91.62 365.81 91.62 365.81 121.75" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<path class="ds-edge ds-edge-solid" data-from="dec" data-to="out" d="M365.81 179.75 C365.81 209.88 368.47 209.88 368.47 240 C368.47 269 368.47 269 368.47 298 C368.47 325 375.44 325 375.44 352 C375.44 387.25 375.44 387.25 375.44 422.5 C375.44 449.5 403.83 449.5 403.83 476.5" style="fill:none;stroke:currentColor;stroke-width:1.4" marker-end="url(#ds-arrow)"/>
+<g class="ds-stage ds-kind-input" data-stage="feat"><rect x="24.89" y="16" width="197.92" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-input" data-stage="tok"><rect x="249.56" y="16" width="189.42" height="45.5" rx="4" style="fill:var(--ds-fill-input,#f2f2f0);stroke:var(--ds-stroke-input,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-conv" data-stage="front"><rect x="40.71" y="115.5" width="209.34" height="70.5" rx="4" style="fill:var(--ds-fill-conv,#e2eee7);stroke:var(--ds-stroke-conv,#6f9c85);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-op" data-stage="mask"><rect x="56.9" y="240" width="241.57" height="58" rx="4" style="fill:var(--ds-fill-op,#f0f0ef);stroke:var(--ds-stroke-op,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="layers"><rect x="126.38" y="352" width="188.75" height="70.5" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-stack" data-stage="dec"><rect x="276.05" y="121.75" width="179.5" height="58" rx="4" style="fill:var(--ds-fill-stack,#d1e4d9);stroke:var(--ds-stroke-stack,#5a8a71);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="out"><rect x="300.75" y="476.5" width="206.16" height="70.5" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+<g class="ds-stage ds-kind-output" data-stage="ctc"><rect x="16" y="482.75" width="258.75" height="58" rx="4" style="fill:var(--ds-fill-output,#f2f2f0);stroke:var(--ds-stroke-output,#8a8a86);stroke-width:1.2"/></g>
+</g>
+
+
+
+
+
+
+</svg>

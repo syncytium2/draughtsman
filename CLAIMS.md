@@ -248,6 +248,7 @@ $ python3 tools/edge_collisions.py examples/gallery/*/figure.svg examples/tube/f
 dicow: clean
 dual: clean
 ecapa: clean
+fastconformer: clean
 lenet: clean
 lstm: clean
 mlp: clean

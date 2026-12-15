@@ -196,6 +196,7 @@ MEASURED = {
     "whisper_small": NOISE,                # looked at 2026-12-12: two thin columns
     "dicow": NOISE,                        # looked at 2026-12-14: two thin columns
     "zipformer": NOISE,                    # looked at 2026-12-14: one thin column
+    "fastconformer": NOISE,                # looked at 2026-12-14: two thin columns
 }
 
 

@@ -228,6 +228,7 @@ BOXED_SHAPE_STAGES = {
     "transformer": 10, "tube": 1, "vae": 10, "voicefilter": 8, "ecapa": 5,
     "whisper": 11, "voicefilter_lite": 4, "pyannote_segmentation": 6,
     "td_speakerbeam": 4, "whisper_small": 4, "dicow": 8, "zipformer": 12,
+    "fastconformer": 6,
 }
 
 
